@@ -45,6 +45,13 @@ function renderDomains() {
   $('#domainGrid').innerHTML = domains.map((d,i) =>
     '<button type="button" class="domain-card ' + (i > 5 ? 'specialization' : '') + '" data-domain="' + esc(d[0]) + '"><small>' + (i > 5 ? 'SPECIALIZATION' : 'CORE DISCIPLINE') + ' / 0' + (i+1) + '</small><h3>' + esc(d[0]) + '</h3><p>' + esc(d[1]) + '</p><span class="domain-arrow">↗</span></button>'
   ).join('');
+  $('#domainGrid [data-domain]').forEach(button => button.addEventListener('click', () => {
+    state.domain = button.dataset.domain;
+    state.savedOnly = false;
+    $('#savedOnly').textContent = 'Kỹ năng đã lưu ☆';
+    renderFilters();
+    renderSkills();
+  }));
 }
 function renderFilters() {
   const available = new Set(state.skills.map(s => s.domain));
@@ -62,7 +69,7 @@ function renderFilters() {
   $('#filters').innerHTML = domains.map(d =>
     '<button class="filter ' + (d === state.domain ? 'active' : '') + '" data-domain="' + esc(d) + '">' + esc(d) + '</button>'
   ).join('');
-  $$('[data-domain]').forEach(button => button.addEventListener('click', () => {
+  $('#filters [data-domain]').forEach(button => button.addEventListener('click', () => {
     state.domain = button.dataset.domain;
     state.savedOnly = false;
     $('#savedOnly').textContent = 'Kỹ năng đã lưu ☆';
@@ -108,7 +115,9 @@ function renderSkills() {
   const visible = state.skills.filter(skill => {
     const domainOK = state.domain === 'Tất cả' || skill.domain === state.domain;
     const savedOK = !state.savedOnly || state.bookmarks.has(skill.id);
-    const haystack = [skill.title, skill.summary, skill.domain, skill.level, skill.when].concat(skill.steps || [], skill.related || []).join(' ').toLocaleLowerCase('vi');
+    const bilingualTerms = (skill.terms || []).flatMap(term => [term.en, term.vi]);
+    const learningTerms = (skill.learningOutcomes || []).concat(skill.prerequisites || []);
+    const haystack = [skill.title, skill.summary, skill.domain, skill.subdomain, skill.level, skill.when, skill.evidenceLabel].concat(skill.steps || [], skill.related || [], bilingualTerms, learningTerms).join(' ').toLocaleLowerCase('vi');
     return domainOK && savedOK && (!query || haystack.includes(query));
   });
   $('#skillGrid').innerHTML = visible.map(skillCard).join('');
