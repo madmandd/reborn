@@ -2,7 +2,7 @@
 
 **Hiểu người. Hiểu cuộc chơi. Chọn cách hành động.**
 
-REBORN là sổ tay kiến thức cá nhân về Marketing, Sales, Tâm lý học & Hành vi, Giao tiếp & Đối nhân, và Đàm phán. Mục tiêu là nối khung lý thuyết với tình huống thực tế, ghi lại điều đã thử và đánh giá kết quả.
+REBORN là hệ thống kiến thức liên kết về Marketing, Sales, Tâm lý học & Hành vi, Cảm xúc và tín hiệu phi ngôn ngữ, Giao tiếp, Đàm phán, Khác biệt cá nhân và Chiến lược.
 
 > REBORN là repository độc lập, không liên quan đến LOSTPROJECT.
 
@@ -10,16 +10,28 @@ REBORN là sổ tay kiến thức cá nhân về Marketing, Sales, Tâm lý họ
 
 https://madmandd.github.io/reborn/
 
-Chỉ xem website là đã triển khai khi workflow **Deploy REBORN to GitHub Pages** hoàn tất thành công trong tab Actions.
+## Tư duy tổ chức
+
+Không xem các lĩnh vực là những ngăn kiến thức biệt lập. REBORN nối chúng thành chuỗi tương tác: **bối cảnh và lợi ích → nhu cầu và động cơ → nhận thức và đánh giá → cảm xúc → tín hiệu quan sát được → giao tiếp và ảnh hưởng → quyết định và hành vi → kết quả và phản hồi**.
+
+Đây là mô hình tư duy có vòng lặp, không phải quy luật dự đoán máy móc. Mỗi chủ đề mới phải được gắn vào lớp cơ chế phù hợp, kết nối với chủ đề lân cận, kèm giới hạn và bằng chứng.
+
+Chi tiết: [Knowledge Architecture](docs/KNOWLEDGE-ARCHITECTURE.md) · [Research & Editorial Standards](docs/RESEARCH-STANDARDS.md).
 
 ## Nội dung hiện có
 
-- 10 chủ đề: marketing nền tảng, customer insight, kinh tế học hành vi, ảnh hưởng có đạo đức, SPIN Selling, xử lý từ chối, giao tiếp/đối nhân, BATNA, OCEAN và tình huống thực chiến.
-- Tìm kiếm nội dung và lọc theo lĩnh vực.
-- Nội dung mở rộng theo từng bài, kèm gợi ý tài liệu nền tảng.
-- Lộ trình học ba giai đoạn.
-- Sổ thực hành lưu bằng localStorage trong trình duyệt hiện tại và xuất được Markdown.
-- Thiết kế responsive, không cần framework hoặc bước build.
+- Marketing và nghiên cứu insight khách hàng.
+- Kinh tế học hành vi, thiên kiến và ảnh hưởng có đạo đức.
+- Sales tư vấn, SPIN, xử lý từ chối.
+- Giao tiếp, lắng nghe, ranh giới và đàm phán BATNA.
+- OCEAN / Big Five và giới hạn của việc suy luận tính cách.
+- Paul Ekman, microexpressions, FACS và giới hạn khi diễn giải tín hiệu khuôn mặt.
+- Case thực tế: bán xe cũ, lốp và dịch vụ chăm sóc xe.
+- Sổ thực hành lưu cục bộ và xuất Markdown.
+
+## Microexpressions: nguyên tắc quan trọng
+
+Microexpressions được đặt tại giao điểm giữa cảm xúc, biểu hiện khuôn mặt và nhận thức xã hội. Đây không phải công cụ tự đủ để phát hiện nói dối. Một biểu hiện có thể gợi ý cần hỏi thêm, nhưng không tự xác định nguyên nhân, ý định hay sự thật. Đọc thêm trong [RB–011 trên trang chủ](https://madmandd.github.io/reborn/#library) và [Research Standards](docs/RESEARCH-STANDARDS.md).
 
 ## Chạy thử trên máy
 
@@ -31,29 +43,16 @@ Mở http://localhost:8000.
 
 ## Triển khai GitHub Pages
 
-Workflow tại .github/workflows/pages.yml triển khai tự động mỗi khi có push lên nhánh main.
+Workflow tại `.github/workflows/pages.yml` triển khai tự động mỗi khi có push lên nhánh `main`. Theo dõi kết quả tại tab Actions. Nếu Pages chưa được cấu hình, vào Settings → Pages → Build and deployment → Source và chọn GitHub Actions.
 
-Nếu Pages chưa được kích hoạt, vào **Settings → Pages → Build and deployment → Source** và chọn **GitHub Actions**. Theo dõi kết quả ở tab **Actions**.
+## Ghi chú và dữ liệu cá nhân
 
-## Nguyên tắc biên tập
+Sổ thực hành lưu bằng `localStorage` trong trình duyệt hiện tại. Dữ liệu không tự đồng bộ giữa thiết bị và không được gửi lên GitHub. Dùng chức năng xuất Markdown để sao lưu. Không lưu thông tin nhạy cảm của người khác.
 
-- Phân biệt dữ kiện, diễn giải và giả thuyết.
-- Không xem một mô hình tâm lý là công cụ đọc vị chắc chắn.
-- Không trình bày kỹ thuật ảnh hưởng như công thức thao túng.
-- Ưu tiên nguồn gốc, giới hạn nghiên cứu và bối cảnh áp dụng.
-- Với case bán hàng, ghi lại bằng chứng và kết quả thực tế; không tự tạo số liệu chuyển đổi.
+## Biên tập và mở rộng
 
-## Dữ liệu thực hành
-
-Ghi chú chỉ lưu trên trình duyệt đang sử dụng. Dữ liệu không tự đồng bộ giữa thiết bị, không được gửi lên GitHub và sẽ mất nếu người dùng xóa dữ liệu trình duyệt. Dùng chức năng **Xuất Markdown** để sao lưu định kỳ. Không lưu thông tin nhạy cảm của người khác.
-
-## Cấu trúc hiện tại
-
-```text
-reborn/
-├── .github/workflows/pages.yml
-├── index.html
-└── README.md
-```
-
-Giao diện và dữ liệu bài học hiện được đóng gói trong index.html để giữ bản triển khai đầu tiên đơn giản, dễ kiểm tra. Khi thư viện phát triển, có thể tách nội dung sang JSON/Markdown và giao diện sang các module riêng.
+- Không gộp dữ kiện, diễn giải và giả thuyết vào cùng một kết luận.
+- Không dùng một tín hiệu phi ngôn ngữ để kết luận nói dối hoặc suy đoán ý định.
+- Không xem OCEAN hay bất kỳ mô hình tính cách nào là nhãn cố định.
+- Nối bài mới với các khái niệm liên quan và ghi rõ điều bài đó không thể chứng minh.
+- Ưu tiên nghiên cứu gốc, tổng quan hệ thống, meta-analysis và tài liệu chuyên môn có phương pháp.
