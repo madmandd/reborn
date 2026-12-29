@@ -25,7 +25,7 @@ REBORN không phải bộ sưu tập mẹo thao túng hoặc công thức đọc
 7. Ứng dụng thương mại (Commercial Application).
 8. Mentalism & trình diễn (Mentalism & Performance).
 
-Danh sách kỹ năng và phạm vi chi tiết được chuẩn hóa tại [docs/DOMAIN-TAXONOMY-v2.md](docs/DOMAIN-TAXONOMY-v2.md).
+Các domain được đóng gói thành năm cụm năng lực cốt lõi và hai nhánh chuyên biệt; mỗi kỹ năng có định nghĩa, trường hợp sử dụng và bài tập có tiêu chí hoàn thành. Xem [Learning Packages](docs/LEARNING-PACKAGES-v1.md) và [Domain Taxonomy](docs/DOMAIN-TAXONOMY-v2.md).
 
 ## Chuẩn biên tập
 
