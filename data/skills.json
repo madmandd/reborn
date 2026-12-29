@@ -195,7 +195,7 @@
   },
   {
     "id": "calibrated-questions",
-    "domain": "Giao tiếp & khơi gợi thông tin (Communication & Elicitation)",
+    "domain": "Giao tiếp & tương tác (Communication & Interaction)",
     "level": "Ứng dụng (Applied)",
     "title": "Câu hỏi mở có định hướng (Calibrated Questions)",
     "summary": "Khám phá ràng buộc, ưu tiên và tiêu chí quyết định mà không biến cuộc nói chuyện thành thẩm vấn.",
@@ -215,7 +215,7 @@
       "elicitation"
     ],
     "source": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/top-10-negotiation-skills/",
-    "domainId": "communication-elicitation",
+    "domainId": "communication-interaction",
     "domainKind": "core",
     "domainOrder": 3,
     "subdomain": "Đặt câu hỏi và phỏng vấn (Questioning & Interviewing)",
@@ -256,7 +256,7 @@
   },
   {
     "id": "tactical-empathy",
-    "domain": "Giao tiếp & khơi gợi thông tin (Communication & Elicitation)",
+    "domain": "Giao tiếp & tương tác (Communication & Interaction)",
     "level": "Ứng dụng (Applied)",
     "title": "Đồng cảm chiến thuật (Tactical Empathy)",
     "summary": "Phản ánh điều đối phương có thể quan tâm để làm rõ vấn đề, không giả vờ đồng ý.",
@@ -276,7 +276,7 @@
       "cold-reading"
     ],
     "source": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/top-10-negotiation-skills/",
-    "domainId": "communication-elicitation",
+    "domainId": "communication-interaction",
     "domainKind": "core",
     "domainOrder": 3,
     "subdomain": "Giao tiếp trong tình huống căng thẳng (Conflict Communication)",
@@ -1056,7 +1056,7 @@
   },
   {
     "id": "active-listening",
-    "domain": "Giao tiếp & khơi gợi thông tin (Communication & Elicitation)",
+    "domain": "Giao tiếp & tương tác (Communication & Interaction)",
     "level": "Nền tảng (Foundation)",
     "title": "Lắng nghe chủ động (Active Listening)",
     "summary": "Tóm tắt, hỏi lại, phản ánh cảm xúc và xác nhận ý chính giúp giảm hiểu lầm và mở ra thông tin cần thiết.",
@@ -1077,7 +1077,7 @@
       "boundaries"
     ],
     "source": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/top-10-negotiation-skills/",
-    "domainId": "communication-elicitation",
+    "domainId": "communication-interaction",
     "domainKind": "core",
     "domainOrder": 3,
     "subdomain": "Kỹ năng lắng nghe (Listening Skills)",
@@ -1120,7 +1120,7 @@
   },
   {
     "id": "rapport",
-    "domain": "Giao tiếp & khơi gợi thông tin (Communication & Elicitation)",
+    "domain": "Giao tiếp & tương tác (Communication & Interaction)",
     "level": "Ứng dụng (Applied)",
     "title": "Thiết lập quan hệ (Rapport Building): tạo sự thoải mái và tin cậy",
     "summary": "Rapport đến từ sự chú ý, tôn trọng, nhịp trao đổi phù hợp và mối quan tâm thật, không phải bắt chước máy móc.",
@@ -1140,7 +1140,7 @@
       "influence"
     ],
     "source": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/top-10-negotiation-skills/",
-    "domainId": "communication-elicitation",
+    "domainId": "communication-interaction",
     "domainKind": "core",
     "domainOrder": 3,
     "subdomain": "Thiết lập quan hệ giao tiếp (Rapport Building)",
@@ -1332,7 +1332,7 @@
   },
   {
     "id": "boundaries",
-    "domain": "Giao tiếp & khơi gợi thông tin (Communication & Elicitation)",
+    "domain": "Giao tiếp & tương tác (Communication & Interaction)",
     "level": "Nền tảng (Foundation)",
     "title": "Ranh giới cá nhân (Personal Boundaries) và giao tiếp quyết đoán",
     "summary": "Phân biệt sự kiện với phán xét, nói nhu cầu rõ ràng, đưa yêu cầu cụ thể và xác định điều mình sẽ làm nếu ranh giới bị vượt.",
@@ -1353,7 +1353,7 @@
       "emotion-regulation"
     ],
     "source": "https://www.cnvc.org/",
-    "domainId": "communication-elicitation",
+    "domainId": "communication-interaction",
     "domainKind": "core",
     "domainOrder": 3,
     "subdomain": "Ranh giới cá nhân và giao tiếp quyết đoán (Boundaries & Assertiveness)",
@@ -1534,7 +1534,7 @@
   },
   {
     "id": "elicitation",
-    "domain": "Giao tiếp & khơi gợi thông tin (Communication & Elicitation)",
+    "domain": "An ninh con người (Human Security)",
     "level": "Ứng dụng (Applied)",
     "title": "Nhận diện kỹ thuật khơi gợi thông tin (Elicitation Awareness)",
     "summary": "Nhận biết khi trò chuyện chuyển dần sang thu thập dữ liệu nhạy cảm như lịch trình, hệ thống, người có quyền và quy trình nội bộ.",
@@ -1554,9 +1554,9 @@
       "osint"
     ],
     "source": "https://www.cyber.gc.ca/en/guidance/social-engineering-itsap00166",
-    "domainId": "communication-elicitation",
+    "domainId": "human-security",
     "domainKind": "core",
-    "domainOrder": 3,
+    "domainOrder": 5,
     "subdomain": "Nhận diện dò hỏi thông tin (Elicitation Awareness)",
     "levelId": "applied",
     "skillType": "defensive-communication-method",
