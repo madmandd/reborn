@@ -475,7 +475,7 @@
     "prerequisites": [
       "nego-prep",
       "batna-zopa",
-      "verification",
+      "objective-criteria",
       "emotion-regulation"
     ],
     "learningOutcomes": [
@@ -2128,8 +2128,8 @@
     "evidenceClass": "practitioner-framework",
     "evidenceLabel": "Khung thực hành (Practitioner Framework)",
     "prerequisites": [
-      "nego-prep",
-      "cognitive-bias"
+      "cognitive-bias",
+      "human-nature"
     ],
     "learningOutcomes": [
       "Phân biệt người quyết định, người ảnh hưởng, người chịu tác động và người nắm thông tin.",
