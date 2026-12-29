@@ -55,3 +55,8 @@ Các domain được đóng gói thành năm cụm năng lực cốt lõi và ha
 Chạy `python3 -m http.server 8000`, sau đó mở http://localhost:8000.
 
 Ghi chú được lưu trong localStorage của trình duyệt hiện tại; không tự đồng bộ giữa thiết bị và không gửi lên GitHub. Có thể xuất ghi chú thành Markdown.
+
+
+## Learning System v2.0
+
+REBORN dùng một lộ trình cốt lõi sáu giai đoạn (30 bài học), hai nhánh chuyên sâu, thư viện tra cứu và Field Lab. Domain là phân loại tri thức, không phải từng khóa học độc lập. Xem [Learning System v2.0](docs/LEARNING-SYSTEM-v2.md).
