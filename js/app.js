@@ -43,7 +43,7 @@ function renderDomains() {
     ['Mentalism & trình diễn (Mentalism & Performance)','Đọc nguội và nghệ thuật trình diễn đọc suy nghĩ; không đại diện khoa học đọc vị.']
   ];
   $('#domainGrid').innerHTML = domains.map((d,i) =>
-    '<a class="domain-card" href="#skills"><small>DOMAIN / 0' + (i+1) + '</small><h3>' + esc(d[0]) + '</h3><p>' + esc(d[1]) + '</p></a>'
+    '<button type="button" class="domain-card ' + (i > 5 ? 'specialization' : '') + '" data-domain="' + esc(d[0]) + '"><small>' + (i > 5 ? 'SPECIALIZATION' : 'CORE DISCIPLINE') + ' / 0' + (i+1) + '</small><h3>' + esc(d[0]) + '</h3><p>' + esc(d[1]) + '</p><span class="domain-arrow">↗</span></button>'
   ).join('');
 }
 function renderFilters() {
