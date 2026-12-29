@@ -45,7 +45,7 @@ function renderDomains() {
   $('#domainGrid').innerHTML = domains.map((d,i) =>
     '<button type="button" class="domain-card ' + (i > 5 ? 'specialization' : '') + '" data-domain="' + esc(d[0]) + '"><small>' + (i > 5 ? 'SPECIALIZATION' : 'CORE DISCIPLINE') + ' / 0' + (i+1) + '</small><h3>' + esc(d[0]) + '</h3><p>' + esc(d[1]) + '</p><span class="domain-arrow">↗</span></button>'
   ).join('');
-  $('#domainGrid [data-domain]').forEach(button => button.addEventListener('click', () => {
+  $$('#domainGrid [data-domain]').forEach(button => button.addEventListener('click', () => {
     state.domain = button.dataset.domain;
     state.savedOnly = false;
     $('#savedOnly').textContent = 'Kỹ năng đã lưu ☆';
@@ -69,7 +69,7 @@ function renderFilters() {
   $('#filters').innerHTML = domains.map(d =>
     '<button class="filter ' + (d === state.domain ? 'active' : '') + '" data-domain="' + esc(d) + '">' + esc(d) + '</button>'
   ).join('');
-  $('#filters [data-domain]').forEach(button => button.addEventListener('click', () => {
+  $$('#filters [data-domain]').forEach(button => button.addEventListener('click', () => {
     state.domain = button.dataset.domain;
     state.savedOnly = false;
     $('#savedOnly').textContent = 'Kỹ năng đã lưu ☆';
