@@ -1725,8 +1725,8 @@
     "evidenceClass": "practitioner-framework",
     "evidenceLabel": "Khung thực hành (Practitioner Framework)",
     "prerequisites": [
-      "human-nature",
-      "nego-prep"
+      "nego-prep",
+      "cognitive-bias"
     ],
     "learningOutcomes": [
       "Phân biệt người quyết định, người ảnh hưởng, người chịu tác động và người nắm thông tin.",

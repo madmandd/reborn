@@ -2,6 +2,33 @@ const state = { skills: [], scenarios: [], domain: 'Tất cả', query: '', save
 const $ = (q, root = document) => root.querySelector(q);
 const $$ = (q, root = document) => Array.from(root.querySelectorAll(q));
 const esc = value => String(value == null ? '' : value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const skillTypeLabels = {
+  framework: 'Khung thực hành (Framework)',
+  technique: 'Kỹ thuật (Technique)',
+  'communication-method': 'Phương pháp giao tiếp (Communication Method)',
+  'negotiation-framework': 'Khung đàm phán (Negotiation Framework)',
+  'defensive-protocol': 'Quy trình phòng vệ (Defensive Protocol)',
+  'observation-method': 'Phương pháp quan sát (Observation Method)',
+  'observation-framework': 'Khung mô tả quan sát (Observation Framework)',
+  'performance-method': 'Kỹ thuật trình diễn (Performance Method)',
+  'psychological-concept': 'Khái niệm tâm lý học (Psychological Concept)',
+  'personality-model': 'Mô hình tính cách (Personality Model)',
+  'influence-framework': 'Khung phân tích ảnh hưởng (Influence Framework)',
+  'communication-framework': 'Khung truyền đạt (Communication Framework)',
+  'interpersonal-protocol': 'Quy trình tương tác cá nhân (Interpersonal Protocol)',
+  'security-concept': 'Khái niệm an ninh (Security Concept)',
+  'security-protocol': 'Quy trình an ninh (Security Protocol)',
+  'defensive-communication-method': 'Phương pháp giao tiếp phòng vệ (Defensive Communication Method)',
+  'security-method': 'Phương pháp tự kiểm toán an ninh (Security Self-Audit Method)',
+  'research-method': 'Phương pháp nghiên cứu khách hàng (Research Method)',
+  'sales-framework': 'Khung bán hàng (Sales Framework)',
+  'sales-method': 'Phương pháp chẩn đoán bán hàng (Sales Method)',
+  'marketing-framework': 'Khung marketing (Marketing Framework)',
+  'interpretive-framework': 'Lăng kính diễn giải (Interpretive Framework)',
+  'strategic-framework': 'Khung phân tích chiến lược (Strategic Framework)',
+  'analytical-model': 'Mô hình phân tích (Analytical Model)',
+  'decision-tool': 'Công cụ cải thiện quyết định (Decision Tool)'
+};
 try { state.bookmarks = new Set(JSON.parse(localStorage.getItem('reborn-bookmarks') || '[]')); } catch (_) {}
 
 function renderDomains() {
@@ -64,7 +91,7 @@ function skillCard(skill) {
     '<button class="expand" data-expand="' + esc(skill.id) + '">Mở playbook ↗</button></div></div>' +
     '<div class="skill-detail" id="detail-' + esc(skill.id) + '" hidden>' +
     '<h4>Phân loại chuyên môn</h4><p>' + esc(trackLabel + ' · ' + (skill.subdomain || '')) + '</p>' +
-    '<h4>Loại tri thức và nền tảng bằng chứng</h4><p>' + esc(skill.skillType || 'Chưa phân loại') + ' · ' + esc(skill.evidenceLabel || 'Chưa được đánh giá') + '</p>' +
+    '<h4>Loại tri thức và nền tảng bằng chứng</h4><p>' + esc(skillTypeLabels[skill.skillType] || skill.skillType || 'Chưa phân loại') + ' · ' + esc(skill.evidenceLabel || 'Chưa được đánh giá') + '</p>' +
     (terms ? '<h4>Thuật ngữ Anh–Việt</h4><ul>' + terms + '</ul>' : '') +
     (outcomes ? '<h4>Đầu ra năng lực</h4><ul>' + outcomes + '</ul>' : '') +
     '<h4>Kiến thức tiên quyết</h4><p>' + (prerequisiteLinks || 'Không yêu cầu kiến thức tiên quyết được khai báo.') + '</p>' +
