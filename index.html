@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=reborn-2.2.0">
+<link rel="stylesheet" href="css/styles.css?v=reborn-2.3.0">
 </head>
 <body>
 <header class="topbar">
@@ -23,12 +23,12 @@
     </a>
     <nav class="main-nav" aria-label="Điều hướng chính">
       <a href="#map">Framework</a>
-      <a href="#domains">Lộ trình học</a>
+      <a href="#domains">Lộ trình chính</a>
       <a href="#skills">Knowledge</a>
-      <a href="#academy">Academy</a>
+      <a href="#specializations">Chuyên sâu</a>
       <a href="#playbooks">Field Lab</a>
     </nav>
-    <a class="nav-cta" href="#academy">Learning system <span>↗</span></a>
+    <a class="nav-cta" href="#domains">Bắt đầu lộ trình <span>↗</span></a>
   </div>
 </header>
 
@@ -57,8 +57,8 @@
     </aside>
   </div>
   <div class="wrap hero-metrics">
-    <div><strong>05</strong><span>CORE LEARNING CLUSTERS</span></div>
-    <div><strong>36</strong><span>LESSONS WITH EXERCISES</span></div>
+    <div><strong>06</strong><span>CORE STAGES</span></div>
+    <div><strong>30</strong><span>CORE LESSONS</span></div>
     <div><strong>08</strong><span>FIELD PLAYBOOKS</span></div>
     <div><strong>02</strong><span>SPECIALIZATION TRACKS</span></div>
   </div>
@@ -78,12 +78,12 @@
     <div class="side-group">
       <small>INTELLIGENCE</small>
       <a href="#map"><span>01</span> Framework</a>
-      <a href="#domains"><span>02</span> Lộ trình học</a>
-      <a href="#skills"><span>03</span> Knowledge library</a>
+      <a href="#domains"><span>02</span> Lộ trình chính</a>
+      <a href="#skills"><span>04</span> Reference library</a>
     </div>
     <div class="side-group">
       <small>DEVELOPMENT</small>
-      <a href="#academy"><span>04</span> Academy</a>
+      <a href="#specializations"><span>03</span> Nhánh chuyên sâu</a>
       <a href="#playbooks"><span>05</span> Field lab</a>
       <a href="#fieldbook"><span>06</span> Field notes</a>
     </div>
@@ -121,118 +121,34 @@
 
     <section class="section" id="domains">
       <div class="section-heading">
-        <div><p class="eyebrow section-index">02 / LEARNING PATHS</p><h2>Chọn năng lực cần xây.<br><em>Biết mình sẽ học gì và làm gì.</em></h2></div>
-        <p class="section-intro">Tám domain được đóng gói thành năm cụm năng lực cốt lõi và hai nhánh chuyên biệt. Mỗi cụm có mục đích, thứ tự học, đầu ra và một bài tập tổng hợp để bắt đầu.</p>
+        <div><p class="eyebrow section-index">02 / CORE CURRICULUM</p><h2>Đi theo lộ trình.<br><em>Không phải chọn ngẫu nhiên.</em></h2></div>
+        <p class="section-intro">Lộ trình chính gồm sáu giai đoạn, đi từ nền tảng nhận thức đến quan sát, giao tiếp, phân tích chiến lược, đàm phán và phòng vệ. Học theo thứ tự; mỗi giai đoạn có bài học và checkpoint riêng.</p>
       </div>
-      <div class="learning-guide">
-        <article><span>01</span><div><b>Chọn mục tiêu</b><p>Chọn cụm phù hợp với vấn đề bạn đang cần giải quyết.</p></div></article>
-        <article><span>02</span><div><b>Học theo thứ tự</b><p>Bắt đầu từ kiến thức nền, sau đó mới chuyển sang kỹ thuật nâng cao.</p></div></article>
-        <article><span>03</span><div><b>Làm bài tập</b><p>Hoàn thành đầu ra và tự đối chiếu với tiêu chí đạt yêu cầu.</p></div></article>
+      <div class="curriculum-overview">
+        <div><small>CORE CURRICULUM</small><strong>06 giai đoạn</strong><span>30 bài học cốt lõi</span></div>
+        <p><b>Cách học:</b> mở giai đoạn 01, học các bài theo thứ tự, hoàn thành checkpoint rồi mới chuyển sang giai đoạn tiếp theo. Có thể tra cứu bất kỳ bài nào trong thư viện, nhưng lộ trình khuyến nghị vẫn giữ thứ tự này.</p>
       </div>
-      <div class="domain-legend"><span><i class="legend-core"></i> 05 CỤM CỐT LÕI</span><span><i class="legend-special"></i> 02 NHÁNH CHUYÊN BIỆT</span></div>
-      <div class="domain-grid bundle-grid" id="domainGrid"></div>
-      <p class="domain-instruction">Chọn <b>Học cụm này</b> để chỉ xem các bài học thuộc cụm năng lực đó trong thư viện bên dưới.</p>
+      <div class="curriculum-path" id="domainGrid"></div>
     </section>
-    <section class="section academy-section" id="academy">
+    <section class="section specialization-section" id="specializations">
       <div class="section-heading">
-        <div><p class="eyebrow section-index">03 / LEARNING ARCHITECTURE</p><h2>Knowledge becomes<br><em>capability.</em></h2></div>
-        <p class="section-intro">Academy được tổ chức theo chương trình, học phần, bài học và thực hành. Đây là kiến trúc khóa học và giao diện xem trước; đăng ký, thanh toán và quyền truy cập sẽ cần backend riêng.</p>
+        <div><p class="eyebrow section-index">03 / ELECTIVE TRACKS</p><h2>Chuyên sâu<br><em>sau nền tảng.</em></h2></div>
+        <p class="section-intro">Đây là hai nhánh tự chọn, không phải giai đoạn bắt buộc và không nằm ngang hàng với sáu giai đoạn cốt lõi. Chọn theo mục tiêu nghề nghiệp hoặc sở thích chuyên môn.</p>
       </div>
-      <div class="academy-banner">
-        <div>
-          <div class="academy-label"><span class="live-dot"></span> ACADEMY / COURSE BLUEPRINT</div>
-          <h3>Học theo năng lực.<br><em>Không học theo mẹo rời rạc.</em></h3>
-          <p>Mỗi chương trình đi từ nền tảng đến ứng dụng, có mục tiêu đầu ra, bài tập, đánh giá và liên kết tới thư viện tri thức.</p>
-        </div>
-        <div class="academy-stamp"><span>REBORN</span><strong>ACADEMY</strong><small>LEARN / APPLY / REVIEW</small></div>
-      </div>
-      <div class="course-grid">
-        <details class="course-card" open>
-          <summary>
-            <div class="course-top"><span>COURSE 01 / CORE</span><span class="course-state">COURSE BLUEPRINT</span></div>
-            <div class="course-title"><h3>Behavioral Intelligence</h3><span class="course-number">01</span></div>
-            <p>Khoa học hành vi và năng lực quan sát con người có kỷ luật.</p>
-            <div class="course-meta"><span>FOUNDATION → ADVANCED</span><span>06 MODULES</span></div>
-            <span class="course-toggle">+</span>
-          </summary>
-          <div class="course-content">
-            <p class="course-outcome">Đầu ra: phân biệt dữ kiện quan sát với diễn giải, hiểu thiên kiến và xây giả thuyết có thể kiểm chứng.</p>
-            <ol>
-              <li><a href="#skill-cognitive-bias">Cognitive Biases — Thiên kiến nhận thức</a></li>
-              <li><a href="#skill-ocean">Big Five / OCEAN — Mô hình Năm yếu tố</a></li>
-              <li><a href="#skill-emotion-regulation">Emotion Regulation — Điều tiết cảm xúc</a></li>
-              <li><a href="#skill-baseline-reading">Behavioral Baseline — Mức nền hành vi</a></li>
-              <li><a href="#skill-voice-signals">Paralinguistics — Đặc trưng cận ngôn ngữ</a></li>
-              <li><a href="#skill-microexpressions">Microexpressions & FACS — Vi biểu cảm và mã hóa cơ mặt</a></li>
-            </ol>
-            <a class="course-link" href="#skills">Mở thư viện kiến thức <span>↗</span></a>
-          </div>
-        </details>
-
-        <details class="course-card">
-          <summary>
-            <div class="course-top"><span>COURSE 02 / CORE</span><span class="course-state">COURSE BLUEPRINT</span></div>
-            <div class="course-title"><h3>Strategic Communication & Negotiation</h3><span class="course-number">02</span></div>
-            <p>Giao tiếp, gây ảnh hưởng có trách nhiệm và đàm phán có chuẩn bị.</p>
-            <div class="course-meta"><span>FOUNDATION → ADVANCED</span><span>09 MODULES</span></div>
-            <span class="course-toggle">+</span>
-          </summary>
-          <div class="course-content">
-            <p class="course-outcome">Đầu ra: xây dựng cuộc hội thoại có mục tiêu, khám phá lợi ích, thiết kế đề nghị và bảo vệ giới hạn.</p>
-            <ol>
-              <li><a href="#skill-active-listening">Active Listening — Lắng nghe chủ động</a></li>
-              <li><a href="#skill-rapport">Rapport Building — Thiết lập quan hệ</a></li>
-              <li><a href="#skill-calibrated-questions">Calibrated Questions — Câu hỏi mở có định hướng</a></li>
-              <li><a href="#skill-tactical-empathy">Tactical Empathy — Đồng cảm chiến thuật</a></li>
-              <li><a href="#skill-influence">Social Influence — Ảnh hưởng xã hội</a></li>
-              <li><a href="#skill-nego-prep">Negotiation Preparation — Chuẩn bị đàm phán</a></li>
-              <li><a href="#skill-batna-zopa">BATNA & ZOPA — Phương án thay thế và vùng thỏa thuận</a></li>
-              <li><a href="#skill-anchoring">Anchoring — Hiệu ứng neo</a></li>
-              <li><a href="#skill-meso">MESO — Nhiều đề nghị tương đương đồng thời</a></li>
-            </ol>
-            <a class="course-link" href="#skills">Mở thư viện kiến thức <span>↗</span></a>
-          </div>
-        </details>
-
-        <details class="course-card">
-          <summary>
-            <div class="course-top"><span>COURSE 03 / CORE</span><span class="course-state">COURSE BLUEPRINT</span></div>
-            <div class="course-title"><h3>Human Security & Social Engineering Defense</h3><span class="course-number">03</span></div>
-            <p>Nhận diện mối đe dọa nhắm vào con người và bảo vệ tài sản số, thông tin, quyền truy cập.</p>
-            <div class="course-meta"><span>FOUNDATION → APPLIED</span><span>05 MODULES</span></div>
-            <span class="course-toggle">+</span>
-          </summary>
-          <div class="course-content">
-            <p class="course-outcome">Đầu ra: lập threat model, xác minh độc lập, giảm rò rỉ thông tin và ứng phó khi có sự cố.</p>
-            <ol>
-              <li><a href="#skill-social-engineering">Social Engineering — Kỹ nghệ xã hội</a></li>
-              <li><a href="#skill-verification">Independent Verification — Xác minh độc lập</a></li>
-              <li><a href="#skill-elicitation">Elicitation Awareness — Nhận diện dò hỏi thông tin</a></li>
-              <li><a href="#skill-osint">OSINT Self-Audit — Tự kiểm toán dấu chân số</a></li>
-              <li><a href="#skill-incident-response">Incident Response — Ứng phó sự cố</a></li>
-            </ol>
-            <a class="course-link" href="#skills">Mở thư viện kiến thức <span>↗</span></a>
-          </div>
-        </details>
-      </div>
-      <div class="specialization-row">
-        <div><small>SPECIALIZATION / A</small><strong>Commercial Application</strong><p>Customer Discovery · SPIN Selling · Objection Handling · STP</p></div>
-        <div><small>SPECIALIZATION / B</small><strong>Mentalism & Performance</strong><p>Cold Reading · Barnum/Forer Effect · Mentalism</p></div>
-      </div>
-      <div class="academy-notice"><span>ACCESS MODEL / FUTURE PHASE</span><p>Chưa bật đăng ký hoặc mở khóa trả phí. Khi triển khai sẽ cần tài khoản, xác thực giao dịch, entitlement phía máy chủ và quản lý tiến độ học tập. Không sử dụng trạng thái khóa giả ở trình duyệt.</p></div>
+      <div class="specialization-intro"><b>Điều kiện khuyến nghị</b><p>Hoàn thành nền tảng và các kỹ năng tiên quyết trước khi đi vào bài chuyên sâu. Các bài vẫn có thể tra cứu riêng trong thư viện.</p></div>
+      <div class="specialization-grid" id="trackGrid"></div>
     </section>
-
     <section class="section" id="skills">
       <div class="section-heading">
-        <div><p class="eyebrow section-index">04 / LESSON LIBRARY</p><h2>Định nghĩa rõ.<br><em>Thực hành đúng việc.</em></h2></div>
-        <p class="section-intro">Mỗi bài học bắt đầu bằng định nghĩa, sau đó là trường hợp nên sử dụng, bài tập có hướng dẫn, đầu ra cụ thể và tiêu chí tự kiểm tra. Chọn một cụm ở trên hoặc lọc theo domain.</p>
+        <div><p class="eyebrow section-index">04 / REFERENCE LIBRARY</p><h2>Tra cứu theo nhu cầu.<br><em>Không thay thế lộ trình chính.</em></h2></div>
+        <p class="section-intro">Thư viện dùng để tìm nhanh một khái niệm hoặc bài học cụ thể. Để học tuần tự, hãy bắt đầu tại Core Curriculum phía trên.</p>
       </div>
       <div class="library-toolbar">
         <label class="searchbox"><span>⌕</span><input type="search" id="search" placeholder="Tìm BATNA, cold reading, FACS, elicitation, framing…"></label>
         <button class="filter saved-toggle" id="savedOnly">Kỹ năng đã lưu ☆</button>
       </div>
       <div class="filters" id="filters"></div>
-      <div class="bundle-status" id="bundleStatus" hidden></div>
+      <div class="bundle-status" id="lessonFocusStatus" hidden></div>
       <div class="catalog-meta"><span id="skillCount">ĐANG TẢI THƯ VIỆN</span><span>KNOWLEDGE → PRACTICE → FIELD TEST</span></div>
       <div class="skill-grid" id="skillGrid"></div>
       <div class="empty" id="empty">Không tìm thấy kỹ năng phù hợp.</div>
@@ -330,6 +246,6 @@
 </footer>
 
 <div id="loading" class="wrap loading">Đang nạp thư viện REBORN…</div>
-<script src="js/app.js?v=reborn-2.2.1" defer></script>
+<script src="js/app.js?v=reborn-2.3.0" defer></script>
 </body>
 </html>
