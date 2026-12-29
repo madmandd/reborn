@@ -14,9 +14,9 @@ Elicitation Awareness được xếp vào An ninh con người vì chương trì
 |---|---|---|---|
 | 01 | Khoa học hành vi (Behavioral Science) | Tâm lý học nhân cách, thiên kiến nhận thức, cảm xúc và cơ chế đánh giá | Cốt lõi |
 | 02 | Quan sát hành vi (Behavioral Observation) | Ngôn ngữ cơ thể, mức nền, cụm tín hiệu, vi biểu cảm/FACS và cận ngôn ngữ | Cốt lõi |
-| 03 | Giao tiếp & tương tác (Communication & Interaction) | Lắng nghe, rapport, đặt câu hỏi, đồng cảm chiến thuật, ranh giới và nhận diện dò hỏi | Cốt lõi |
+| 03 | Giao tiếp & tương tác (Communication & Interaction) | Lắng nghe, rapport, đặt câu hỏi, đồng cảm chiến thuật, ranh giới và giao tiếp quyết đoán | Cốt lõi |
 | 04 | Ảnh hưởng & đàm phán (Influence & Negotiation) | Ảnh hưởng xã hội, định khung, hoạch định, BATNA/ZOPA, đề nghị, nhượng bộ và phòng vệ | Cốt lõi |
-| 05 | An ninh con người (Human Security) | Mô hình đe dọa con người, xác minh, OSINT phòng vệ và ứng phó sự cố | Cốt lõi |
+| 05 | An ninh con người (Human Security) | Mô hình đe dọa con người, Elicitation Awareness, xác minh, OSINT phòng vệ và ứng phó sự cố | Cốt lõi |
 | 06 | Tư duy chiến lược (Strategic Analysis) | Động cơ và quyền lực, phân tích bên liên quan, lý thuyết trò chơi, hiệu chỉnh quyết định | Cốt lõi |
 | 07 | Ứng dụng thương mại (Commercial Application) | Khám phá khách hàng, bán hàng tư vấn, xử lý phản đối và định vị | Nhánh chuyên biệt |
 | 08 | Mentalism & trình diễn (Mentalism & Performance) | Cold reading và nghệ thuật trình diễn tạo ấn tượng đọc suy nghĩ | Nhánh chuyên biệt |
@@ -77,7 +77,7 @@ Cấp độ phản ánh độ phức tạp của năng lực, không biểu th�
 
 ## Lộ trình khuyến nghị
 
-**Lộ trình cốt lõi:** Khoa học hành vi → Quan sát hành vi → Giao tiếp & khơi gợi thông tin → Ảnh hưởng & đàm phán → An ninh con người → Tư duy chiến lược.
+**Lộ trình theo cụm năng lực:** Hiểu con người & quan sát hành vi → Giao tiếp & xử lý tương tác → Ảnh hưởng & đàm phán → Phân tích tình huống & tư duy chiến lược → An ninh con người & phòng vệ. Hai nhánh chuyên biệt là Ứng dụng thương mại và Mentalism & trình diễn.
 
 **Nhánh thương mại:** Customer Discovery → Jobs-to-be-Done → SPIN Selling → Objection Handling → STP & Marketing Mix.
 
