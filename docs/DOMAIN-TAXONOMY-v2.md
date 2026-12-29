@@ -90,3 +90,8 @@ Cấp độ phản ánh độ phức tạp của năng lực, không biểu th�
 - Cold reading và mentalism là kỹ thuật trình diễn/hiện tượng tương tác, không được quảng bá thành khả năng siêu nhiên hoặc công cụ chẩn đoán.
 - Social engineering được học theo mô hình đe dọa, nhận diện, xác minh, phòng vệ và mô phỏng có ủy quyền; không xuất bản quy trình lừa đảo hoặc xâm nhập trái phép.
 - Các kỹ thuật ảnh hưởng và đàm phán phải giữ quyền lựa chọn, minh bạch điều kiện và không khai thác người dễ tổn thương.
+
+
+## Vị trí trong Learning System v2.0
+
+Domain là nhãn phân loại kiến thức, không phải đơn vị khóa học. Các domain được phân bổ vào sáu giai đoạn cốt lõi và hai nhánh tự chọn theo [Learning System v2.0](LEARNING-SYSTEM-v2.md).
