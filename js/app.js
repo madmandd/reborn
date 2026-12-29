@@ -44,7 +44,8 @@ const DOMAIN_BUNDLES = [
     "outcome": "Tách dữ kiện quan sát khỏi suy đoán; kiểm tra ít nhất hai giả thuyết thay thế.",
     "start": "Thiên kiến nhận thức → cảm xúc → khác biệt tính cách → mức nền → giọng nói → nét mặt.",
     "task": "Quan sát một cuộc hội thoại tự nguyện trong 3 phút. Ghi dữ kiện nhìn/nghe thấy, viết hai cách giải thích khác nhau và một câu hỏi trung tính để kiểm tra.",
-    "deliverable": "Bảng quan sát: dữ kiện / giả thuyết / câu hỏi kiểm chứng."
+    "deliverable": "Bảng quan sát: dữ kiện / giả thuyết / câu hỏi kiểm chứng.",
+    "fit": "Khi muốn hiểu hành vi mà không vội kết luận ý định."
   },
   {
     "id": "communicate",
@@ -59,7 +60,8 @@ const DOMAIN_BUNDLES = [
     "outcome": "Dẫn dắt cuộc trao đổi rõ mục tiêu, hiểu đúng nhu cầu và giữ giới hạn cá nhân.",
     "start": "Lắng nghe chủ động → rapport → câu hỏi mở → đồng cảm chiến thuật → ranh giới.",
     "task": "Thực hiện cuộc trò chuyện 5 phút với người tham gia tự nguyện. Không ngắt lời; tóm tắt hai lần và hỏi xác nhận trước khi phản hồi.",
-    "deliverable": "Bản tóm tắt vấn đề, nhu cầu và câu hỏi còn mở."
+    "deliverable": "Bản tóm tắt vấn đề, nhu cầu và câu hỏi còn mở.",
+    "fit": "Khi cần lắng nghe, hỏi đúng trọng tâm, xử lý bất đồng hoặc nói rõ giới hạn."
   },
   {
     "id": "influence-negotiate",
@@ -74,7 +76,8 @@ const DOMAIN_BUNDLES = [
     "outcome": "Lập kế hoạch đàm phán có BATNA, điểm dừng, tiêu chí khách quan và phương án trao đổi.",
     "start": "Ảnh hưởng xã hội → chuẩn bị → BATNA/ZOPA → tiêu chí → neo → nhượng bộ → MESO.",
     "task": "Chọn giao dịch rủi ro thấp. Lập mục tiêu, điểm dừng, BATNA; chuẩn bị hai phương án và một điều kiện nhượng bộ.",
-    "deliverable": "Phiếu chuẩn bị đàm phán một trang."
+    "deliverable": "Phiếu chuẩn bị đàm phán một trang.",
+    "fit": "Khi cần thuyết phục minh bạch, thương lượng điều khoản hoặc chống sức ép."
   },
   {
     "id": "strategic-analysis",
@@ -89,7 +92,8 @@ const DOMAIN_BUNDLES = [
     "outcome": "Lập bản đồ bên liên quan và phân tích tình huống bằng nhiều giả thuyết.",
     "start": "Thiên kiến & hiệu chỉnh → động cơ xã hội → bản đồ quyền lực → lý thuyết trò chơi.",
     "task": "Chọn vấn đề trong công việc có ít nhất ba bên. Ghi ai quyết định, ai ảnh hưởng, ai chịu tác động và giả định cần xác minh.",
-    "deliverable": "Bản đồ stakeholder kèm ba giả thuyết cạnh tranh."
+    "deliverable": "Bản đồ stakeholder kèm ba giả thuyết cạnh tranh.",
+    "fit": "Khi vấn đề có nhiều bên, lợi ích xung đột hoặc phụ thuộc lẫn nhau."
   },
   {
     "id": "human-security",
@@ -104,7 +108,8 @@ const DOMAIN_BUNDLES = [
     "outcome": "Biết dừng hành động rủi ro, xác minh độc lập, giảm phơi lộ thông tin và ứng phó sự cố cơ bản.",
     "start": "Threat model → dò hỏi thông tin → xác minh → OSINT tự kiểm toán → incident response.",
     "task": "Phân tích email hoặc cuộc gọi lừa đảo mẫu đã công khai. Xác định tài sản bị nhắm, thủ pháp gây áp lực, điểm cần xác minh và bước phòng vệ.",
-    "deliverable": "Threat model phòng vệ và checklist xác minh."
+    "deliverable": "Threat model phòng vệ và checklist xác minh.",
+    "fit": "Khi cần bảo vệ tài khoản, tiền, thông tin hoặc xác minh yêu cầu đáng ngờ."
   },
   {
     "id": "commercial",
@@ -119,7 +124,8 @@ const DOMAIN_BUNDLES = [
     "outcome": "Xây hồ sơ khách hàng, quy trình khám phá nhu cầu và định vị giá trị có thể chứng minh.",
     "start": "Customer Discovery → Jobs-to-be-Done → SPIN → xử lý phản đối → STP/4P.",
     "task": "Phỏng vấn ba khách hàng tiềm năng về lần gần nhất họ mua hoặc dùng dịch vụ; phân tích vấn đề, giải pháp thay thế và tiêu chí lựa chọn.",
-    "deliverable": "Bảng insight khách hàng và bản định vị một trang."
+    "deliverable": "Bảng insight khách hàng và bản định vị một trang.",
+    "fit": "Khi nghiên cứu khách hàng, phát triển dịch vụ, bán hàng hoặc định vị thương hiệu."
   },
   {
     "id": "mentalism",
@@ -134,7 +140,8 @@ const DOMAIN_BUNDLES = [
     "outcome": "Phân biệt hiệu ứng trình diễn với bằng chứng tâm lý; xây tiết mục có đồng thuận và giới hạn rõ.",
     "start": "Hiệu ứng Barnum → cold reading → mentalism → phân tích hit/miss.",
     "task": "Phân tích màn trình diễn công khai hoặc viết kịch bản 3–5 phút cho người tham gia tự nguyện; không dùng thông tin riêng tư.",
-    "deliverable": "Bảng phân tích kỹ thuật hoặc kịch bản biểu diễn có quy tắc đồng thuận."
+    "deliverable": "Bảng phân tích kỹ thuật hoặc kịch bản biểu diễn có quy tắc đồng thuận.",
+    "fit": "Khi học trình diễn giải trí và phân tích cold reading có đồng thuận."
   }
 ];
 try { state.bookmarks = new Set(JSON.parse(localStorage.getItem('reborn-bookmarks') || '[]')); } catch (_) {}
@@ -148,6 +155,7 @@ function renderDomains() {
       '<div class="bundle-card-top"><span>' + esc(bundle.kind) + ' / ' + esc(bundle.index) + '</span><span>' + items.length + ' BÀI HỌC</span></div>' +
       '<h3>' + esc(bundle.title) + '</h3><p class="bundle-en">' + esc(bundle.en) + '</p>' +
       '<div class="bundle-block"><small>MỤC ĐÍCH / PURPOSE</small><p>' + esc(bundle.purpose) + '</p></div>' +
+      '<div class="bundle-block"><small>KHI NÀO NÊN HỌC / WHEN TO USE</small><p>' + esc(bundle.fit) + '</p></div>' +
       '<div class="bundle-block"><small>ĐẦU RA / OUTCOME</small><p>' + esc(bundle.outcome) + '</p></div>' +
       '<div class="bundle-block"><small>THỨ TỰ HỌC / LEARNING ORDER</small><p>' + esc(bundle.start) + '</p></div>' +
       '<div class="bundle-practice"><small>BÀI TẬP TỔNG HỢP / FIELD EXERCISE</small><p>' + esc(bundle.task) + '</p><b>Đầu ra: ' + esc(bundle.deliverable) + '</b></div>' +
