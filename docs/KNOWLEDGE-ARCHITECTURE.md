@@ -4,7 +4,7 @@
 
 REBORN là cẩm nang **Applied Human Intelligence & Strategic Interaction** — khoa học hành vi ứng dụng, quan sát con người, giao tiếp, ảnh hưởng, đàm phán, an ninh con người và tư duy chiến lược.
 
-Kiến trúc dùng sáu chuyên ngành cốt lõi cùng hai nhánh chuyên biệt. Chi tiết phân loại, cấp độ, song ngữ và nhãn bằng chứng nằm trong [DOMAIN-TAXONOMY-v2.md](DOMAIN-TAXONOMY-v2.md).
+Kiến trúc có sáu domain cốt lõi và hai nhánh chuyên biệt; khi học, các domain tương thích được gom thành năm cụm năng lực cốt lõi và hai nhánh chuyên biệt. Chi tiết nằm trong [LEARNING-PACKAGES-v1.md](LEARNING-PACKAGES-v1.md) và [DOMAIN-TAXONOMY-v2.md](DOMAIN-TAXONOMY-v2.md).
 
 ## Mô hình năng lực
 
