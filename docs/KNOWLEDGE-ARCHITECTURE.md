@@ -62,3 +62,8 @@ Chỉ bổ sung kỹ năng mới khi:
 3. Có nguồn phù hợp với từng tuyên bố.
 4. Mô tả được đầu ra năng lực và giới hạn.
 5. Không trùng với kỹ năng đã tồn tại; nếu trùng, mở rộng bài hiện có.
+
+
+## Learning System v2.0
+
+Lộ trình học chính thức gồm một Core Curriculum sáu giai đoạn, hai Elective Tracks, một Reference Library để tra cứu và một Field Lab để luyện tình huống. Không nhân đôi lộ trình bằng cách coi domain là khóa học độc lập. Xem [Learning System v2.0](LEARNING-SYSTEM-v2.md).
