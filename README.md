@@ -1,45 +1,57 @@
 # REBORN — Personal Field Manual
 
-**Hiểu cuộc chơi. Đọc tình huống. Giữ quyền lựa chọn.**
-
-REBORN là cẩm nang năng lực cá nhân liên kết các kỹ năng về đàm phán, quan sát con người, microexpressions/FACS, cold reading/mentalism, giao tiếp, ảnh hưởng, human security/social engineering defense, marketing, sales, chiến lược và tự chủ.
+**Applied Human Intelligence & Strategic Interaction**  
+*Cẩm nang về khoa học hành vi, quan sát con người, giao tiếp, ảnh hưởng, đàm phán, an ninh con người và tư duy chiến lược.*
 
 Website: https://madmandd.github.io/reborn/
 
-## Cách tổ chức
+## Định vị
 
-Không dùng danh sách môn học biệt lập. Nội dung được nối theo cơ chế: **Bối cảnh & lợi ích → nhu cầu & động cơ → nhận thức → cảm xúc → tín hiệu quan sát → tương tác → quyết định & hành vi → kết quả & phản hồi.**
+REBORN là hệ thống tri thức và thực hành giúp người học hiểu hành vi, quan sát có kỷ luật, giao tiếp và đàm phán có chiến lược, nhận diện kỹ nghệ xã hội, bảo vệ quyền tự chủ và cải thiện chất lượng quyết định.
 
-## Thư viện
+REBORN không phải bộ sưu tập mẹo thao túng hoặc công thức đọc vị. Nội dung phải phân biệt nghiên cứu khoa học, khung thực hành, lăng kính diễn giải và kỹ thuật trình diễn.
 
-- Negotiation: BATNA, ZOPA, chuẩn bị, tactical empathy, calibrated questions, anchoring, nhượng bộ có điều kiện, MESO, tiêu chí khách quan và phòng vệ hardball.
-- Human reading: body language, baseline/clusters, microexpressions/FACS, giọng nói, cold reading, Barnum/Forer effect, mentalism và OCEAN.
-- Communication & influence: active listening, rapport, influence principles, framing/rhetoric, xung đột và ranh giới.
-- Human Security: social engineering, elicitation awareness, OSINT self-audit, xác minh độc lập và ứng phó sự cố.
-- Marketing & Sales: customer discovery, JTBD, SPIN, objection handling, STP và định vị.
-- Strategy: human nature, power mapping và game theory.
-- Self-mastery: emotion regulation, cognitive bias và decision journal.
+## Chuyên ngành
 
-## Ethical and security boundaries
+**Sáu chuyên ngành cốt lõi**
+1. Khoa học hành vi (Behavioral Science).
+2. Quan sát hành vi (Behavioral Observation).
+3. Giao tiếp & khơi gợi thông tin (Communication & Elicitation).
+4. Ảnh hưởng & đàm phán (Influence & Negotiation).
+5. An ninh con người (Human Security).
+6. Tư duy chiến lược (Strategic Analysis).
 
-Human hacking được tổ chức theo hướng hiểu threat model, nhận diện lạm dụng niềm tin, tự kiểm toán và phòng vệ. Mọi mô phỏng red-team cần có ủy quyền, phạm vi và quy tắc rõ ràng. Không dùng REBORN để thu thập trái phép thông tin xác thực, xâm nhập, lừa đảo hoặc doxxing.
+**Hai nhánh chuyên biệt**
+7. Ứng dụng thương mại (Commercial Application).
+8. Mentalism & trình diễn (Mentalism & Performance).
 
-Cold reading và mentalism phân biệt rõ biểu diễn có đồng thuận với hành vi giả mạo năng lực để trục lợi. Tín hiệu khuôn mặt và body language là dữ liệu cần kiểm tra, không phải máy phát hiện nói dối.
+Danh sách kỹ năng và phạm vi chi tiết được chuẩn hóa tại [docs/DOMAIN-TAXONOMY-v2.md](docs/DOMAIN-TAXONOMY-v2.md).
 
-## Chạy local
+## Chuẩn biên tập
 
-Chạy lệnh `python3 -m http.server 8000`, sau đó mở http://localhost:8000.
+- Tên tiếng Việt đi trước, thuật ngữ tiếng Anh giữ trong ngoặc hoặc trong phần giải nghĩa.
+- Mỗi kỹ năng có chuyên ngành, tiểu lĩnh vực, cấp độ, kiến thức tiên quyết, đầu ra năng lực và liên kết chéo.
+- Nhãn bằng chứng mô tả loại nền tảng tri thức, không phải điểm số độ đúng.
+- Dùng ít nhất ba nguồn có thẩm quyền khi có thể cho các bài nghiên cứu chuyên sâu; nguồn phải hỗ trợ đúng tuyên bố.
+- Không suy đoán nói dối, ý định hoặc tính cách từ một cử chỉ, nét mặt hay thay đổi giọng nói.
+- Social engineering tập trung vào threat model, nhận diện, xác minh và phòng vệ; mô phỏng tấn công phải có ủy quyền.
+- Cold reading và mentalism phải được phân biệt với khoa học đánh giá con người và giới hạn rõ về đồng thuận.
 
 ## Cấu trúc
 
-- `index.html`: khung giao diện.
-- `css/styles.css`: giao diện responsive.
-- `js/app.js`: tìm kiếm, lọc, playbooks, bookmark và field notes.
-- `data/skills.json`: thư viện kỹ năng.
+- `index.html`: khung website.
+- `css/styles.css`: giao diện và responsive.
+- `js/app.js`: tìm kiếm, lọc chuyên ngành, playbook, thuật ngữ song ngữ, tiên quyết, bookmark và field notes.
+- `data/skills.json`: thư viện kỹ năng với schema phân loại v2.
 - `data/scenarios.json`: playbook theo tình huống.
-- `docs/KNOWLEDGE-ARCHITECTURE.md`: mô hình liên kết.
-- `docs/RESEARCH-STANDARDS.md`: chuẩn biên tập và kiểm chứng.
+- `docs/DOMAIN-TAXONOMY-v2.md`: taxonomy và chuẩn phân loại.
+- `docs/KNOWLEDGE-ARCHITECTURE.md`: kiến trúc tri thức.
+- `docs/RESEARCH-STANDARDS.md`: chuẩn nghiên cứu và kiểm chứng.
 - `docs/OPERATING-MANUAL.md`: quy tắc sử dụng.
 - `docs/TACTICAL-PLAYBOOK.md`: chỉ mục xử lý tình huống.
 
-Ghi chú lưu cục bộ trong trình duyệt bằng localStorage; không tự đồng bộ thiết bị và không gửi lên GitHub. Dùng chức năng xuất Markdown để sao lưu.
+## Chạy local
+
+Chạy `python3 -m http.server 8000`, sau đó mở http://localhost:8000.
+
+Ghi chú được lưu trong localStorage của trình duyệt hiện tại; không tự đồng bộ giữa thiết bị và không gửi lên GitHub. Có thể xuất ghi chú thành Markdown.

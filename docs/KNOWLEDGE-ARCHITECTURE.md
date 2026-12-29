@@ -1,40 +1,64 @@
-# REBORN — Connected Knowledge Architecture
+# REBORN — Connected Knowledge Architecture v2.0
 
-REBORN là hệ thống năng lực, không phải tập hợp môn học biệt lập. Mỗi kỹ năng cần giải thích một cơ chế, cải thiện quyết định, giúp thực hiện nhiệm vụ hoặc phòng vệ trước lạm dụng.
+## Định vị
 
-## Eight-layer model
+REBORN là cẩm nang **Applied Human Intelligence & Strategic Interaction** — khoa học hành vi ứng dụng, quan sát con người, giao tiếp, ảnh hưởng, đàm phán, an ninh con người và tư duy chiến lược.
 
-1. **Context and incentives:** roles, relationships, power, constraints, culture and stakes.
-2. **Needs and motives:** goals, benefits, risks, concerns and avoidance.
-3. **Cognition and appraisal:** attention, memory, beliefs, interpretation and biases.
-4. **Emotion and regulation:** emotional states, appraisal, expression and regulation.
-5. **Observable signals:** facial movements, voice, words, gestures and timing.
-6. **Interaction and influence:** listening, questioning, rapport, persuasion and elicitation.
-7. **Choice and behaviour:** negotiation, purchase, cooperation, refusal, commitment and defense.
-8. **Outcome and feedback:** verification, consequences, revision of assumptions and learning.
+Kiến trúc dùng sáu chuyên ngành cốt lõi cùng hai nhánh chuyên biệt. Chi tiết phân loại, cấp độ, song ngữ và nhãn bằng chứng nằm trong [DOMAIN-TAXONOMY-v2.md](DOMAIN-TAXONOMY-v2.md).
 
-Real interactions loop: responses change context; new information changes beliefs and emotion.
+## Mô hình năng lực
 
-## Domains and bridges
+1. **Behavioral Science — Khoa học hành vi:** hiểu nhận thức, thiên kiến, cảm xúc và khác biệt cá nhân.
+2. **Behavioral Observation — Quan sát hành vi:** ghi nhận tín hiệu bằng mô tả trung tính, so sánh với mức nền và xét bối cảnh.
+3. **Communication & Elicitation — Giao tiếp và khơi gợi thông tin:** lắng nghe, đặt câu hỏi, thiết lập quan hệ và bảo vệ dữ liệu khi tương tác.
+4. **Influence & Negotiation — Ảnh hưởng và đàm phán:** dùng khung thuyết phục, định khung, lập phương án, trao đổi điều khoản và phòng vệ trước áp lực.
+5. **Human Security — An ninh con người:** hiểu mối đe dọa nhắm vào con người, xác minh độc lập, tự kiểm toán dấu chân số và ứng phó sự cố.
+6. **Strategic Analysis — Tư duy chiến lược:** phân tích lợi ích, quyền lực, bên liên quan, phụ thuộc và chất lượng quyết định.
+7. **Commercial Application — Ứng dụng thương mại:** nhánh chuyên biệt về khám phá khách hàng và bán hàng tư vấn.
+8. **Mentalism & Performance — Mentalism và trình diễn:** nhánh chuyên biệt về kỹ thuật sân khấu, cold reading và cơ chế tạo ấn tượng.
 
-| Domain | Main role | Strong links |
-|---|---|---|
-| Negotiation | Interests, alternatives, anchors, concessions, agreements and defense | Incentives, cognition, communication, choices |
-| Human reading | Body language, microexpressions, voice, cold reading, mentalism, personality | Emotion, signals, social perception, bias |
-| Communication and influence | Active listening, rapport, rhetoric, framing, boundaries | Cognition, signals, interaction, choice |
-| Human Security | Social engineering threat models, verification, OSINT self-audit, incident response | Trust, incentives, persuasion, security controls |
-| Marketing and Sales | Customer discovery, JTBD, SPIN, positioning, objection handling | Needs, appraisal, decision, behavior |
-| Strategy and power | Human nature, stakeholder mapping, game theory | Context, incentives, relationships, outcomes |
-| Self-mastery | Emotion regulation, cognitive bias, decision journal | Cognition, emotion, feedback |
+## Mô hình liên kết
 
-## How to add a new skill
+Bối cảnh và lợi ích → nhu cầu và động cơ → nhận thức và cảm xúc → quan sát tín hiệu → giao tiếp và trao đổi thông tin → ảnh hưởng và lựa chọn → kết quả → xác minh và cập nhật giả thuyết.
 
-Every skill needs a context, mechanism, use case, steps, example language/action, defensive counterpart, limitations, links to adjacent skills and source material. Do not add a topic solely because it sounds impressive.
+Đây là vòng lặp phân tích, không phải quy trình tuyến tính cố định. Một dấu hiệu đơn lẻ không đủ để kết luận về động cơ hoặc ý định.
 
-## Interpretive discipline
+## Quy tắc kỹ năng
 
-Signals are evidence to ask better questions, not verdicts. A facial movement, voice change or gesture does not independently reveal deception or hidden intention. Separate observation from interpretation and test claims against context and independent evidence.
+Mỗi kỹ năng phải có:
+- Một chuyên ngành chính và một tiểu lĩnh vực.
+- Cấp độ và kiến thức tiên quyết.
+- Loại tri thức và nhãn nền tảng bằng chứng.
+- Định nghĩa, cơ chế và điều kiện áp dụng.
+- Đầu ra năng lực có thể quan sát.
+- Quy trình thực hành và ứng dụng phòng vệ nếu có.
+- Giới hạn, sai lầm thường gặp và nguồn tham khảo.
+- Thuật ngữ tiếng Anh cùng bản dịch tiếng Việt gần nghĩa.
+- Liên kết chéo bằng ID ổn định.
 
-## Human hacking boundary
+## Phân biệt khoa học, thực hành và trình diễn
 
-Treat social engineering as a cybersecurity threat model. Study patterns to recognize, prevent, report and conduct explicitly authorized awareness simulations. Do not turn the handbook into instructions for credential theft, unauthorized access or exploitation of real people.
+Không đánh đồng:
+- Nghiên cứu khoa học với phương pháp của người hành nghề.
+- Quan sát hành vi với suy luận về ý định.
+- FACS với phát hiện nói dối.
+- Cold reading với phân tích tâm lý có độ tin cậy.
+- Mentalism sân khấu với năng lực siêu nhiên.
+- Social engineering awareness với hướng dẫn tấn công trái phép.
+
+Tín hiệu là dữ liệu để đặt câu hỏi và kiểm tra giả thuyết. Các tuyên bố thực nghiệm phải được hỗ trợ bằng nguồn đúng phạm vi.
+
+## Hợp đồng dữ liệu
+
+Mỗi phần tử trong `data/skills.json` giữ ID hiện tại để không phá vỡ liên kết từ playbook. Trường mới gồm `domainId`, `domainKind`, `domainOrder`, `subdomain`, `levelId`, `skillType`, `evidenceClass`, `evidenceLabel`, `prerequisites`, `learningOutcomes` và `terms`.
+
+`related` tiếp tục dùng làm liên kết ngang. `prerequisites` xác định thứ tự học khuyến nghị. Không dùng `related` thay cho tiên quyết.
+
+## Mở rộng thư viện
+
+Chỉ bổ sung kỹ năng mới khi:
+1. Có năng lực hoặc vấn đề cụ thể cần giải quyết.
+2. Xác định được chuyên ngành chính và tiểu lĩnh vực.
+3. Có nguồn phù hợp với từng tuyên bố.
+4. Mô tả được đầu ra năng lực và giới hạn.
+5. Không trùng với kỹ năng đã tồn tại; nếu trùng, mở rộng bài hiện có.

@@ -1,9 +1,9 @@
 [
   {
     "id": "nego-prep",
-    "domain": "Đàm phán",
-    "level": "Nền tảng",
-    "title": "Chuẩn bị đàm phán: mục tiêu, giới hạn, BATNA",
+    "domain": "Ảnh hưởng & đàm phán (Influence & Negotiation)",
+    "level": "Nền tảng (Foundation)",
+    "title": "Chuẩn bị đàm phán (Negotiation Preparation): mục tiêu, giới hạn và BATNA",
     "summary": "Xác định mục tiêu, điểm dừng, phương án thay thế và các biến số có thể trao đổi trước khi gặp.",
     "when": "Mua bán, lương, hợp đồng, hợp tác hoặc tranh chấp.",
     "steps": [
@@ -20,13 +20,40 @@
       "anchoring",
       "conditional-concessions"
     ],
-    "source": "https://www.pon.harvard.edu/daily/batna/batna-and-dealmaking-negotiations-defending-yourself-against-influence-negotiation-strategies/"
+    "source": "https://www.pon.harvard.edu/daily/batna/batna-and-dealmaking-negotiations-defending-yourself-against-influence-negotiation-strategies/",
+    "domainId": "influence-negotiation",
+    "domainKind": "core",
+    "domainOrder": 4,
+    "subdomain": "Hoạch định đàm phán (Negotiation Planning)",
+    "levelId": "foundation",
+    "skillType": "framework",
+    "evidenceClass": "practitioner-framework",
+    "evidenceLabel": "Khung thực hành (Practitioner Framework)",
+    "prerequisites": [],
+    "learningOutcomes": [
+      "Lập bản chuẩn bị gồm mục tiêu, giới hạn và phương án thay thế.",
+      "Liệt kê các lợi ích và biến số có thể trao đổi trước cuộc đàm phán."
+    ],
+    "terms": [
+      {
+        "en": "Negotiation Preparation",
+        "vi": "Chuẩn bị đàm phán"
+      },
+      {
+        "en": "BATNA",
+        "vi": "Phương án thay thế tốt nhất nếu không đạt thỏa thuận"
+      },
+      {
+        "en": "Reservation Point",
+        "vi": "Ngưỡng chấp nhận cuối cùng / điểm dừng"
+      }
+    ]
   },
   {
     "id": "batna-zopa",
-    "domain": "Đàm phán",
-    "level": "Nền tảng",
-    "title": "BATNA, ZOPA và điểm rút lui",
+    "domain": "Ảnh hưởng & đàm phán (Influence & Negotiation)",
+    "level": "Nền tảng (Foundation)",
+    "title": "BATNA & ZOPA: phương án thay thế tốt nhất và vùng có thể đạt thỏa thuận",
     "summary": "Biết lựa chọn thay thế của mình và giữ quyền từ chối khi giao dịch kém hơn phương án khác.",
     "when": "Giá mua/bán, hợp đồng, lương hoặc hợp tác nhiều bên.",
     "steps": [
@@ -43,13 +70,42 @@
       "anchoring",
       "hardball-defense"
     ],
-    "source": "https://www.pon.harvard.edu/?s=BATNA+ZOPA"
+    "source": "https://www.pon.harvard.edu/?s=BATNA+ZOPA",
+    "domainId": "influence-negotiation",
+    "domainKind": "core",
+    "domainOrder": 4,
+    "subdomain": "Phương án thay thế và vùng thỏa thuận (Negotiation Range)",
+    "levelId": "foundation",
+    "skillType": "framework",
+    "evidenceClass": "practitioner-framework",
+    "evidenceLabel": "Khung thực hành (Practitioner Framework)",
+    "prerequisites": [
+      "nego-prep"
+    ],
+    "learningOutcomes": [
+      "Phân biệt BATNA, điểm dừng và ZOPA.",
+      "Đánh giá một đề nghị dựa trên phương án thay thế thực tế, không dựa vào áp lực."
+    ],
+    "terms": [
+      {
+        "en": "BATNA",
+        "vi": "Best Alternative to a Negotiated Agreement — phương án thay thế tốt nhất nếu không đạt thỏa thuận"
+      },
+      {
+        "en": "ZOPA",
+        "vi": "Zone of Possible Agreement — vùng có thể đạt thỏa thuận"
+      },
+      {
+        "en": "Reservation Point",
+        "vi": "Ngưỡng chấp nhận cuối cùng"
+      }
+    ]
   },
   {
     "id": "anchoring",
-    "domain": "Đàm phán",
-    "level": "Ứng dụng",
-    "title": "Anchoring: neo giá và xử lý neo",
+    "domain": "Ảnh hưởng & đàm phán (Influence & Negotiation)",
+    "level": "Ứng dụng (Applied)",
+    "title": "Hiệu ứng neo (Anchoring): tạo điểm tham chiếu và xử lý neo",
     "summary": "Con số đầu tiên có thể tạo điểm tham chiếu cho thương lượng; neo cần dữ liệu và điều kiện rõ ràng.",
     "when": "Báo giá, mua bán tài sản, lương, định giá dịch vụ.",
     "steps": [
@@ -66,13 +122,43 @@
       "objective-criteria",
       "meso"
     ],
-    "source": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/types-of-negotiation-skills/"
+    "source": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/types-of-negotiation-skills/",
+    "domainId": "influence-negotiation",
+    "domainKind": "core",
+    "domainOrder": 4,
+    "subdomain": "Hiệu ứng nhận thức trong đàm phán (Negotiation Cognition)",
+    "levelId": "applied",
+    "skillType": "technique",
+    "evidenceClass": "research-and-practice",
+    "evidenceLabel": "Nghiên cứu và ứng dụng (Research & Practice)",
+    "prerequisites": [
+      "cognitive-bias",
+      "nego-prep"
+    ],
+    "learningOutcomes": [
+      "Nhận diện khi con số hoặc thông tin ban đầu đang chi phối đánh giá.",
+      "Thiết lập hoặc điều chỉnh điểm tham chiếu bằng tiêu chí so sánh độc lập."
+    ],
+    "terms": [
+      {
+        "en": "Anchoring Effect",
+        "vi": "Hiệu ứng neo"
+      },
+      {
+        "en": "Reference Point",
+        "vi": "Điểm tham chiếu"
+      },
+      {
+        "en": "Reservation Point",
+        "vi": "Ngưỡng chấp nhận"
+      }
+    ]
   },
   {
     "id": "calibrated-questions",
-    "domain": "Đàm phán",
-    "level": "Ứng dụng",
-    "title": "Calibrated questions: câu hỏi mở có định hướng",
+    "domain": "Giao tiếp & khơi gợi thông tin (Communication & Elicitation)",
+    "level": "Ứng dụng (Applied)",
+    "title": "Câu hỏi mở có định hướng (Calibrated Questions)",
     "summary": "Khám phá ràng buộc, ưu tiên và tiêu chí quyết định mà không biến cuộc nói chuyện thành thẩm vấn.",
     "when": "Khi thiếu thông tin hoặc nghe lời từ chối chung chung.",
     "steps": [
@@ -89,13 +175,38 @@
       "spin-selling",
       "elicitation"
     ],
-    "source": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/top-10-negotiation-skills/"
+    "source": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/top-10-negotiation-skills/",
+    "domainId": "communication-elicitation",
+    "domainKind": "core",
+    "domainOrder": 3,
+    "subdomain": "Đặt câu hỏi và phỏng vấn (Questioning & Interviewing)",
+    "levelId": "applied",
+    "skillType": "communication-method",
+    "evidenceClass": "practitioner-framework",
+    "evidenceLabel": "Khung thực hành (Practitioner Framework)",
+    "prerequisites": [
+      "active-listening"
+    ],
+    "learningOutcomes": [
+      "Đặt câu hỏi mở để làm rõ ràng buộc và tiêu chí quyết định.",
+      "Chuyển câu trả lời thành thông tin có thể kiểm tra mà không dẫn dắt hoặc thẩm vấn."
+    ],
+    "terms": [
+      {
+        "en": "Calibrated Questions",
+        "vi": "Câu hỏi mở có chủ đích để làm rõ điều kiện và góc nhìn"
+      },
+      {
+        "en": "Open-ended Question",
+        "vi": "Câu hỏi mở"
+      }
+    ]
   },
   {
     "id": "tactical-empathy",
-    "domain": "Đàm phán",
-    "level": "Ứng dụng",
-    "title": "Tactical empathy: hiểu cảm xúc mà không nhượng bộ",
+    "domain": "Giao tiếp & khơi gợi thông tin (Communication & Elicitation)",
+    "level": "Ứng dụng (Applied)",
+    "title": "Đồng cảm chiến thuật (Tactical Empathy)",
     "summary": "Phản ánh điều đối phương có thể quan tâm để làm rõ vấn đề, không giả vờ đồng ý.",
     "when": "Đối phương phòng thủ, tức giận, lo rủi ro hoặc không được lắng nghe.",
     "steps": [
@@ -112,13 +223,39 @@
       "calibrated-questions",
       "cold-reading"
     ],
-    "source": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/top-10-negotiation-skills/"
+    "source": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/top-10-negotiation-skills/",
+    "domainId": "communication-elicitation",
+    "domainKind": "core",
+    "domainOrder": 3,
+    "subdomain": "Giao tiếp trong tình huống căng thẳng (Conflict Communication)",
+    "levelId": "applied",
+    "skillType": "communication-method",
+    "evidenceClass": "practitioner-framework",
+    "evidenceLabel": "Khung thực hành (Practitioner Framework)",
+    "prerequisites": [
+      "active-listening",
+      "emotion-regulation"
+    ],
+    "learningOutcomes": [
+      "Phản ánh mối bận tâm mà không giả vờ đồng ý hoặc nhượng bộ.",
+      "Kiểm tra cách hiểu với đối phương trước khi đề xuất giải pháp."
+    ],
+    "terms": [
+      {
+        "en": "Tactical Empathy",
+        "vi": "Đồng cảm chiến thuật: nhận diện và phản ánh mối bận tâm để làm rõ vấn đề"
+      },
+      {
+        "en": "Labeling",
+        "vi": "Gọi tên cảm xúc hoặc mối bận tâm dưới dạng giả thuyết"
+      }
+    ]
   },
   {
     "id": "conditional-concessions",
-    "domain": "Đàm phán",
-    "level": "Ứng dụng",
-    "title": "Nhượng bộ có điều kiện",
+    "domain": "Ảnh hưởng & đàm phán (Influence & Negotiation)",
+    "level": "Ứng dụng (Applied)",
+    "title": "Nhượng bộ có điều kiện (Conditional Concessions)",
     "summary": "Mỗi nhượng bộ cần đổi lấy điều khoản có giá trị; tránh giảm giá vô điều kiện.",
     "when": "Đối phương yêu cầu giảm giá, thêm dịch vụ hoặc đổi phạm vi.",
     "steps": [
@@ -135,13 +272,39 @@
       "nego-prep",
       "objective-criteria"
     ],
-    "source": "https://www.pon.harvard.edu/tag/negotiation-tactics/"
+    "source": "https://www.pon.harvard.edu/tag/negotiation-tactics/",
+    "domainId": "influence-negotiation",
+    "domainKind": "core",
+    "domainOrder": 4,
+    "subdomain": "Chiến lược nhượng bộ (Concession Strategy)",
+    "levelId": "applied",
+    "skillType": "negotiation-framework",
+    "evidenceClass": "practitioner-framework",
+    "evidenceLabel": "Khung thực hành (Practitioner Framework)",
+    "prerequisites": [
+      "nego-prep",
+      "batna-zopa"
+    ],
+    "learningOutcomes": [
+      "Định lượng chi phí của một nhượng bộ.",
+      "Gắn mỗi nhượng bộ với điều kiện trao đổi và ghi nhận trong gói thỏa thuận."
+    ],
+    "terms": [
+      {
+        "en": "Concession",
+        "vi": "Sự nhượng bộ"
+      },
+      {
+        "en": "Conditional Concession",
+        "vi": "Nhượng bộ có điều kiện"
+      }
+    ]
   },
   {
     "id": "meso",
-    "domain": "Đàm phán",
-    "level": "Nâng cao",
-    "title": "MESO: nhiều đề nghị tương đương cùng lúc",
+    "domain": "Ảnh hưởng & đàm phán (Influence & Negotiation)",
+    "level": "Nâng cao (Advanced)",
+    "title": "MESO (Multiple Equivalent Simultaneous Offers): nhiều đề nghị tương đương đồng thời",
     "summary": "Đưa 2–3 gói phương án gần tương đương với bạn nhưng khác cấu trúc để khám phá ưu tiên đối phương.",
     "when": "Đàm phán giá, thời hạn, khối lượng, bảo hành hoặc thanh toán.",
     "steps": [
@@ -158,13 +321,40 @@
       "batna-zopa",
       "customer-discovery"
     ],
-    "source": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/types-of-negotiation-skills/"
+    "source": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/types-of-negotiation-skills/",
+    "domainId": "influence-negotiation",
+    "domainKind": "core",
+    "domainOrder": 4,
+    "subdomain": "Thiết kế đề nghị (Offer Design)",
+    "levelId": "advanced",
+    "skillType": "negotiation-framework",
+    "evidenceClass": "practitioner-framework",
+    "evidenceLabel": "Khung thực hành (Practitioner Framework)",
+    "prerequisites": [
+      "nego-prep",
+      "batna-zopa",
+      "objective-criteria"
+    ],
+    "learningOutcomes": [
+      "Thiết kế nhiều gói đề nghị khác cấu trúc nhưng có giá trị gần tương đương với bên đưa ra.",
+      "Dùng phản hồi để hiểu ưu tiên mà không che giấu khác biệt hoặc chi phí."
+    ],
+    "terms": [
+      {
+        "en": "MESO",
+        "vi": "Multiple Equivalent Simultaneous Offers — nhiều đề nghị tương đương được đưa ra đồng thời"
+      },
+      {
+        "en": "Issue Package",
+        "vi": "Gói điều khoản"
+      }
+    ]
   },
   {
     "id": "hardball-defense",
-    "domain": "Đàm phán",
-    "level": "Nâng cao",
-    "title": "Phòng vệ trước hardball tactics",
+    "domain": "Ảnh hưởng & đàm phán (Influence & Negotiation)",
+    "level": "Nâng cao (Advanced)",
+    "title": "Chiến thuật gây áp lực trong đàm phán (Hardball Tactics): nhận diện và phòng vệ",
     "summary": "Nhận biết áp lực thời gian giả, thay đổi điều kiện, đe dọa và yêu cầu chốt ngay.",
     "when": "Bạn cảm thấy bị thúc ép hoặc điều kiện thay đổi sau khi thống nhất.",
     "steps": [
@@ -182,13 +372,41 @@
       "verification",
       "emotion-regulation"
     ],
-    "source": "https://www.pon.harvard.edu/daily/batna/batna-and-dealmaking-negotiations-defending-yourself-against-influence-negotiation-strategies/"
+    "source": "https://www.pon.harvard.edu/daily/batna/batna-and-dealmaking-negotiations-defending-yourself-against-influence-negotiation-strategies/",
+    "domainId": "influence-negotiation",
+    "domainKind": "core",
+    "domainOrder": 4,
+    "subdomain": "Phòng vệ trước chiến thuật gây áp lực (Negotiation Defense)",
+    "levelId": "advanced",
+    "skillType": "defensive-protocol",
+    "evidenceClass": "practitioner-framework",
+    "evidenceLabel": "Khung thực hành (Practitioner Framework)",
+    "prerequisites": [
+      "nego-prep",
+      "batna-zopa",
+      "verification",
+      "emotion-regulation"
+    ],
+    "learningOutcomes": [
+      "Phân biệt dữ kiện, đề nghị, thời hạn thật và thủ thuật gây áp lực.",
+      "Áp dụng quy trình tạm dừng, xác minh, rà soát điều khoản và rút lui khi cần."
+    ],
+    "terms": [
+      {
+        "en": "Hardball Tactics",
+        "vi": "Chiến thuật đàm phán cứng rắn hoặc gây áp lực"
+      },
+      {
+        "en": "Independent Verification",
+        "vi": "Xác minh độc lập"
+      }
+    ]
   },
   {
     "id": "objective-criteria",
-    "domain": "Đàm phán",
-    "level": "Nền tảng",
-    "title": "Tiêu chí khách quan và tiêu chuẩn độc lập",
+    "domain": "Ảnh hưởng & đàm phán (Influence & Negotiation)",
+    "level": "Nền tảng (Foundation)",
+    "title": "Tiêu chí khách quan (Objective Criteria) và chuẩn đánh giá độc lập",
     "summary": "Chuyển tranh luận từ ý kiến sang dữ liệu, quy chuẩn, báo giá so sánh và phép đo có thể kiểm tra.",
     "when": "Bất đồng về giá, chất lượng, trách nhiệm hoặc tiến độ.",
     "steps": [
@@ -205,13 +423,42 @@
       "anchoring",
       "customer-discovery"
     ],
-    "source": "https://www.pon.harvard.edu/tag/negotiation-strategies/"
+    "source": "https://www.pon.harvard.edu/tag/negotiation-strategies/",
+    "domainId": "influence-negotiation",
+    "domainKind": "core",
+    "domainOrder": 4,
+    "subdomain": "Tiêu chuẩn đánh giá độc lập (Objective Standards)",
+    "levelId": "foundation",
+    "skillType": "framework",
+    "evidenceClass": "practitioner-framework",
+    "evidenceLabel": "Khung thực hành (Practitioner Framework)",
+    "prerequisites": [
+      "nego-prep"
+    ],
+    "learningOutcomes": [
+      "Chọn tiêu chí có thể kiểm chứng để đánh giá các phương án.",
+      "Kiểm tra nguồn, thời điểm và điều kiện so sánh của dữ liệu."
+    ],
+    "terms": [
+      {
+        "en": "Objective Criteria",
+        "vi": "Tiêu chí khách quan"
+      },
+      {
+        "en": "Independent Standard",
+        "vi": "Tiêu chuẩn độc lập"
+      },
+      {
+        "en": "Total Cost of Ownership",
+        "vi": "Tổng chi phí sở hữu"
+      }
+    ]
   },
   {
     "id": "baseline-reading",
-    "domain": "Đọc người & tín hiệu",
-    "level": "Nền tảng",
-    "title": "Body language: baseline, cụm tín hiệu và bối cảnh",
+    "domain": "Quan sát hành vi (Behavioral Observation)",
+    "level": "Nền tảng (Foundation)",
+    "title": "Quan sát ngôn ngữ cơ thể (Body Language): mức nền, cụm tín hiệu và bối cảnh",
     "summary": "Ghi nhận thay đổi tương đối so với hành vi thường thấy của chính người đó; không dùng từ điển một cử chỉ bằng một ý nghĩa.",
     "when": "Gặp gỡ, tư vấn, phỏng vấn hoặc xử lý bất đồng.",
     "steps": [
@@ -228,13 +475,46 @@
       "voice-signals",
       "active-listening"
     ],
-    "source": "https://pubmed.ncbi.nlm.nih.gov/30609913/"
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30609913/",
+    "domainId": "behavioral-observation",
+    "domainKind": "core",
+    "domainOrder": 2,
+    "subdomain": "Quan sát phi ngôn ngữ (Nonverbal Observation)",
+    "levelId": "foundation",
+    "skillType": "observation-method",
+    "evidenceClass": "context-dependent",
+    "evidenceLabel": "Phụ thuộc bối cảnh (Context-dependent)",
+    "prerequisites": [
+      "cognitive-bias"
+    ],
+    "learningOutcomes": [
+      "Ghi nhận hành vi quan sát được trước khi diễn giải.",
+      "So sánh thay đổi với mức nền và kiểm tra giả thuyết bằng câu hỏi trung tính."
+    ],
+    "terms": [
+      {
+        "en": "Body Language",
+        "vi": "Ngôn ngữ cơ thể"
+      },
+      {
+        "en": "Baseline",
+        "vi": "Mức nền hành vi của một cá nhân trong bối cảnh cụ thể"
+      },
+      {
+        "en": "Clusters",
+        "vi": "Cụm tín hiệu xuất hiện cùng nhau"
+      },
+      {
+        "en": "Context",
+        "vi": "Bối cảnh"
+      }
+    ]
   },
   {
     "id": "microexpressions",
-    "domain": "Đọc người & tín hiệu",
-    "level": "Nâng cao",
-    "title": "Microexpressions & FACS: mô tả chuyển động, không đọc suy nghĩ",
+    "domain": "Quan sát hành vi (Behavioral Observation)",
+    "level": "Nâng cao (Advanced)",
+    "title": "Vi biểu cảm (Microexpressions) & FACS: mô tả chuyển động cơ mặt, không đọc suy nghĩ",
     "summary": "Học biểu hiện khuôn mặt rất ngắn và Facial Action Coding System như hệ mô tả chuyển động cơ mặt, không phải máy phát hiện nói dối.",
     "when": "Nghiên cứu cảm xúc, quan sát hoặc học tài liệu Paul Ekman.",
     "steps": [
@@ -251,13 +531,42 @@
       "emotion-regulation",
       "cold-reading"
     ],
-    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6640856/"
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6640856/",
+    "domainId": "behavioral-observation",
+    "domainKind": "core",
+    "domainOrder": 2,
+    "subdomain": "Mã hóa chuyển động khuôn mặt (Facial Action Coding)",
+    "levelId": "advanced",
+    "skillType": "observation-framework",
+    "evidenceClass": "context-dependent",
+    "evidenceLabel": "Phụ thuộc bối cảnh (Context-dependent)",
+    "prerequisites": [
+      "baseline-reading"
+    ],
+    "learningOutcomes": [
+      "Phân biệt chuyển động cơ mặt quan sát được với suy luận về cảm xúc.",
+      "Sử dụng FACS như hệ thống mô tả, không xem nó là công cụ phát hiện nói dối."
+    ],
+    "terms": [
+      {
+        "en": "Microexpressions",
+        "vi": "Vi biểu cảm"
+      },
+      {
+        "en": "FACS",
+        "vi": "Facial Action Coding System — Hệ thống mã hóa hoạt động cơ mặt"
+      },
+      {
+        "en": "Action Units",
+        "vi": "Đơn vị hành động cơ mặt"
+      }
+    ]
   },
   {
     "id": "cold-reading",
-    "domain": "Đọc người & tín hiệu",
-    "level": "Nâng cao",
-    "title": "Cold reading: cơ chế, phản hồi và cách không bị dẫn dắt",
+    "domain": "Mentalism & trình diễn (Mentalism & Performance)",
+    "level": "Nâng cao (Advanced)",
+    "title": "Kỹ thuật đọc nguội (Cold Reading): cơ chế phản hồi và cách phòng vệ",
     "summary": "Phân tích mô tả rộng, giả thuyết điều chỉnh, feedback và trí nhớ chọn lọc tạo cảm giác người đọc biết nhiều hơn thực tế.",
     "when": "Nghiên cứu mentalism, thuyết phục hoặc nhận diện lời khẳng định đọc vị.",
     "steps": [
@@ -275,13 +584,48 @@
       "barnum-effect",
       "active-listening"
     ],
-    "source": "https://psi-encyclopedia.spr.ac.uk/articles/cold-reading/"
+    "source": "https://psi-encyclopedia.spr.ac.uk/articles/cold-reading/",
+    "domainId": "mentalism-performance",
+    "domainKind": "specialization",
+    "domainOrder": 8,
+    "subdomain": "Kỹ thuật trình diễn và phân tích giả đọc vị (Cold Reading)",
+    "levelId": "advanced",
+    "skillType": "performance-method",
+    "evidenceClass": "performance-method",
+    "evidenceLabel": "Kỹ thuật trình diễn (Performance Method)",
+    "prerequisites": [
+      "barnum-effect",
+      "active-listening",
+      "cognitive-bias"
+    ],
+    "learningOutcomes": [
+      "Phân biệt cold reading, hot reading và suy luận có bằng chứng.",
+      "Ghi cả nhận định đúng lẫn sai để tránh trí nhớ chọn lọc và cảm giác chính xác giả."
+    ],
+    "terms": [
+      {
+        "en": "Cold Reading",
+        "vi": "Đọc nguội: kỹ thuật trình diễn hoặc suy luận dựa vào phản hồi và thông tin bối cảnh"
+      },
+      {
+        "en": "Hot Reading",
+        "vi": "Đọc nóng: sử dụng thông tin có được từ trước"
+      },
+      {
+        "en": "Feedback Loop",
+        "vi": "Vòng phản hồi"
+      },
+      {
+        "en": "Barnum / Forer Effect",
+        "vi": "Hiệu ứng Barnum / Forer"
+      }
+    ]
   },
   {
     "id": "barnum-effect",
-    "domain": "Đọc người & tín hiệu",
-    "level": "Nền tảng",
-    "title": "Barnum / Forer effect: vì sao mô tả chung nghe rất riêng",
+    "domain": "Khoa học hành vi (Behavioral Science)",
+    "level": "Nền tảng (Foundation)",
+    "title": "Hiệu ứng Barnum/Forer: vì sao mô tả chung có vẻ rất riêng",
     "summary": "Con người có thể chấp nhận mô tả mơ hồ, tích cực hoặc hai chiều như thể chúng chỉ đúng với riêng mình.",
     "when": "Đánh giá lời khuyên, bài test, quảng cáo cá nhân hóa hoặc lời khen.",
     "steps": [
@@ -298,13 +642,40 @@
       "ocean",
       "cognitive-bias"
     ],
-    "source": "https://journals.sagepub.com/doi/10.2466/pr0.1985.57.2.367"
+    "source": "https://journals.sagepub.com/doi/10.2466/pr0.1985.57.2.367",
+    "domainId": "behavioral-science",
+    "domainKind": "core",
+    "domainOrder": 1,
+    "subdomain": "Thiên kiến tự quy chiếu và hiệu ứng mô tả (Self-Reference & Validation)",
+    "levelId": "foundation",
+    "skillType": "psychological-concept",
+    "evidenceClass": "research-literature",
+    "evidenceLabel": "Nghiên cứu học thuật (Research Literature)",
+    "prerequisites": [],
+    "learningOutcomes": [
+      "Nhận diện mô tả mơ hồ có thể áp dụng cho nhiều người.",
+      "Tìm tiêu chí bác bỏ và bằng chứng độc lập trước khi chấp nhận một nhận định cá nhân hóa."
+    ],
+    "terms": [
+      {
+        "en": "Barnum Effect",
+        "vi": "Hiệu ứng Barnum: xu hướng xem mô tả chung là mô tả riêng về bản thân"
+      },
+      {
+        "en": "Forer Effect",
+        "vi": "Hiệu ứng Forer"
+      },
+      {
+        "en": "Subjective Validation",
+        "vi": "Sự xác nhận chủ quan"
+      }
+    ]
   },
   {
     "id": "mentalism",
-    "domain": "Đọc người & tín hiệu",
-    "level": "Nâng cao",
-    "title": "Mentalism: sân khấu, quản lý chú ý và trải nghiệm",
+    "domain": "Mentalism & trình diễn (Mentalism & Performance)",
+    "level": "Nâng cao (Advanced)",
+    "title": "Nghệ thuật trình diễn đọc suy nghĩ (Mentalism): cấu trúc tiết mục và quản lý chú ý",
     "summary": "Mentalism kết hợp cấu trúc tiết mục, lời dẫn, quan sát, trí nhớ và ảo thuật để tạo trải nghiệm đọc suy nghĩ.",
     "when": "Thiết kế tiết mục, thuyết trình hoặc biểu diễn cho khán giả đồng thuận.",
     "steps": [
@@ -322,13 +693,42 @@
       "framing",
       "baseline-reading"
     ],
-    "source": "https://www.ianrowland.com/"
+    "source": "https://www.ianrowland.com/",
+    "domainId": "mentalism-performance",
+    "domainKind": "specialization",
+    "domainOrder": 8,
+    "subdomain": "Nghệ thuật biểu diễn (Performance Art)",
+    "levelId": "advanced",
+    "skillType": "performance-method",
+    "evidenceClass": "performance-method",
+    "evidenceLabel": "Kỹ thuật trình diễn (Performance Method)",
+    "prerequisites": [
+      "cold-reading"
+    ],
+    "learningOutcomes": [
+      "Phân biệt hiệu ứng sân khấu với năng lực đọc suy nghĩ hoặc đánh giá tâm lý có căn cứ.",
+      "Thiết kế tiết mục trong giới hạn đồng thuận, không khai thác bí mật hay tình trạng dễ tổn thương."
+    ],
+    "terms": [
+      {
+        "en": "Mentalism",
+        "vi": "Nghệ thuật trình diễn tạo ấn tượng đọc suy nghĩ"
+      },
+      {
+        "en": "Misdirection",
+        "vi": "Điều hướng sự chú ý"
+      },
+      {
+        "en": "Stagecraft",
+        "vi": "Kỹ thuật dàn dựng và biểu diễn"
+      }
+    ]
   },
   {
     "id": "voice-signals",
-    "domain": "Đọc người & tín hiệu",
-    "level": "Ứng dụng",
-    "title": "Giọng nói và paralinguistics",
+    "domain": "Quan sát hành vi (Behavioral Observation)",
+    "level": "Ứng dụng (Applied)",
+    "title": "Đặc trưng cận ngôn ngữ (Paralinguistic Cues): giọng nói và cách diễn đạt",
     "summary": "Tốc độ, âm lượng, nhịp, khoảng ngắt và ngữ điệu ảnh hưởng cách thông điệp được tiếp nhận; không tự chứng minh nói dối.",
     "when": "Gọi điện tư vấn, thuyết trình, phỏng vấn và đàm phán từ xa.",
     "steps": [
@@ -345,13 +745,50 @@
       "microexpressions",
       "active-listening"
     ],
-    "source": "https://pubmed.ncbi.nlm.nih.gov/30609913/"
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30609913/",
+    "domainId": "behavioral-observation",
+    "domainKind": "core",
+    "domainOrder": 2,
+    "subdomain": "Đặc trưng cận ngôn ngữ (Paralinguistics)",
+    "levelId": "applied",
+    "skillType": "observation-method",
+    "evidenceClass": "context-dependent",
+    "evidenceLabel": "Phụ thuộc bối cảnh (Context-dependent)",
+    "prerequisites": [
+      "baseline-reading"
+    ],
+    "learningOutcomes": [
+      "Mô tả tốc độ, âm lượng, nhịp, cao độ và khoảng ngắt mà không gán ngay ý nghĩa tâm lý.",
+      "Kiểm tra cách diễn giải bằng nội dung lời nói và bối cảnh."
+    ],
+    "terms": [
+      {
+        "en": "Paralinguistics",
+        "vi": "Đặc trưng cận ngôn ngữ"
+      },
+      {
+        "en": "Prosody",
+        "vi": "Ngữ điệu"
+      },
+      {
+        "en": "Pitch",
+        "vi": "Cao độ giọng nói"
+      },
+      {
+        "en": "Pace",
+        "vi": "Tốc độ nói"
+      },
+      {
+        "en": "Pause",
+        "vi": "Khoảng ngắt"
+      }
+    ]
   },
   {
     "id": "ocean",
-    "domain": "Đọc người & tín hiệu",
-    "level": "Nền tảng",
-    "title": "OCEAN / Big Five: hiểu xu hướng, tránh đóng nhãn",
+    "domain": "Khoa học hành vi (Behavioral Science)",
+    "level": "Nền tảng (Foundation)",
+    "title": "Mô hình Năm yếu tố tính cách (Big Five / OCEAN)",
     "summary": "Năm yếu tố mô tả các chiều khác biệt cá nhân. Dùng để hình thành câu hỏi, không khẳng định người khác luôn hành xử theo một cách.",
     "when": "Tự đánh giá, phát triển đội nhóm hoặc phản hồi công việc.",
     "steps": [
@@ -368,13 +805,52 @@
       "baseline-reading",
       "human-nature"
     ],
-    "source": "https://psycnet.apa.org/record/1999-04371-004"
+    "source": "https://psycnet.apa.org/record/1999-04371-004",
+    "domainId": "behavioral-science",
+    "domainKind": "core",
+    "domainOrder": 1,
+    "subdomain": "Tâm lý học nhân cách (Personality Psychology)",
+    "levelId": "foundation",
+    "skillType": "personality-model",
+    "evidenceClass": "research-literature",
+    "evidenceLabel": "Nghiên cứu học thuật (Research Literature)",
+    "prerequisites": [],
+    "learningOutcomes": [
+      "Giải thích năm chiều tính cách như các phổ liên tục, không phải nhãn cố định.",
+      "Dùng mô hình để hình thành giả thuyết và câu hỏi, không chẩn đoán một cá nhân."
+    ],
+    "terms": [
+      {
+        "en": "Big Five",
+        "vi": "Mô hình Năm yếu tố tính cách"
+      },
+      {
+        "en": "Openness",
+        "vi": "Cởi mở với trải nghiệm"
+      },
+      {
+        "en": "Conscientiousness",
+        "vi": "Tận tâm / có trách nhiệm"
+      },
+      {
+        "en": "Extraversion",
+        "vi": "Hướng ngoại"
+      },
+      {
+        "en": "Agreeableness",
+        "vi": "Dễ chịu / hợp tác"
+      },
+      {
+        "en": "Neuroticism",
+        "vi": "Khuynh hướng bất ổn cảm xúc"
+      }
+    ]
   },
   {
     "id": "active-listening",
-    "domain": "Giao tiếp & ảnh hưởng",
-    "level": "Nền tảng",
-    "title": "Active listening: nghe để hiểu, không chỉ đợi lượt nói",
+    "domain": "Giao tiếp & khơi gợi thông tin (Communication & Elicitation)",
+    "level": "Nền tảng (Foundation)",
+    "title": "Lắng nghe chủ động (Active Listening)",
     "summary": "Tóm tắt, hỏi lại, phản ánh cảm xúc và xác nhận ý chính giúp giảm hiểu lầm và mở ra thông tin cần thiết.",
     "when": "Mâu thuẫn, tư vấn, phỏng vấn, hỗ trợ khách hàng và đàm phán.",
     "steps": [
@@ -392,13 +868,40 @@
       "calibrated-questions",
       "boundaries"
     ],
-    "source": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/top-10-negotiation-skills/"
+    "source": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/top-10-negotiation-skills/",
+    "domainId": "communication-elicitation",
+    "domainKind": "core",
+    "domainOrder": 3,
+    "subdomain": "Kỹ năng lắng nghe (Listening Skills)",
+    "levelId": "foundation",
+    "skillType": "communication-method",
+    "evidenceClass": "practitioner-framework",
+    "evidenceLabel": "Khung thực hành (Practitioner Framework)",
+    "prerequisites": [],
+    "learningOutcomes": [
+      "Diễn đạt lại nội dung để kiểm tra mức độ hiểu đúng.",
+      "Tách sự kiện, cảm xúc, nhu cầu và yêu cầu trước khi phản hồi."
+    ],
+    "terms": [
+      {
+        "en": "Active Listening",
+        "vi": "Lắng nghe chủ động"
+      },
+      {
+        "en": "Paraphrasing",
+        "vi": "Diễn đạt lại bằng lời của mình"
+      },
+      {
+        "en": "Reflective Listening",
+        "vi": "Lắng nghe phản hồi / phản chiếu"
+      }
+    ]
   },
   {
     "id": "rapport",
-    "domain": "Giao tiếp & ảnh hưởng",
-    "level": "Ứng dụng",
-    "title": "Rapport: tạo sự thoải mái mà không giả tạo",
+    "domain": "Giao tiếp & khơi gợi thông tin (Communication & Elicitation)",
+    "level": "Ứng dụng (Applied)",
+    "title": "Thiết lập quan hệ (Rapport Building): tạo sự thoải mái và tin cậy",
     "summary": "Rapport đến từ sự chú ý, tôn trọng, nhịp trao đổi phù hợp và mối quan tâm thật, không phải bắt chước máy móc.",
     "when": "Gặp người mới, chăm sóc khách hàng hoặc xây quan hệ đối tác.",
     "steps": [
@@ -415,13 +918,38 @@
       "social-engineering",
       "influence"
     ],
-    "source": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/top-10-negotiation-skills/"
+    "source": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/top-10-negotiation-skills/",
+    "domainId": "communication-elicitation",
+    "domainKind": "core",
+    "domainOrder": 3,
+    "subdomain": "Thiết lập quan hệ giao tiếp (Rapport Building)",
+    "levelId": "applied",
+    "skillType": "communication-method",
+    "evidenceClass": "practitioner-framework",
+    "evidenceLabel": "Khung thực hành (Practitioner Framework)",
+    "prerequisites": [
+      "active-listening"
+    ],
+    "learningOutcomes": [
+      "Tạo tương tác tôn trọng bằng chú ý, nhịp trao đổi phù hợp và tính nhất quán.",
+      "Phân biệt xây dựng quan hệ chân thực với mô phỏng hành vi để thao túng."
+    ],
+    "terms": [
+      {
+        "en": "Rapport",
+        "vi": "Trạng thái hòa hợp và tin cậy trong tương tác"
+      },
+      {
+        "en": "Rapport Building",
+        "vi": "Quá trình thiết lập quan hệ"
+      }
+    ]
   },
   {
     "id": "influence",
-    "domain": "Giao tiếp & ảnh hưởng",
-    "level": "Nâng cao",
-    "title": "Influence: nguyên tắc ảnh hưởng và cách dùng có trách nhiệm",
+    "domain": "Ảnh hưởng & đàm phán (Influence & Negotiation)",
+    "level": "Nâng cao (Advanced)",
+    "title": "Nguyên tắc ảnh hưởng xã hội (Principles of Social Influence)",
     "summary": "Reciprocity, commitment, social proof, authority, liking, scarcity và unity là lăng kính phân tích ảnh hưởng, không bảo đảm kết quả.",
     "when": "Marketing, leadership, truyền thông, tư vấn hoặc nhận diện áp lực.",
     "steps": [
@@ -438,13 +966,62 @@
       "cold-reading",
       "positioning"
     ],
-    "source": "https://www.harpercollins.com/products/influence-new-and-expanded-robert-b-cialdini"
+    "source": "https://www.harpercollins.com/products/influence-new-and-expanded-robert-b-cialdini",
+    "domainId": "influence-negotiation",
+    "domainKind": "core",
+    "domainOrder": 4,
+    "subdomain": "Ảnh hưởng xã hội và thuyết phục (Social Influence & Persuasion)",
+    "levelId": "advanced",
+    "skillType": "influence-framework",
+    "evidenceClass": "research-and-practice",
+    "evidenceLabel": "Nghiên cứu và ứng dụng (Research & Practice)",
+    "prerequisites": [
+      "cognitive-bias"
+    ],
+    "learningOutcomes": [
+      "Nhận diện nguyên tắc ảnh hưởng đang xuất hiện trong một thông điệp hoặc tình huống.",
+      "Đánh giá tính xác thực của thẩm quyền, bằng chứng xã hội và sự khan hiếm trước khi quyết định."
+    ],
+    "terms": [
+      {
+        "en": "Social Influence",
+        "vi": "Ảnh hưởng xã hội"
+      },
+      {
+        "en": "Reciprocity",
+        "vi": "Có đi có lại"
+      },
+      {
+        "en": "Commitment & Consistency",
+        "vi": "Cam kết và nhất quán"
+      },
+      {
+        "en": "Social Proof",
+        "vi": "Bằng chứng xã hội"
+      },
+      {
+        "en": "Authority",
+        "vi": "Thẩm quyền"
+      },
+      {
+        "en": "Liking",
+        "vi": "Thiện cảm"
+      },
+      {
+        "en": "Scarcity",
+        "vi": "Sự khan hiếm"
+      },
+      {
+        "en": "Unity",
+        "vi": "Cảm giác cùng nhóm"
+      }
+    ]
   },
   {
     "id": "framing",
-    "domain": "Giao tiếp & ảnh hưởng",
-    "level": "Ứng dụng",
-    "title": "Framing, rhetoric và storytelling",
+    "domain": "Ảnh hưởng & đàm phán (Influence & Negotiation)",
+    "level": "Ứng dụng (Applied)",
+    "title": "Định khung thông điệp (Framing), tu từ và kể chuyện",
     "summary": "Cách chọn góc nhìn, cấu trúc bằng chứng và câu chuyện ảnh hưởng điều người nghe chú ý. Dùng để làm rõ giá trị, không che dữ kiện.",
     "when": "Thuyết trình, viết quảng cáo, báo cáo và đàm phán.",
     "steps": [
@@ -462,13 +1039,42 @@
       "positioning",
       "anchoring"
     ],
-    "source": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/types-of-negotiation-skills/"
+    "source": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/types-of-negotiation-skills/",
+    "domainId": "influence-negotiation",
+    "domainKind": "core",
+    "domainOrder": 4,
+    "subdomain": "Định khung, tu từ và kể chuyện (Framing, Rhetoric & Storytelling)",
+    "levelId": "applied",
+    "skillType": "communication-framework",
+    "evidenceClass": "research-and-practice",
+    "evidenceLabel": "Nghiên cứu và ứng dụng (Research & Practice)",
+    "prerequisites": [
+      "cognitive-bias"
+    ],
+    "learningOutcomes": [
+      "Phân biệt cách trình bày thông tin với dữ kiện nền tảng.",
+      "Xây dựng thông điệp có luận điểm, bằng chứng, giới hạn và lựa chọn thay thế."
+    ],
+    "terms": [
+      {
+        "en": "Framing",
+        "vi": "Định khung thông tin"
+      },
+      {
+        "en": "Rhetoric",
+        "vi": "Nghệ thuật lập luận và diễn đạt"
+      },
+      {
+        "en": "Storytelling",
+        "vi": "Kể chuyện có cấu trúc"
+      }
+    ]
   },
   {
     "id": "boundaries",
-    "domain": "Giao tiếp & ảnh hưởng",
-    "level": "Nền tảng",
-    "title": "Đối nhân xử thế, xung đột và ranh giới",
+    "domain": "Giao tiếp & khơi gợi thông tin (Communication & Elicitation)",
+    "level": "Nền tảng (Foundation)",
+    "title": "Ranh giới cá nhân (Personal Boundaries) và giao tiếp quyết đoán",
     "summary": "Phân biệt sự kiện với phán xét, nói nhu cầu rõ ràng, đưa yêu cầu cụ thể và xác định điều mình sẽ làm nếu ranh giới bị vượt.",
     "when": "Mâu thuẫn gia đình, công việc, đối tác hoặc quan hệ cá nhân.",
     "steps": [
@@ -486,13 +1092,47 @@
       "tactical-empathy",
       "emotion-regulation"
     ],
-    "source": "https://www.cnvc.org/"
+    "source": "https://www.cnvc.org/",
+    "domainId": "communication-elicitation",
+    "domainKind": "core",
+    "domainOrder": 3,
+    "subdomain": "Ranh giới cá nhân và giao tiếp quyết đoán (Boundaries & Assertiveness)",
+    "levelId": "foundation",
+    "skillType": "interpersonal-protocol",
+    "evidenceClass": "practitioner-framework",
+    "evidenceLabel": "Khung thực hành (Practitioner Framework)",
+    "prerequisites": [
+      "active-listening",
+      "emotion-regulation"
+    ],
+    "learningOutcomes": [
+      "Nêu hành vi cụ thể, ảnh hưởng, nhu cầu và yêu cầu có thể quan sát.",
+      "Xác định hành động thuộc quyền kiểm soát của bản thân khi giới hạn bị vượt."
+    ],
+    "terms": [
+      {
+        "en": "Personal Boundaries",
+        "vi": "Ranh giới cá nhân"
+      },
+      {
+        "en": "Assertive Communication",
+        "vi": "Giao tiếp quyết đoán"
+      },
+      {
+        "en": "Request",
+        "vi": "Yêu cầu cụ thể"
+      },
+      {
+        "en": "Consequence",
+        "vi": "Hành động mình sẽ thực hiện khi ranh giới bị vượt"
+      }
+    ]
   },
   {
     "id": "social-engineering",
-    "domain": "Human Security",
-    "level": "Nền tảng",
-    "title": "Human hacking / social engineering: mô hình đe dọa con người",
+    "domain": "An ninh con người (Human Security)",
+    "level": "Nền tảng (Foundation)",
+    "title": "Kỹ nghệ xã hội (Social Engineering): mô hình đe dọa con người",
     "summary": "Trong cybersecurity, social engineering là thao túng tương tác để khiến người khác tiết lộ thông tin hoặc thực hiện hành động gây hại cho hệ thống. Học cấu trúc đe dọa để phòng vệ.",
     "when": "Bảo vệ tài khoản, gia đình, doanh nghiệp nhỏ, quy trình thanh toán và dữ liệu.",
     "steps": [
@@ -511,13 +1151,40 @@
       "osint",
       "incident-response"
     ],
-    "source": "https://csrc.nist.gov/glossary/term/social_engineering"
+    "source": "https://csrc.nist.gov/glossary/term/social_engineering",
+    "domainId": "human-security",
+    "domainKind": "core",
+    "domainOrder": 5,
+    "subdomain": "Mô hình đe dọa con người (Human Threat Modeling)",
+    "levelId": "foundation",
+    "skillType": "security-concept",
+    "evidenceClass": "security-guidance",
+    "evidenceLabel": "Hướng dẫn và thực hành an ninh (Security Guidance)",
+    "prerequisites": [],
+    "learningOutcomes": [
+      "Nhận diện tài sản, kênh liên lạc và cơ chế gây áp lực nhắm vào con người.",
+      "Thiết kế biện pháp xác minh và báo cáo theo hướng phòng vệ, chỉ mô phỏng trong phạm vi được phép."
+    ],
+    "terms": [
+      {
+        "en": "Social Engineering",
+        "vi": "Kỹ nghệ xã hội: khai thác tương tác và niềm tin để khiến người khác tiết lộ thông tin hoặc thực hiện hành động"
+      },
+      {
+        "en": "Threat Model",
+        "vi": "Mô hình đe dọa"
+      },
+      {
+        "en": "Attack Surface",
+        "vi": "Bề mặt tấn công"
+      }
+    ]
   },
   {
     "id": "verification",
-    "domain": "Human Security",
-    "level": "Nền tảng",
-    "title": "Xác minh độc lập: chống giả mạo người quen, sếp, nhà cung cấp",
+    "domain": "An ninh con người (Human Security)",
+    "level": "Nền tảng (Foundation)",
+    "title": "Xác minh độc lập (Independent Verification): chống giả mạo danh tính và yêu cầu",
     "summary": "Yêu cầu có vẻ hợp lý vẫn có thể là giả mạo. Kiểm tra qua kênh bạn tự tìm, không dùng thông tin được cung cấp trong yêu cầu đáng ngờ.",
     "when": "Đổi số tài khoản, chuyển tiền, reset MFA, gửi tài liệu hoặc cấp quyền.",
     "steps": [
@@ -535,13 +1202,42 @@
       "osint",
       "incident-response"
     ],
-    "source": "https://www.cisa.gov/sites/default/files/2025-03/Phishing%20Guidance%20-%20Stopping%20the%20Attack%20Cycle%20at%20Phase%20One%20508.pdf"
+    "source": "https://www.cisa.gov/sites/default/files/2025-03/Phishing%20Guidance%20-%20Stopping%20the%20Attack%20Cycle%20at%20Phase%20One%20508.pdf",
+    "domainId": "human-security",
+    "domainKind": "core",
+    "domainOrder": 5,
+    "subdomain": "Xác minh danh tính và kênh liên lạc (Identity & Channel Verification)",
+    "levelId": "foundation",
+    "skillType": "security-protocol",
+    "evidenceClass": "security-guidance",
+    "evidenceLabel": "Hướng dẫn và thực hành an ninh (Security Guidance)",
+    "prerequisites": [
+      "social-engineering"
+    ],
+    "learningOutcomes": [
+      "Xác minh yêu cầu nhạy cảm qua kênh được biết trước và độc lập.",
+      "Thiết lập xác minh kép cho giao dịch, thay đổi thanh toán và cấp quyền."
+    ],
+    "terms": [
+      {
+        "en": "Independent Verification",
+        "vi": "Xác minh độc lập"
+      },
+      {
+        "en": "Out-of-band Verification",
+        "vi": "Xác minh qua kênh độc lập"
+      },
+      {
+        "en": "Callback",
+        "vi": "Gọi lại qua số/kênh đã xác thực"
+      }
+    ]
   },
   {
     "id": "elicitation",
-    "domain": "Human Security",
-    "level": "Ứng dụng",
-    "title": "Elicitation awareness: nhận ra câu hỏi dò thông tin",
+    "domain": "Giao tiếp & khơi gợi thông tin (Communication & Elicitation)",
+    "level": "Ứng dụng (Applied)",
+    "title": "Nhận diện kỹ thuật khơi gợi thông tin (Elicitation Awareness)",
     "summary": "Nhận biết khi trò chuyện chuyển dần sang thu thập dữ liệu nhạy cảm như lịch trình, hệ thống, người có quyền và quy trình nội bộ.",
     "when": "Người lạ, networking, hỗ trợ, tuyển dụng, nhà cung cấp hoặc mạng xã hội.",
     "steps": [
@@ -558,13 +1254,43 @@
       "verification",
       "osint"
     ],
-    "source": "https://www.cyber.gc.ca/en/guidance/social-engineering-itsap00166"
+    "source": "https://www.cyber.gc.ca/en/guidance/social-engineering-itsap00166",
+    "domainId": "communication-elicitation",
+    "domainKind": "core",
+    "domainOrder": 3,
+    "subdomain": "Nhận diện dò hỏi thông tin (Elicitation Awareness)",
+    "levelId": "applied",
+    "skillType": "defensive-communication-method",
+    "evidenceClass": "security-guidance",
+    "evidenceLabel": "Hướng dẫn và thực hành an ninh (Security Guidance)",
+    "prerequisites": [
+      "social-engineering",
+      "boundaries"
+    ],
+    "learningOutcomes": [
+      "Nhận diện chuỗi câu hỏi có thể ghép thành dữ liệu nhạy cảm.",
+      "Phân loại thông tin và chuyển yêu cầu không phù hợp sang quy trình chính thức."
+    ],
+    "terms": [
+      {
+        "en": "Elicitation",
+        "vi": "Khơi gợi thông tin thông qua tương tác"
+      },
+      {
+        "en": "Sensitive Information",
+        "vi": "Thông tin nhạy cảm"
+      },
+      {
+        "en": "Need to Know",
+        "vi": "Nguyên tắc chỉ biết khi cần thiết"
+      }
+    ]
   },
   {
     "id": "osint",
-    "domain": "Human Security",
-    "level": "Ứng dụng",
-    "title": "OSINT và dấu chân số: kiểm kê chính mình trước",
+    "domain": "An ninh con người (Human Security)",
+    "level": "Ứng dụng (Applied)",
+    "title": "Tình báo nguồn mở (OSINT): kiểm toán dấu chân số của chính mình",
     "summary": "Hiểu thông tin công khai nào đang tiết lộ vai trò, mối quan hệ, lịch trình hoặc công nghệ của mình; sử dụng OSINT để tự kiểm toán.",
     "when": "Bảo vệ bản thân, gia đình, nhân sự chủ chốt hoặc doanh nghiệp.",
     "steps": [
@@ -581,13 +1307,42 @@
       "verification",
       "elicitation"
     ],
-    "source": "https://www.cisa.gov/resources-tools/resources/cybersecurity-awareness-month-2022-toolkit"
+    "source": "https://www.cisa.gov/resources-tools/resources/cybersecurity-awareness-month-2022-toolkit",
+    "domainId": "human-security",
+    "domainKind": "core",
+    "domainOrder": 5,
+    "subdomain": "Tự kiểm toán dấu chân số (Digital Footprint Self-Audit)",
+    "levelId": "applied",
+    "skillType": "security-method",
+    "evidenceClass": "security-guidance",
+    "evidenceLabel": "Hướng dẫn và thực hành an ninh (Security Guidance)",
+    "prerequisites": [
+      "social-engineering"
+    ],
+    "learningOutcomes": [
+      "Kiểm kê thông tin công khai có thể làm lộ lịch trình, vai trò hoặc tài sản số của chính mình.",
+      "Giới hạn dữ liệu thừa và kiểm tra nguồn, thời điểm, độ tin cậy trước khi sử dụng."
+    ],
+    "terms": [
+      {
+        "en": "OSINT",
+        "vi": "Open-Source Intelligence — tình báo từ nguồn mở"
+      },
+      {
+        "en": "Digital Footprint",
+        "vi": "Dấu chân số"
+      },
+      {
+        "en": "Metadata",
+        "vi": "Siêu dữ liệu"
+      }
+    ]
   },
   {
     "id": "incident-response",
-    "domain": "Human Security",
-    "level": "Nền tảng",
-    "title": "Ứng phó khi nghi bị social engineering",
+    "domain": "An ninh con người (Human Security)",
+    "level": "Ứng dụng (Applied)",
+    "title": "Ứng phó sự cố (Incident Response): ngăn thiệt hại và khôi phục",
     "summary": "Ưu tiên ngăn thiệt hại, bảo toàn bằng chứng, báo cáo và khôi phục; không che giấu sự cố vì xấu hổ.",
     "when": "Đã bấm link, nhập dữ liệu, chia sẻ OTP, chuyển tiền hoặc cấp quyền bất thường.",
     "steps": [
@@ -604,13 +1359,47 @@
       "social-engineering",
       "verification"
     ],
-    "source": "https://csrc.nist.gov/pubs/sp/800/50/r1/final"
+    "source": "https://csrc.nist.gov/pubs/sp/800/50/r1/final",
+    "domainId": "human-security",
+    "domainKind": "core",
+    "domainOrder": 5,
+    "subdomain": "Ứng phó và khôi phục (Incident Response & Recovery)",
+    "levelId": "applied",
+    "skillType": "security-protocol",
+    "evidenceClass": "security-guidance",
+    "evidenceLabel": "Hướng dẫn và thực hành an ninh (Security Guidance)",
+    "prerequisites": [
+      "social-engineering",
+      "verification"
+    ],
+    "learningOutcomes": [
+      "Thực hiện các bước ban đầu để dừng tương tác, hạn chế thiệt hại và bảo toàn bằng chứng.",
+      "Liên hệ đơn vị liên quan qua kênh chính thức và khôi phục quyền kiểm soát tài khoản."
+    ],
+    "terms": [
+      {
+        "en": "Incident Response",
+        "vi": "Ứng phó sự cố"
+      },
+      {
+        "en": "Containment",
+        "vi": "Khoanh vùng / ngăn lan rộng"
+      },
+      {
+        "en": "Evidence Preservation",
+        "vi": "Bảo toàn bằng chứng"
+      },
+      {
+        "en": "Recovery",
+        "vi": "Khôi phục"
+      }
+    ]
   },
   {
     "id": "customer-discovery",
-    "domain": "Marketing & Sales",
-    "level": "Nền tảng",
-    "title": "Customer discovery và Jobs-to-be-Done",
+    "domain": "Ứng dụng thương mại (Commercial Application)",
+    "level": "Nền tảng (Foundation)",
+    "title": "Khám phá khách hàng (Customer Discovery) & Jobs-to-be-Done",
     "summary": "Tìm hiểu tiến trình khiến khách hàng phải tìm giải pháp, thay vì hỏi chung chung họ thích sản phẩm nào.",
     "when": "Tạo dịch vụ, nghiên cứu thị trường, xây nội dung hoặc thử nghiệm sản phẩm.",
     "steps": [
@@ -627,13 +1416,42 @@
       "objection-handling",
       "meso"
     ],
-    "source": "https://www.christenseninstitute.org/theory/jobs-to-be-done/"
+    "source": "https://www.christenseninstitute.org/theory/jobs-to-be-done/",
+    "domainId": "commercial-application",
+    "domainKind": "specialization",
+    "domainOrder": 7,
+    "subdomain": "Nghiên cứu khám phá nhu cầu (Customer Discovery)",
+    "levelId": "foundation",
+    "skillType": "research-method",
+    "evidenceClass": "practitioner-framework",
+    "evidenceLabel": "Khung thực hành (Practitioner Framework)",
+    "prerequisites": [
+      "active-listening"
+    ],
+    "learningOutcomes": [
+      "Thực hiện phỏng vấn dựa trên trải nghiệm gần đây thay vì ý kiến giả định.",
+      "Ghi nhận giải pháp thay thế, chi phí, rào cản và bằng chứng hành vi."
+    ],
+    "terms": [
+      {
+        "en": "Customer Discovery",
+        "vi": "Khám phá khách hàng"
+      },
+      {
+        "en": "Jobs-to-be-Done",
+        "vi": "Công việc khách hàng cần hoàn thành"
+      },
+      {
+        "en": "Switching Behavior",
+        "vi": "Hành vi chuyển đổi giải pháp"
+      }
+    ]
   },
   {
     "id": "spin-selling",
-    "domain": "Marketing & Sales",
-    "level": "Ứng dụng",
-    "title": "SPIN Selling: Situation, Problem, Implication, Need-payoff",
+    "domain": "Ứng dụng thương mại (Commercial Application)",
+    "level": "Ứng dụng (Applied)",
+    "title": "Bán hàng SPIN (SPIN Selling): bối cảnh, vấn đề, hệ quả và giá trị giải pháp",
     "summary": "Cấu trúc hỏi để khám phá bối cảnh, vấn đề, hệ quả và giá trị khi giải quyết vấn đề trong bán hàng tư vấn.",
     "when": "Bán sản phẩm cân nhắc, dịch vụ kỹ thuật, detailing hoặc lốp xe.",
     "steps": [
@@ -650,13 +1468,51 @@
       "objection-handling",
       "calibrated-questions"
     ],
-    "source": "https://www.huthwaiteinternational.com/spin-selling"
+    "source": "https://www.huthwaiteinternational.com/spin-selling",
+    "domainId": "commercial-application",
+    "domainKind": "specialization",
+    "domainOrder": 7,
+    "subdomain": "Bán hàng tư vấn (Consultative Selling)",
+    "levelId": "applied",
+    "skillType": "sales-framework",
+    "evidenceClass": "practitioner-framework",
+    "evidenceLabel": "Khung thực hành (Practitioner Framework)",
+    "prerequisites": [
+      "customer-discovery",
+      "calibrated-questions"
+    ],
+    "learningOutcomes": [
+      "Dùng bốn nhóm câu hỏi SPIN để khám phá nhu cầu trong bán hàng tư vấn.",
+      "Không biến SPIN thành kịch bản thuộc lòng hoặc phóng đại hậu quả."
+    ],
+    "terms": [
+      {
+        "en": "SPIN Selling",
+        "vi": "Phương pháp bán hàng SPIN"
+      },
+      {
+        "en": "Situation",
+        "vi": "Tình huống / bối cảnh"
+      },
+      {
+        "en": "Problem",
+        "vi": "Vấn đề"
+      },
+      {
+        "en": "Implication",
+        "vi": "Hệ quả"
+      },
+      {
+        "en": "Need-payoff",
+        "vi": "Giá trị khi giải quyết nhu cầu"
+      }
+    ]
   },
   {
     "id": "objection-handling",
-    "domain": "Marketing & Sales",
-    "level": "Ứng dụng",
-    "title": "Xử lý từ chối: giá, niềm tin, rủi ro và thời điểm",
+    "domain": "Ứng dụng thương mại (Commercial Application)",
+    "level": "Ứng dụng (Applied)",
+    "title": "Chẩn đoán và xử lý phản đối (Objection Handling)",
     "summary": "Không phản bác ngay. Phân loại lý do thực sự, kiểm tra điều kiện so sánh và giải quyết đúng vấn đề khách nêu.",
     "when": "Khách nói đắt, để suy nghĩ, bên kia rẻ hơn hoặc chưa tin.",
     "steps": [
@@ -674,13 +1530,48 @@
       "customer-discovery",
       "nego-prep"
     ],
-    "source": "https://www.huthwaiteinternational.com/spin-selling"
+    "source": "https://www.huthwaiteinternational.com/spin-selling",
+    "domainId": "commercial-application",
+    "domainKind": "specialization",
+    "domainOrder": 7,
+    "subdomain": "Chẩn đoán phản đối (Objection Diagnosis)",
+    "levelId": "applied",
+    "skillType": "sales-method",
+    "evidenceClass": "practitioner-framework",
+    "evidenceLabel": "Khung thực hành (Practitioner Framework)",
+    "prerequisites": [
+      "customer-discovery",
+      "active-listening",
+      "nego-prep"
+    ],
+    "learningOutcomes": [
+      "Phân loại phản đối thành vấn đề giá, giá trị, niềm tin, rủi ro hoặc thời điểm.",
+      "Trả lời bằng bằng chứng phù hợp và tôn trọng quyền từ chối."
+    ],
+    "terms": [
+      {
+        "en": "Objection Handling",
+        "vi": "Xử lý phản đối"
+      },
+      {
+        "en": "Price Objection",
+        "vi": "Phản đối về giá"
+      },
+      {
+        "en": "Risk Objection",
+        "vi": "Phản đối về rủi ro"
+      },
+      {
+        "en": "Proof Point",
+        "vi": "Bằng chứng hỗ trợ tuyên bố"
+      }
+    ]
   },
   {
     "id": "positioning",
-    "domain": "Marketing & Sales",
-    "level": "Nền tảng",
-    "title": "STP, 4P và định vị giá trị",
+    "domain": "Ứng dụng thương mại (Commercial Application)",
+    "level": "Nền tảng (Foundation)",
+    "title": "STP & Marketing Mix (4P): phân khúc, lựa chọn mục tiêu, định vị và phối thức marketing",
     "summary": "Kết nối phân khúc, khách hàng mục tiêu và định vị với sản phẩm, giá, kênh và truyền thông.",
     "when": "Xây dịch vụ, định vị thương hiệu hoặc mở tiệm.",
     "steps": [
@@ -698,13 +1589,58 @@
       "influence",
       "framing"
     ],
-    "source": "https://www.ama.org/the-definition-of-marketing/"
+    "source": "https://www.ama.org/the-definition-of-marketing/",
+    "domainId": "commercial-application",
+    "domainKind": "specialization",
+    "domainOrder": 7,
+    "subdomain": "Chiến lược thị trường và định vị (STP & Marketing Mix)",
+    "levelId": "foundation",
+    "skillType": "marketing-framework",
+    "evidenceClass": "practitioner-framework",
+    "evidenceLabel": "Khung thực hành (Practitioner Framework)",
+    "prerequisites": [
+      "customer-discovery"
+    ],
+    "learningOutcomes": [
+      "Mô tả phân khúc, khách hàng mục tiêu và định vị có thể chứng minh.",
+      "Liên kết sản phẩm, giá, phân phối và truyền thông với nhu cầu đã xác thực."
+    ],
+    "terms": [
+      {
+        "en": "Segmentation",
+        "vi": "Phân khúc thị trường"
+      },
+      {
+        "en": "Targeting",
+        "vi": "Lựa chọn thị trường mục tiêu"
+      },
+      {
+        "en": "Positioning",
+        "vi": "Định vị"
+      },
+      {
+        "en": "Product",
+        "vi": "Sản phẩm"
+      },
+      {
+        "en": "Price",
+        "vi": "Giá"
+      },
+      {
+        "en": "Place",
+        "vi": "Phân phối"
+      },
+      {
+        "en": "Promotion",
+        "vi": "Xúc tiến"
+      }
+    ]
   },
   {
     "id": "human-nature",
-    "domain": "Chiến lược & quyền lực",
-    "level": "Nâng cao",
-    "title": "Human Nature: địa vị, đố kỵ, danh tiếng và động cơ",
+    "domain": "Tư duy chiến lược (Strategic Analysis)",
+    "level": "Nâng cao (Advanced)",
+    "title": "Bản tính con người (Human Nature): địa vị, đố kỵ, danh tiếng và động cơ",
     "summary": "Dùng Robert Greene như lăng kính chiến lược và lịch sử; đối chiếu với tâm lý học, tổ chức học và dữ liệu tình huống.",
     "when": "Hiểu chính trị tổ chức, cạnh tranh, hợp tác, quyền lực và xung đột.",
     "steps": [
@@ -722,13 +1658,47 @@
       "game-theory",
       "boundaries"
     ],
-    "source": "https://www.penguinrandomhouse.com/books/550067/the-laws-of-human-nature-by-robert-greene/"
+    "source": "https://www.penguinrandomhouse.com/books/550067/the-laws-of-human-nature-by-robert-greene/",
+    "domainId": "strategic-analysis",
+    "domainKind": "core",
+    "domainOrder": 6,
+    "subdomain": "Lăng kính chiến lược về động cơ xã hội (Strategic Lens on Social Motives)",
+    "levelId": "advanced",
+    "skillType": "interpretive-framework",
+    "evidenceClass": "interpretive-lens",
+    "evidenceLabel": "Lăng kính diễn giải (Interpretive Lens)",
+    "prerequisites": [
+      "cognitive-bias",
+      "ocean"
+    ],
+    "learningOutcomes": [
+      "Phân tích một hành vi bằng nhiều giả thuyết về lợi ích, địa vị và bối cảnh.",
+      "Phân biệt lăng kính diễn giải từ sách phổ thông với kết luận đã được kiểm chứng."
+    ],
+    "terms": [
+      {
+        "en": "Human Nature",
+        "vi": "Bản tính con người"
+      },
+      {
+        "en": "Status",
+        "vi": "Địa vị"
+      },
+      {
+        "en": "Reputation",
+        "vi": "Danh tiếng"
+      },
+      {
+        "en": "Incentives",
+        "vi": "Động cơ / lợi ích thúc đẩy"
+      }
+    ]
   },
   {
     "id": "power-mapping",
-    "domain": "Chiến lược & quyền lực",
-    "level": "Ứng dụng",
-    "title": "Stakeholder & power mapping",
+    "domain": "Tư duy chiến lược (Strategic Analysis)",
+    "level": "Ứng dụng (Applied)",
+    "title": "Lập bản đồ các bên liên quan và quyền lực (Stakeholder & Power Mapping)",
     "summary": "Lập bản đồ ai quyết định, ai ảnh hưởng, ai chịu tác động và các phụ thuộc quan trọng.",
     "when": "Đàm phán B2B, thay đổi quy trình hoặc xung đột nhiều người.",
     "steps": [
@@ -745,13 +1715,47 @@
       "human-nature",
       "game-theory"
     ],
-    "source": "https://www.pon.harvard.edu/tag/negotiation-strategies/"
+    "source": "https://www.pon.harvard.edu/tag/negotiation-strategies/",
+    "domainId": "strategic-analysis",
+    "domainKind": "core",
+    "domainOrder": 6,
+    "subdomain": "Phân tích bên liên quan và quyền lực (Stakeholder Analysis)",
+    "levelId": "applied",
+    "skillType": "strategic-framework",
+    "evidenceClass": "practitioner-framework",
+    "evidenceLabel": "Khung thực hành (Practitioner Framework)",
+    "prerequisites": [
+      "human-nature",
+      "nego-prep"
+    ],
+    "learningOutcomes": [
+      "Phân biệt người quyết định, người ảnh hưởng, người chịu tác động và người nắm thông tin.",
+      "Lập bản đồ lợi ích, phụ thuộc và thẩm quyền mà không dùng để đe dọa hoặc cô lập cá nhân."
+    ],
+    "terms": [
+      {
+        "en": "Stakeholder",
+        "vi": "Bên liên quan"
+      },
+      {
+        "en": "Power Mapping",
+        "vi": "Lập bản đồ quyền lực"
+      },
+      {
+        "en": "Veto Power",
+        "vi": "Quyền phủ quyết"
+      },
+      {
+        "en": "Informal Influence",
+        "vi": "Ảnh hưởng phi chính thức"
+      }
+    ]
   },
   {
     "id": "game-theory",
-    "domain": "Chiến lược & quyền lực",
-    "level": "Nâng cao",
-    "title": "Game theory: khuyến khích, phụ thuộc và lựa chọn",
+    "domain": "Tư duy chiến lược (Strategic Analysis)",
+    "level": "Nâng cao (Advanced)",
+    "title": "Lý thuyết trò chơi (Game Theory): khuyến khích, phụ thuộc và lựa chọn",
     "summary": "Phân tích cách kết quả mỗi bên phụ thuộc lựa chọn bên còn lại; hữu ích khi có cạnh tranh hoặc hợp tác.",
     "when": "Hợp tác kinh doanh, cạnh tranh giá và lựa chọn chiến lược.",
     "steps": [
@@ -768,13 +1772,50 @@
       "power-mapping",
       "batna-zopa"
     ],
-    "source": "https://plato.stanford.edu/entries/game-theory/"
+    "source": "https://plato.stanford.edu/entries/game-theory/",
+    "domainId": "strategic-analysis",
+    "domainKind": "core",
+    "domainOrder": 6,
+    "subdomain": "Mô hình tương tác chiến lược (Strategic Interaction Models)",
+    "levelId": "advanced",
+    "skillType": "analytical-model",
+    "evidenceClass": "research-literature",
+    "evidenceLabel": "Nghiên cứu học thuật (Research Literature)",
+    "prerequisites": [
+      "power-mapping"
+    ],
+    "learningOutcomes": [
+      "Xác định các bên, lựa chọn, thông tin và lợi ích trong một tương tác.",
+      "Nêu rõ giả định của mô hình trước khi dùng nó để dự báo hoặc đề xuất chiến lược."
+    ],
+    "terms": [
+      {
+        "en": "Game Theory",
+        "vi": "Lý thuyết trò chơi"
+      },
+      {
+        "en": "Player",
+        "vi": "Người chơi"
+      },
+      {
+        "en": "Payoff",
+        "vi": "Mức lợi ích / kết quả"
+      },
+      {
+        "en": "Repeated Game",
+        "vi": "Trò chơi lặp lại"
+      },
+      {
+        "en": "Incentive",
+        "vi": "Động cơ khuyến khích"
+      }
+    ]
   },
   {
     "id": "emotion-regulation",
-    "domain": "Tự chủ & ra quyết định",
-    "level": "Nền tảng",
-    "title": "Emotion regulation: giữ quyền lựa chọn khi cảm xúc tăng",
+    "domain": "Khoa học hành vi (Behavioral Science)",
+    "level": "Nền tảng (Foundation)",
+    "title": "Điều tiết cảm xúc (Emotion Regulation): giữ quyền lựa chọn khi cảm xúc tăng",
     "summary": "Nhận diện trạng thái, tạm dừng phản ứng và chọn hành động theo mục tiêu dài hạn.",
     "when": "Bị xúc phạm, ép quyết định, tức giận hoặc đàm phán căng thẳng.",
     "steps": [
@@ -791,13 +1832,40 @@
       "hardball-defense",
       "decision-journal"
     ],
-    "source": "https://www.apa.org/topics/emotion"
+    "source": "https://www.apa.org/topics/emotion",
+    "domainId": "behavioral-science",
+    "domainKind": "core",
+    "domainOrder": 1,
+    "subdomain": "Điều tiết cảm xúc (Emotion Regulation)",
+    "levelId": "foundation",
+    "skillType": "psychological-concept",
+    "evidenceClass": "research-literature",
+    "evidenceLabel": "Nghiên cứu học thuật (Research Literature)",
+    "prerequisites": [],
+    "learningOutcomes": [
+      "Nhận diện trạng thái và tác nhân kích hoạt trước khi phản ứng.",
+      "Chọn chiến lược điều tiết phù hợp mà không đồng nhất điều tiết với đè nén cảm xúc."
+    ],
+    "terms": [
+      {
+        "en": "Emotion Regulation",
+        "vi": "Điều tiết cảm xúc"
+      },
+      {
+        "en": "Cognitive Reappraisal",
+        "vi": "Tái đánh giá nhận thức"
+      },
+      {
+        "en": "Response Modulation",
+        "vi": "Điều chỉnh phản ứng"
+      }
+    ]
   },
   {
     "id": "decision-journal",
-    "domain": "Tự chủ & ra quyết định",
-    "level": "Ứng dụng",
-    "title": "Decision journal: ghi dự đoán để chống tự huyễn hoặc",
+    "domain": "Tư duy chiến lược (Strategic Analysis)",
+    "level": "Ứng dụng (Applied)",
+    "title": "Nhật ký quyết định (Decision Journal): ghi giả định và hiệu chỉnh phán đoán",
     "summary": "Ghi quyết định, dữ kiện, mức tự tin và tiêu chí đánh giá trước khi biết kết quả; dùng phản hồi để cải thiện phán đoán.",
     "when": "Đầu tư thời gian/tiền, chọn đối tác hoặc chiến lược kinh doanh.",
     "steps": [
@@ -815,13 +1883,42 @@
       "emotion-regulation",
       "human-nature"
     ],
-    "source": "https://www.penguinrandomhouse.com/books/550778/thinking-in-bets-by-annie-duke/"
+    "source": "https://www.penguinrandomhouse.com/books/550778/thinking-in-bets-by-annie-duke/",
+    "domainId": "strategic-analysis",
+    "domainKind": "core",
+    "domainOrder": 6,
+    "subdomain": "Hiệu chỉnh phán đoán và học từ phản hồi (Judgment Calibration)",
+    "levelId": "applied",
+    "skillType": "decision-tool",
+    "evidenceClass": "practitioner-framework",
+    "evidenceLabel": "Khung thực hành (Practitioner Framework)",
+    "prerequisites": [
+      "cognitive-bias"
+    ],
+    "learningOutcomes": [
+      "Ghi lựa chọn, dữ kiện, giả định, mức tự tin và điều kiện khiến mình đổi ý.",
+      "Đánh giá lại chất lượng quá trình sau khi có kết quả, không chỉ nhìn kết quả."
+    ],
+    "terms": [
+      {
+        "en": "Decision Journal",
+        "vi": "Nhật ký quyết định"
+      },
+      {
+        "en": "Calibration",
+        "vi": "Hiệu chỉnh mức độ tin cậy"
+      },
+      {
+        "en": "Premortem",
+        "vi": "Phân tích trước thất bại"
+      }
+    ]
   },
   {
     "id": "cognitive-bias",
-    "domain": "Tự chủ & ra quyết định",
-    "level": "Nền tảng",
-    "title": "Cognitive biases: bắt lỗi tư duy của chính mình",
+    "domain": "Khoa học hành vi (Behavioral Science)",
+    "level": "Nền tảng (Foundation)",
+    "title": "Thiên kiến nhận thức (Cognitive Biases): kiểm tra sai lệch trong phán đoán",
     "summary": "Nhận diện confirmation bias, availability, anchoring, loss aversion, sunk cost và overconfidence.",
     "when": "Đánh giá người khác, chọn sản phẩm hoặc xây chiến lược.",
     "steps": [
@@ -839,6 +1936,49 @@
       "decision-journal",
       "positioning"
     ],
-    "source": "https://doi.org/10.2307/1914185"
+    "source": "https://doi.org/10.2307/1914185",
+    "domainId": "behavioral-science",
+    "domainKind": "core",
+    "domainOrder": 1,
+    "subdomain": "Tâm lý học nhận thức (Cognitive Psychology)",
+    "levelId": "foundation",
+    "skillType": "psychological-concept",
+    "evidenceClass": "research-literature",
+    "evidenceLabel": "Nghiên cứu học thuật (Research Literature)",
+    "prerequisites": [],
+    "learningOutcomes": [
+      "Nhận diện thiên kiến có thể ảnh hưởng đến cách thu thập hoặc diễn giải dữ liệu.",
+      "Tạo giả thuyết thay thế và xác định bằng chứng có thể bác bỏ kết luận hiện tại."
+    ],
+    "terms": [
+      {
+        "en": "Cognitive Bias",
+        "vi": "Thiên kiến nhận thức"
+      },
+      {
+        "en": "Confirmation Bias",
+        "vi": "Thiên kiến xác nhận"
+      },
+      {
+        "en": "Availability Heuristic",
+        "vi": "Lối tắt khả dụng"
+      },
+      {
+        "en": "Anchoring Bias",
+        "vi": "Thiên kiến neo"
+      },
+      {
+        "en": "Loss Aversion",
+        "vi": "Ác cảm mất mát"
+      },
+      {
+        "en": "Sunk Cost Fallacy",
+        "vi": "Ngụy biện chi phí chìm"
+      },
+      {
+        "en": "Overconfidence",
+        "vi": "Quá tự tin"
+      }
+    ]
   }
 ]
