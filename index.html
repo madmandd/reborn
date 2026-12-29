@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=reborn-2.1.1">
+<link rel="stylesheet" href="css/styles.css?v=reborn-2.2.0">
 </head>
 <body>
 <header class="topbar">
@@ -23,7 +23,7 @@
     </a>
     <nav class="main-nav" aria-label="Điều hướng chính">
       <a href="#map">Framework</a>
-      <a href="#domains">Disciplines</a>
+      <a href="#domains">Lộ trình học</a>
       <a href="#skills">Knowledge</a>
       <a href="#academy">Academy</a>
       <a href="#playbooks">Field Lab</a>
@@ -57,8 +57,8 @@
     </aside>
   </div>
   <div class="wrap hero-metrics">
-    <div><strong>06</strong><span>CORE DISCIPLINES</span></div>
-    <div><strong>36</strong><span>SKILL MODULES</span></div>
+    <div><strong>05</strong><span>CORE LEARNING CLUSTERS</span></div>
+    <div><strong>36</strong><span>LESSONS WITH EXERCISES</span></div>
     <div><strong>08</strong><span>FIELD PLAYBOOKS</span></div>
     <div><strong>02</strong><span>SPECIALIZATION TRACKS</span></div>
   </div>
@@ -78,7 +78,7 @@
     <div class="side-group">
       <small>INTELLIGENCE</small>
       <a href="#map"><span>01</span> Framework</a>
-      <a href="#domains"><span>02</span> Disciplines</a>
+      <a href="#domains"><span>02</span> Lộ trình học</a>
       <a href="#skills"><span>03</span> Knowledge library</a>
     </div>
     <div class="side-group">
@@ -121,13 +121,18 @@
 
     <section class="section" id="domains">
       <div class="section-heading">
-        <div><p class="eyebrow section-index">02 / DISCIPLINE MAP</p><h2>Eight domains.<br><em>One connected system.</em></h2></div>
-        <p class="section-intro">Sáu chuyên ngành cốt lõi xây nền năng lực. Hai nhánh chuyên biệt mở rộng sang ứng dụng thương mại và nghệ thuật trình diễn.</p>
+        <div><p class="eyebrow section-index">02 / LEARNING PATHS</p><h2>Chọn năng lực cần xây.<br><em>Biết mình sẽ học gì và làm gì.</em></h2></div>
+        <p class="section-intro">Tám domain được đóng gói thành năm cụm năng lực cốt lõi và hai nhánh chuyên biệt. Mỗi cụm có mục đích, thứ tự học, đầu ra và một bài tập tổng hợp để bắt đầu.</p>
       </div>
-      <div class="domain-legend"><span><i class="legend-core"></i> CORE DISCIPLINE</span><span><i class="legend-special"></i> SPECIALIZATION</span></div>
-      <div class="domain-grid" id="domainGrid"></div>
+      <div class="learning-guide">
+        <article><span>01</span><div><b>Chọn mục tiêu</b><p>Chọn cụm phù hợp với vấn đề bạn đang cần giải quyết.</p></div></article>
+        <article><span>02</span><div><b>Học theo thứ tự</b><p>Bắt đầu từ kiến thức nền, sau đó mới chuyển sang kỹ thuật nâng cao.</p></div></article>
+        <article><span>03</span><div><b>Làm bài tập</b><p>Hoàn thành đầu ra và tự đối chiếu với tiêu chí đạt yêu cầu.</p></div></article>
+      </div>
+      <div class="domain-legend"><span><i class="legend-core"></i> 05 CỤM CỐT LÕI</span><span><i class="legend-special"></i> 02 NHÁNH CHUYÊN BIỆT</span></div>
+      <div class="domain-grid bundle-grid" id="domainGrid"></div>
+      <p class="domain-instruction">Chọn <b>Học cụm này</b> để chỉ xem các bài học thuộc cụm năng lực đó trong thư viện bên dưới.</p>
     </section>
-
     <section class="section academy-section" id="academy">
       <div class="section-heading">
         <div><p class="eyebrow section-index">03 / LEARNING ARCHITECTURE</p><h2>Knowledge becomes<br><em>capability.</em></h2></div>
@@ -219,14 +224,15 @@
 
     <section class="section" id="skills">
       <div class="section-heading">
-        <div><p class="eyebrow section-index">04 / KNOWLEDGE LIBRARY</p><h2>Study the mechanism.<br><em>Build the skill.</em></h2></div>
-        <p class="section-intro">Mỗi kỹ năng gồm chuyên ngành, cấp độ, thuật ngữ Anh–Việt, kiến thức tiên quyết, đầu ra năng lực, quy trình thực hành, giới hạn và nguồn tham khảo.</p>
+        <div><p class="eyebrow section-index">04 / LESSON LIBRARY</p><h2>Định nghĩa rõ.<br><em>Thực hành đúng việc.</em></h2></div>
+        <p class="section-intro">Mỗi bài học bắt đầu bằng định nghĩa, sau đó là trường hợp nên sử dụng, bài tập có hướng dẫn, đầu ra cụ thể và tiêu chí tự kiểm tra. Chọn một cụm ở trên hoặc lọc theo domain.</p>
       </div>
       <div class="library-toolbar">
         <label class="searchbox"><span>⌕</span><input type="search" id="search" placeholder="Tìm BATNA, cold reading, FACS, elicitation, framing…"></label>
         <button class="filter saved-toggle" id="savedOnly">Kỹ năng đã lưu ☆</button>
       </div>
       <div class="filters" id="filters"></div>
+      <div class="bundle-status" id="bundleStatus" hidden></div>
       <div class="catalog-meta"><span id="skillCount">ĐANG TẢI THƯ VIỆN</span><span>KNOWLEDGE → PRACTICE → FIELD TEST</span></div>
       <div class="skill-grid" id="skillGrid"></div>
       <div class="empty" id="empty">Không tìm thấy kỹ năng phù hợp.</div>
@@ -324,6 +330,6 @@
 </footer>
 
 <div id="loading" class="wrap loading">Đang nạp thư viện REBORN…</div>
-<script src="js/app.js?v=reborn-2.1.1" defer></script>
+<script src="js/app.js?v=reborn-2.2.0" defer></script>
 </body>
 </html>

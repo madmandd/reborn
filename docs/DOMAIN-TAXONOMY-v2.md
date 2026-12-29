@@ -8,11 +8,13 @@ REBORN không phải khóa học "đọc vị" con người, cũng không phải
 
 ## Cấu trúc chuyên ngành
 
+Elicitation Awareness được xếp vào An ninh con người vì chương trình hiện tại tập trung nhận diện dò hỏi dữ liệu và phòng vệ. Lắng nghe, rapport, đặt câu hỏi, đồng cảm và ranh giới thuộc Giao tiếp & tương tác.
+
 | Mã | Chuyên ngành | Phạm vi | Trạng thái |
 |---|---|---|---|
 | 01 | Khoa học hành vi (Behavioral Science) | Tâm lý học nhân cách, thiên kiến nhận thức, cảm xúc và cơ chế đánh giá | Cốt lõi |
 | 02 | Quan sát hành vi (Behavioral Observation) | Ngôn ngữ cơ thể, mức nền, cụm tín hiệu, vi biểu cảm/FACS và cận ngôn ngữ | Cốt lõi |
-| 03 | Giao tiếp & khơi gợi thông tin (Communication & Elicitation) | Lắng nghe, rapport, đặt câu hỏi, đồng cảm chiến thuật, ranh giới và nhận diện dò hỏi | Cốt lõi |
+| 03 | Giao tiếp & tương tác (Communication & Interaction) | Lắng nghe, rapport, đặt câu hỏi, đồng cảm chiến thuật, ranh giới và nhận diện dò hỏi | Cốt lõi |
 | 04 | Ảnh hưởng & đàm phán (Influence & Negotiation) | Ảnh hưởng xã hội, định khung, hoạch định, BATNA/ZOPA, đề nghị, nhượng bộ và phòng vệ | Cốt lõi |
 | 05 | An ninh con người (Human Security) | Mô hình đe dọa con người, xác minh, OSINT phòng vệ và ứng phó sự cố | Cốt lõi |
 | 06 | Tư duy chiến lược (Strategic Analysis) | Động cơ và quyền lực, phân tích bên liên quan, lý thuyết trò chơi, hiệu chỉnh quyết định | Cốt lõi |
@@ -23,9 +25,9 @@ REBORN không phải khóa học "đọc vị" con người, cũng không phải
 
 - Khoa học hành vi: 4 kỹ năng.
 - Quan sát hành vi: 3 kỹ năng.
-- Giao tiếp & khơi gợi thông tin: 6 kỹ năng.
+- Giao tiếp & tương tác: 5 kỹ năng.
 - Ảnh hưởng & đàm phán: 9 kỹ năng.
-- An ninh con người: 4 kỹ năng.
+- An ninh con người: 5 kỹ năng.
 - Tư duy chiến lược: 4 kỹ năng.
 - Ứng dụng thương mại: 4 kỹ năng.
 - Mentalism & trình diễn: 2 kỹ năng.

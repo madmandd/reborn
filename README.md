@@ -16,7 +16,7 @@ REBORN không phải bộ sưu tập mẹo thao túng hoặc công thức đọc
 **Sáu chuyên ngành cốt lõi**
 1. Khoa học hành vi (Behavioral Science).
 2. Quan sát hành vi (Behavioral Observation).
-3. Giao tiếp & khơi gợi thông tin (Communication & Elicitation).
+3. Giao tiếp & tương tác (Communication & Interaction).
 4. Ảnh hưởng & đàm phán (Influence & Negotiation).
 5. An ninh con người (Human Security).
 6. Tư duy chiến lược (Strategic Analysis).
