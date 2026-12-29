@@ -1,4 +1,4 @@
-const state = { skills: [], scenarios: [], domain: 'Tất cả', query: '', savedOnly: false, bookmarks: new Set() };
+const state = { skills: [], scenarios: [], domain: 'Tất cả', bundle: null, query: '', savedOnly: false, bookmarks: new Set() };
 const $ = (q, root = document) => root.querySelector(q);
 const $$ = (q, root = document) => Array.from(root.querySelectorAll(q));
 const esc = value => String(value == null ? '' : value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -29,28 +29,138 @@ const skillTypeLabels = {
   'analytical-model': 'Mô hình phân tích (Analytical Model)',
   'decision-tool': 'Công cụ cải thiện quyết định (Decision Tool)'
 };
+const DOMAIN_BUNDLES = [
+  {
+    "id": "understand-people",
+    "index": "01",
+    "kind": "CORE LEARNING CLUSTER",
+    "title": "Hiểu con người & quan sát hành vi",
+    "en": "Behavioral Understanding & Observation",
+    "domainIds": [
+      "behavioral-science",
+      "behavioral-observation"
+    ],
+    "purpose": "Hiểu cách con người nhận thức, cảm nhận và biểu hiện; học quan sát có kỷ luật trước khi diễn giải.",
+    "outcome": "Tách dữ kiện quan sát khỏi suy đoán; kiểm tra ít nhất hai giả thuyết thay thế.",
+    "start": "Thiên kiến nhận thức → cảm xúc → khác biệt tính cách → mức nền → giọng nói → nét mặt.",
+    "task": "Quan sát một cuộc hội thoại tự nguyện trong 3 phút. Ghi dữ kiện nhìn/nghe thấy, viết hai cách giải thích khác nhau và một câu hỏi trung tính để kiểm tra.",
+    "deliverable": "Bảng quan sát: dữ kiện / giả thuyết / câu hỏi kiểm chứng."
+  },
+  {
+    "id": "communicate",
+    "index": "02",
+    "kind": "CORE LEARNING CLUSTER",
+    "title": "Giao tiếp & xử lý tương tác",
+    "en": "Communication & Interaction",
+    "domainIds": [
+      "communication-interaction"
+    ],
+    "purpose": "Xây nền lắng nghe, đặt câu hỏi, thiết lập quan hệ và duy trì ranh giới trong hội thoại.",
+    "outcome": "Dẫn dắt cuộc trao đổi rõ mục tiêu, hiểu đúng nhu cầu và giữ giới hạn cá nhân.",
+    "start": "Lắng nghe chủ động → rapport → câu hỏi mở → đồng cảm chiến thuật → ranh giới.",
+    "task": "Thực hiện cuộc trò chuyện 5 phút với người tham gia tự nguyện. Không ngắt lời; tóm tắt hai lần và hỏi xác nhận trước khi phản hồi.",
+    "deliverable": "Bản tóm tắt vấn đề, nhu cầu và câu hỏi còn mở."
+  },
+  {
+    "id": "influence-negotiate",
+    "index": "03",
+    "kind": "CORE LEARNING CLUSTER",
+    "title": "Ảnh hưởng & đàm phán",
+    "en": "Influence & Negotiation",
+    "domainIds": [
+      "influence-negotiation"
+    ],
+    "purpose": "Hiểu cách thông điệp và áp lực tác động lựa chọn; chuẩn bị phương án, điều kiện và giới hạn trước khi thương lượng.",
+    "outcome": "Lập kế hoạch đàm phán có BATNA, điểm dừng, tiêu chí khách quan và phương án trao đổi.",
+    "start": "Ảnh hưởng xã hội → chuẩn bị → BATNA/ZOPA → tiêu chí → neo → nhượng bộ → MESO.",
+    "task": "Chọn giao dịch rủi ro thấp. Lập mục tiêu, điểm dừng, BATNA; chuẩn bị hai phương án và một điều kiện nhượng bộ.",
+    "deliverable": "Phiếu chuẩn bị đàm phán một trang."
+  },
+  {
+    "id": "strategic-analysis",
+    "index": "04",
+    "kind": "CORE LEARNING CLUSTER",
+    "title": "Phân tích tình huống & tư duy chiến lược",
+    "en": "Strategic Analysis",
+    "domainIds": [
+      "strategic-analysis"
+    ],
+    "purpose": "Phân tích động cơ, lợi ích, quyền lực, phụ thuộc và giả định trước khi lựa chọn hành động.",
+    "outcome": "Lập bản đồ bên liên quan và phân tích tình huống bằng nhiều giả thuyết.",
+    "start": "Thiên kiến & hiệu chỉnh → động cơ xã hội → bản đồ quyền lực → lý thuyết trò chơi.",
+    "task": "Chọn vấn đề trong công việc có ít nhất ba bên. Ghi ai quyết định, ai ảnh hưởng, ai chịu tác động và giả định cần xác minh.",
+    "deliverable": "Bản đồ stakeholder kèm ba giả thuyết cạnh tranh."
+  },
+  {
+    "id": "human-security",
+    "index": "05",
+    "kind": "CORE LEARNING CLUSTER",
+    "title": "An ninh con người & phòng vệ",
+    "en": "Human Security & Defense",
+    "domainIds": [
+      "human-security"
+    ],
+    "purpose": "Nhận diện cách lòng tin, thẩm quyền, khẩn cấp và thông tin công khai có thể bị lợi dụng; thiết kế xác minh và ứng phó.",
+    "outcome": "Biết dừng hành động rủi ro, xác minh độc lập, giảm phơi lộ thông tin và ứng phó sự cố cơ bản.",
+    "start": "Threat model → dò hỏi thông tin → xác minh → OSINT tự kiểm toán → incident response.",
+    "task": "Phân tích email hoặc cuộc gọi lừa đảo mẫu đã công khai. Xác định tài sản bị nhắm, thủ pháp gây áp lực, điểm cần xác minh và bước phòng vệ.",
+    "deliverable": "Threat model phòng vệ và checklist xác minh."
+  },
+  {
+    "id": "commercial",
+    "index": "06",
+    "kind": "SPECIALIZATION TRACK",
+    "title": "Ứng dụng thương mại",
+    "en": "Commercial Application",
+    "domainIds": [
+      "commercial-application"
+    ],
+    "purpose": "Áp dụng nghiên cứu nhu cầu, bán hàng tư vấn và định vị vào sản phẩm hoặc dịch vụ thực tế.",
+    "outcome": "Xây hồ sơ khách hàng, quy trình khám phá nhu cầu và định vị giá trị có thể chứng minh.",
+    "start": "Customer Discovery → Jobs-to-be-Done → SPIN → xử lý phản đối → STP/4P.",
+    "task": "Phỏng vấn ba khách hàng tiềm năng về lần gần nhất họ mua hoặc dùng dịch vụ; phân tích vấn đề, giải pháp thay thế và tiêu chí lựa chọn.",
+    "deliverable": "Bảng insight khách hàng và bản định vị một trang."
+  },
+  {
+    "id": "mentalism",
+    "index": "07",
+    "kind": "SPECIALIZATION TRACK",
+    "title": "Mentalism & trình diễn",
+    "en": "Mentalism & Performance",
+    "domainIds": [
+      "mentalism-performance"
+    ],
+    "purpose": "Nghiên cứu cold reading và trình diễn giải trí, đồng thời nhận diện cơ chế tạo cảm giác đọc vị.",
+    "outcome": "Phân biệt hiệu ứng trình diễn với bằng chứng tâm lý; xây tiết mục có đồng thuận và giới hạn rõ.",
+    "start": "Hiệu ứng Barnum → cold reading → mentalism → phân tích hit/miss.",
+    "task": "Phân tích màn trình diễn công khai hoặc viết kịch bản 3–5 phút cho người tham gia tự nguyện; không dùng thông tin riêng tư.",
+    "deliverable": "Bảng phân tích kỹ thuật hoặc kịch bản biểu diễn có quy tắc đồng thuận."
+  }
+];
 try { state.bookmarks = new Set(JSON.parse(localStorage.getItem('reborn-bookmarks') || '[]')); } catch (_) {}
 
 function renderDomains() {
-  const domains = [
-    ['Khoa học hành vi (Behavioral Science)','Tâm lý học nhân cách, thiên kiến nhận thức, cảm xúc và giới hạn suy luận.'],
-    ['Quan sát hành vi (Behavioral Observation)','Mức nền hành vi, ngôn ngữ cơ thể, vi biểu cảm và đặc trưng cận ngôn ngữ.'],
-    ['Giao tiếp & khơi gợi thông tin (Communication & Elicitation)','Lắng nghe, đặt câu hỏi, thiết lập quan hệ, ranh giới và nhận diện dò hỏi.'],
-    ['Ảnh hưởng & đàm phán (Influence & Negotiation)','Thuyết phục, định khung, BATNA, ZOPA, nhượng bộ và phòng vệ.'],
-    ['An ninh con người (Human Security)','Kỹ nghệ xã hội, xác minh độc lập, OSINT phòng vệ và ứng phó sự cố.'],
-    ['Tư duy chiến lược (Strategic Analysis)','Phân tích quyền lực, các bên liên quan, lý thuyết trò chơi và chất lượng quyết định.'],
-    ['Ứng dụng thương mại (Commercial Application)','Khám phá khách hàng, bán hàng tư vấn, xử lý phản đối và định vị.'],
-    ['Mentalism & trình diễn (Mentalism & Performance)','Đọc nguội và nghệ thuật trình diễn đọc suy nghĩ; không đại diện khoa học đọc vị.']
-  ];
-  $('#domainGrid').innerHTML = domains.map((d,i) =>
-    '<button type="button" class="domain-card ' + (i > 5 ? 'specialization' : '') + '" data-domain="' + esc(d[0]) + '"><small>' + (i > 5 ? 'SPECIALIZATION' : 'CORE DISCIPLINE') + ' / 0' + (i+1) + '</small><h3>' + esc(d[0]) + '</h3><p>' + esc(d[1]) + '</p><span class="domain-arrow">↗</span></button>'
-  ).join('');
-  $$('#domainGrid [data-domain]').forEach(button => button.addEventListener('click', () => {
-    state.domain = button.dataset.domain;
+  $('#domainGrid').innerHTML = DOMAIN_BUNDLES.map(bundle => {
+    const items = state.skills.filter(skill => bundle.domainIds.includes(skill.domainId));
+    const domains = [...new Set(items.map(skill => skill.domain))];
+    const special = bundle.kind === 'SPECIALIZATION TRACK';
+    return '<article class="bundle-card ' + (special ? 'specialization' : '') + '">' +
+      '<div class="bundle-card-top"><span>' + esc(bundle.kind) + ' / ' + esc(bundle.index) + '</span><span>' + items.length + ' BÀI HỌC</span></div>' +
+      '<h3>' + esc(bundle.title) + '</h3><p class="bundle-en">' + esc(bundle.en) + '</p>' +
+      '<div class="bundle-block"><small>MỤC ĐÍCH / PURPOSE</small><p>' + esc(bundle.purpose) + '</p></div>' +
+      '<div class="bundle-block"><small>ĐẦU RA / OUTCOME</small><p>' + esc(bundle.outcome) + '</p></div>' +
+      '<div class="bundle-block"><small>THỨ TỰ HỌC / LEARNING ORDER</small><p>' + esc(bundle.start) + '</p></div>' +
+      '<div class="bundle-practice"><small>BÀI TẬP TỔNG HỢP / FIELD EXERCISE</small><p>' + esc(bundle.task) + '</p><b>Đầu ra: ' + esc(bundle.deliverable) + '</b></div>' +
+      '<div class="bundle-footer"><span>' + esc(domains.join(' · ')) + '</span><button type="button" data-bundle="' + esc(bundle.id) + '">Học cụm này <i>↗</i></button></div></article>';
+  }).join('');
+  $$('[data-bundle]').forEach(button => button.addEventListener('click', () => {
+    state.bundle = button.dataset.bundle;
+    state.domain = 'Tất cả';
     state.savedOnly = false;
     $('#savedOnly').textContent = 'Kỹ năng đã lưu ☆';
     renderFilters();
     renderSkills();
+    $('#skills').scrollIntoView({behavior:'smooth',block:'start'});
   }));
 }
 function renderFilters() {
@@ -58,7 +168,7 @@ function renderFilters() {
   const ordered = [
     'Khoa học hành vi (Behavioral Science)',
     'Quan sát hành vi (Behavioral Observation)',
-    'Giao tiếp & khơi gợi thông tin (Communication & Elicitation)',
+    'Giao tiếp & tương tác (Communication & Interaction)',
     'Ảnh hưởng & đàm phán (Influence & Negotiation)',
     'An ninh con người (Human Security)',
     'Tư duy chiến lược (Strategic Analysis)',
@@ -67,10 +177,11 @@ function renderFilters() {
   ].filter(domain => available.has(domain));
   const domains = ['Tất cả'].concat(ordered);
   $('#filters').innerHTML = domains.map(d =>
-    '<button class="filter ' + (d === state.domain ? 'active' : '') + '" data-domain="' + esc(d) + '">' + esc(d) + '</button>'
+    '<button class="filter ' + (!state.bundle && d === state.domain ? 'active' : '') + '" data-domain="' + esc(d) + '">' + esc(d) + '</button>'
   ).join('');
-  $$('#filters [data-domain]').forEach(button => button.addEventListener('click', () => {
+  $$('[data-domain]').forEach(button => button.addEventListener('click', () => {
     state.domain = button.dataset.domain;
+    state.bundle = null;
     state.savedOnly = false;
     $('#savedOnly').textContent = 'Kỹ năng đã lưu ☆';
     renderFilters();
@@ -83,51 +194,61 @@ function skillCard(skill) {
     const target = state.skills.find(s => s.id === id);
     return target ? '<a href="#skill-' + esc(id) + '">' + esc(target.title) + '</a>' : '';
   }).filter(Boolean).join(' · ');
-  const prerequisiteLinks = (skill.prerequisites || []).map(id => {
+  const prerequisites = (skill.prerequisites || []).map(id => {
     const target = state.skills.find(s => s.id === id);
     return target ? '<a href="#skill-' + esc(id) + '">' + esc(target.title) + '</a>' : '';
   }).filter(Boolean).join(' · ');
   const terms = (skill.terms || []).map(term => '<li><strong>' + esc(term.en) + '</strong> — ' + esc(term.vi) + '</li>').join('');
   const outcomes = (skill.learningOutcomes || []).map(item => '<li>' + esc(item) + '</li>').join('');
-  const trackLabel = skill.domainKind === 'core' ? 'Chuyên ngành cốt lõi (Core Discipline)' : 'Nhánh chuyên biệt (Specialization Track)';
+  const cases = (skill.useCases || [skill.when]).map(item => '<li>' + esc(item) + '</li>').join('');
+  const ex = skill.exercise || {};
+  const practice = '<div class="exercise-panel"><div class="exercise-head"><div><small>BÀI TẬP THỰC HÀNH / PRACTICE</small><h4>' + esc(ex.title || 'Bài tập ứng dụng') + '</h4></div><span>' + esc(ex.estimatedMinutes || 15) + ' PHÚT</span></div>' +
+    '<div class="exercise-step"><b>1. Tình huống</b><p>' + esc(ex.scenario || skill.when || '') + '</p></div>' +
+    '<div class="exercise-step"><b>2. Yêu cầu thực hiện</b><p>' + esc(ex.instructions || '') + '</p></div>' +
+    '<div class="exercise-output"><small>ĐẦU RA CẦN CÓ</small><p>' + esc(ex.deliverable || '') + '</p></div>' +
+    '<div class="exercise-check"><small>TIÊU CHÍ HOÀN THÀNH</small><p>' + esc(ex.successCriteria || '') + '</p></div></div>';
+  const track = skill.domainKind === 'core' ? 'Chuyên ngành cốt lõi (Core Discipline)' : 'Nhánh chuyên biệt (Specialization Track)';
   return '<article class="skill-card" id="skill-' + esc(skill.id) + '">' +
     '<div class="skill-head"><div class="skill-overline"><span class="skill-domain">' + esc(skill.domain) + '</span><span class="skill-level">' + esc(skill.level) + '</span></div>' +
-    '<h3>' + esc(skill.title) + '</h3><p class="summary">' + esc(skill.summary) + '</p><small class="skill-classification">' + esc(skill.subdomain || '') + '</small></div>' +
-    '<div class="skill-foot"><small>' + esc(skill.id.toUpperCase()) + '</small><div>' +
-    '<button class="bookmark ' + (saved ? 'saved' : '') + '" data-bookmark="' + esc(skill.id) + '" aria-label="Lưu kỹ năng">' + (saved ? '★' : '☆') + '</button>' +
-    '<button class="expand" data-expand="' + esc(skill.id) + '">Mở playbook ↗</button></div></div>' +
+    '<h3>' + esc(skill.title) + '</h3><div class="definition-label">ĐỊNH NGHĨA / DEFINITION</div><p class="summary">' + esc(skill.definition || skill.summary) + '</p>' +
+    '<div class="skill-quick-meta"><span>' + esc(skill.subdomain || '') + '</span><span>THỰC HÀNH ' + esc(ex.estimatedMinutes || 15) + ' PHÚT</span></div></div>' +
+    '<div class="skill-foot"><small>' + esc(skill.levelId ? skill.levelId.toUpperCase() : skill.id.toUpperCase()) + '</small><div>' +
+    '<button class="bookmark ' + (saved ? 'saved' : '') + '" data-bookmark="' + esc(skill.id) + '" aria-label="Lưu bài học">' + (saved ? '★' : '☆') + '</button>' +
+    '<button class="expand" data-expand="' + esc(skill.id) + '">Xem trường hợp & bài tập ↓</button></div></div>' +
     '<div class="skill-detail" id="detail-' + esc(skill.id) + '" hidden>' +
-    '<h4>Phân loại chuyên môn</h4><p>' + esc(trackLabel + ' · ' + (skill.subdomain || '')) + '</p>' +
-    '<h4>Loại tri thức và nền tảng bằng chứng</h4><p>' + esc(skillTypeLabels[skill.skillType] || skill.skillType || 'Chưa phân loại') + ' · ' + esc(skill.evidenceLabel || 'Chưa được đánh giá') + '</p>' +
-    (terms ? '<h4>Thuật ngữ Anh–Việt</h4><ul>' + terms + '</ul>' : '') +
-    (outcomes ? '<h4>Đầu ra năng lực</h4><ul>' + outcomes + '</ul>' : '') +
-    '<h4>Kiến thức tiên quyết</h4><p>' + (prerequisiteLinks || 'Không yêu cầu kiến thức tiên quyết được khai báo.') + '</p>' +
-    '<h4>Khi nào dùng</h4><p>' + esc(skill.when) + '</p>' +
-    '<h4>Quy trình thực hành</h4><ul>' + (skill.steps || []).map(x => '<li>' + esc(x) + '</li>').join('') + '</ul>' +
-    '<h4>Câu nói / mẫu diễn đạt</h4><div class="say">“' + esc(skill.say) + '”</div>' +
-    '<h4>Phòng vệ / kiểm tra ngược</h4><p>' + esc(skill.counter) + '</p>' +
-    '<h4>Giới hạn cần nhớ</h4><p>' + esc(skill.caution) + '</p>' +
-    '<h4>Kết nối trong REBORN</h4><p>' + (related || 'Đang chờ liên kết bổ sung.') + '</p>' +
-    '<div class="skill-sources"><a href="' + esc(skill.source) + '" target="_blank" rel="noopener">Nguồn tham khảo ↗</a></div></div></article>';
+    '<div class="lesson-section"><small class="lesson-kicker">01 / USE CASES</small><h4>Trường hợp nên sử dụng</h4><ul>' + cases + '</ul></div>' +
+    practice +
+    '<div class="lesson-section"><small class="lesson-kicker">03 / METHOD</small><h4>Quy trình thực hiện</h4><ol>' + (skill.steps || []).map(x => '<li>' + esc(x) + '</li>').join('') + '</ol></div>' +
+    (outcomes ? '<div class="lesson-section"><small class="lesson-kicker">04 / LEARNING OUTCOME</small><h4>Sau bài này, bạn cần làm được</h4><ul>' + outcomes + '</ul></div>' : '') +
+    '<div class="lesson-section"><small class="lesson-kicker">05 / KNOWLEDGE MAP</small><h4>Phân loại & kiến thức tiên quyết</h4><p>' + esc(track + ' · ' + (skill.subdomain || '')) + '</p><p>' + (prerequisites || 'Không yêu cầu kiến thức tiên quyết.') + '</p></div>' +
+    (terms ? '<div class="lesson-section"><small class="lesson-kicker">06 / GLOSSARY</small><h4>Thuật ngữ Anh–Việt</h4><ul class="glossary-list">' + terms + '</ul></div>' : '') +
+    '<div class="lesson-section"><small class="lesson-kicker">07 / LIMITS & DEFENSE</small><h4>Giới hạn và cách kiểm tra ngược</h4><p>' + esc(skill.caution) + '</p><p>' + esc(skill.counter) + '</p><div class="say">' + esc(skill.say) + '</div></div>' +
+    '<div class="lesson-section"><small class="lesson-kicker">08 / EVIDENCE</small><h4>Nền tảng tri thức</h4><p>' + esc(skillTypeLabels[skill.skillType] || skill.skillType || 'Chưa phân loại') + ' · ' + esc(skill.evidenceLabel || 'Chưa được đánh giá') + '</p><p><b>Kết nối kiến thức:</b> ' + (related || 'Chưa có liên kết chéo.') + '</p><div class="skill-sources"><a href="' + esc(skill.source) + '" target="_blank" rel="noopener">Mở nguồn tham khảo ↗</a></div></div></div></article>';
 }
 function renderSkills() {
   const query = state.query.toLocaleLowerCase('vi');
+  const selectedBundle = DOMAIN_BUNDLES.find(bundle => bundle.id === state.bundle);
   const visible = state.skills.filter(skill => {
-    const domainOK = state.domain === 'Tất cả' || skill.domain === state.domain;
+    const domainOK = selectedBundle ? selectedBundle.domainIds.includes(skill.domainId) : (state.domain === 'Tất cả' || skill.domain === state.domain);
     const savedOK = !state.savedOnly || state.bookmarks.has(skill.id);
     const bilingualTerms = (skill.terms || []).flatMap(term => [term.en, term.vi]);
     const learningTerms = (skill.learningOutcomes || []).concat(skill.prerequisites || []);
-    const haystack = [skill.title, skill.summary, skill.domain, skill.subdomain, skill.level, skill.when, skill.evidenceLabel].concat(skill.steps || [], skill.related || [], bilingualTerms, learningTerms).join(' ').toLocaleLowerCase('vi');
+    const exerciseTerms = skill.exercise ? [skill.exercise.title,skill.exercise.scenario,skill.exercise.instructions,skill.exercise.deliverable,skill.exercise.successCriteria] : [];
+    const haystack = [skill.title, skill.summary, skill.definition, skill.domain, skill.subdomain, skill.level, skill.when, skill.evidenceLabel].concat(skill.useCases || [],skill.steps || [],skill.related || [],bilingualTerms,learningTerms,exerciseTerms).join(' ').toLocaleLowerCase('vi');
     return domainOK && savedOK && (!query || haystack.includes(query));
   });
   $('#skillGrid').innerHTML = visible.map(skillCard).join('');
-  $('#skillCount').textContent = visible.length + ' / ' + state.skills.length + ' KỸ NĂNG';
+  $('#skillCount').textContent = visible.length + ' / ' + state.skills.length + (state.bundle ? ' BÀI HỌC TRONG CỤM ĐANG CHỌN' : ' BÀI HỌC');
+  const bundleStatus = $('#bundleStatus');
+  if (bundleStatus) { bundleStatus.hidden = !selectedBundle; bundleStatus.innerHTML = selectedBundle ? '<span>ĐANG HỌC CỤM: <b>' + esc(selectedBundle.title) + '</b></span><button type="button" id="clearBundle">Xem tất cả bài học ×</button>' : ''; }
+  const clearBundle = $('#clearBundle');
+  if (clearBundle) clearBundle.addEventListener('click', () => { state.bundle = null; renderFilters(); renderSkills(); });
   $('#empty').style.display = visible.length ? 'none' : 'block';
   $$('[data-expand]').forEach(button => button.addEventListener('click', () => {
     const detail = $('#detail-' + button.dataset.expand);
     const open = detail.hidden;
     detail.hidden = !open;
-    button.textContent = open ? 'Thu gọn ↑' : 'Mở playbook ↗';
+    button.textContent = open ? 'Thu gọn ↑' : 'Xem trường hợp & bài tập ↓';
   }));
   $$('[data-bookmark]').forEach(button => button.addEventListener('click', () => {
     const id = button.dataset.bookmark;
