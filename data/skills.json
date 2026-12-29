@@ -47,7 +47,20 @@
         "en": "Reservation Point",
         "vi": "Ngưỡng chấp nhận cuối cùng / điểm dừng"
       }
-    ]
+    ],
+    "definition": "Chuẩn bị đàm phán là quá trình xác định điều mình muốn đạt, mức tối thiểu có thể chấp nhận, phương án nếu không đạt thỏa thuận và các điều khoản có thể trao đổi trước khi gặp bên kia.",
+    "useCases": [
+      "Trước khi thương lượng giá, lương, hợp đồng, hợp tác hoặc xử lý tranh chấp.",
+      "Khi giao dịch có nhiều điều khoản ngoài giá như thời hạn, chất lượng, thanh toán và bảo hành."
+    ],
+    "exercise": {
+      "title": "Bài tập: Lập một trang chuẩn bị cho việc mua hoặc bán một món hàng có giá trị.",
+      "scenario": "Lập một trang chuẩn bị cho việc mua hoặc bán một món hàng có giá trị.",
+      "instructions": "Ghi mục tiêu lý tưởng, mục tiêu thực tế, điểm dừng, phương án thay thế và ba biến số có thể trao đổi.",
+      "deliverable": "bản chuẩn bị đàm phán một trang.",
+      "successCriteria": "điểm dừng có căn cứ, BATNA là phương án thực tế và các biến số có thể kiểm chứng.",
+      "estimatedMinutes": 20
+    }
   },
   {
     "id": "batna-zopa",
@@ -99,7 +112,20 @@
         "en": "Reservation Point",
         "vi": "Ngưỡng chấp nhận cuối cùng"
       }
-    ]
+    ],
+    "definition": "BATNA là phương án tốt nhất khi không đạt thỏa thuận; ZOPA là vùng mà giới hạn chấp nhận của hai bên có thể giao nhau. Hai khái niệm giúp biết khi nào nên tiếp tục, điều chỉnh hoặc rút lui.",
+    "useCases": [
+      "Khi phải chọn giữa một đề nghị hiện tại và các lựa chọn thay thế.",
+      "Khi thương lượng nhiều bên hoặc cần xác định ngưỡng rút lui."
+    ],
+    "exercise": {
+      "title": "Bài tập: Giả lập thương lượng mua một chiếc xe cũ với ngân sách và hai lựa chọn thay thế.",
+      "scenario": "Giả lập thương lượng mua một chiếc xe cũ với ngân sách và hai lựa chọn thay thế.",
+      "instructions": "Tính tổng chi phí, đặt điểm dừng của mình, ước lượng khoảng chấp nhận của bên kia bằng dữ kiện và xác định ZOPA giả định.",
+      "deliverable": "sơ đồ BATNA, reservation point và ZOPA.",
+      "successCriteria": "phân biệt được dữ kiện với ước lượng và không coi giới hạn đối phương là sự thật đã biết.",
+      "estimatedMinutes": 25
+    }
   },
   {
     "id": "anchoring",
@@ -152,7 +178,20 @@
         "en": "Reservation Point",
         "vi": "Ngưỡng chấp nhận"
       }
-    ]
+    ],
+    "definition": "Hiệu ứng neo là xu hướng đánh giá một con số hoặc thông tin dựa quá nhiều vào điểm tham chiếu xuất hiện ban đầu. Trong đàm phán, neo có thể ảnh hưởng đến vùng thương lượng nhưng cần được đối chiếu với dữ liệu độc lập.",
+    "useCases": [
+      "Khi nhận báo giá đầu tiên hoặc cần đưa ra mức đề nghị mở đầu.",
+      "Khi định giá tài sản, dịch vụ, lương hoặc so sánh báo giá."
+    ],
+    "exercise": {
+      "title": "Bài tập: Tìm ba mức giá độc lập cho cùng một sản phẩm hoặc dịch vụ.",
+      "scenario": "Tìm ba mức giá độc lập cho cùng một sản phẩm hoặc dịch vụ.",
+      "instructions": "Ghi mức neo đầu tiên bạn nhìn thấy, sau đó định giá lại chỉ dựa trên dữ liệu và điều kiện tương đương.",
+      "deliverable": "bảng so sánh ba mức giá và mức tham chiếu hợp lý.",
+      "successCriteria": "nêu được vì sao mức neo có thể sai lệch và tiêu chí nào hỗ trợ mức giá của mình.",
+      "estimatedMinutes": 15
+    }
   },
   {
     "id": "calibrated-questions",
@@ -200,7 +239,20 @@
         "en": "Open-ended Question",
         "vi": "Câu hỏi mở"
       }
-    ]
+    ],
+    "definition": "Calibrated questions là câu hỏi mở được thiết kế để làm rõ nhu cầu, ràng buộc và cách đối phương nhìn vấn đề, thay vì ép họ trả lời có hoặc không.",
+    "useCases": [
+      "Khi đối phương từ chối nhưng chưa giải thích lý do.",
+      "Khi thông tin còn thiếu hoặc hai bên đang nhìn vấn đề theo các tiêu chí khác nhau."
+    ],
+    "exercise": {
+      "title": "Bài tập: Chọn một tình huống khách hàng do dự khi mua dịch vụ.",
+      "scenario": "Chọn một tình huống khách hàng do dự khi mua dịch vụ.",
+      "instructions": "Viết năm câu hỏi bắt đầu bằng “điều gì”, “như thế nào” hoặc “yếu tố nào”; loại bỏ câu hỏi đã cài sẵn kết luận.",
+      "deliverable": "bộ năm câu hỏi và mục đích của từng câu.",
+      "successCriteria": "câu hỏi trung tính, mỗi câu hỏi kiểm tra một giả thuyết và không dò hỏi dữ liệu riêng tư.",
+      "estimatedMinutes": 15
+    }
   },
   {
     "id": "tactical-empathy",
@@ -249,7 +301,20 @@
         "en": "Labeling",
         "vi": "Gọi tên cảm xúc hoặc mối bận tâm dưới dạng giả thuyết"
       }
-    ]
+    ],
+    "definition": "Đồng cảm chiến thuật là cách phản ánh mối bận tâm hoặc cảm xúc có thể có của người đối diện để kiểm tra xem mình hiểu đúng vấn đề hay không. Đây không phải giả vờ đồng ý hoặc thao túng cảm xúc.",
+    "useCases": [
+      "Khi cuộc trò chuyện trở nên căng thẳng hoặc đối phương cảm thấy không được lắng nghe.",
+      "Khi cần làm rõ nỗi lo trước khi chuyển sang giải pháp."
+    ],
+    "exercise": {
+      "title": "Bài tập: Dùng một tình huống bất đồng trong công việc.",
+      "scenario": "Dùng một tình huống bất đồng trong công việc.",
+      "instructions": "Viết lại điều đối phương nói bằng ngôn ngữ trung tính, đưa ra một câu phản ánh cảm xúc dưới dạng giả thuyết, rồi hỏi họ xác nhận hoặc sửa.",
+      "deliverable": "đoạn hội thoại bốn lượt.",
+      "successCriteria": "người nói có quyền sửa cách bạn hiểu và bạn không tự nhận biết chắc cảm xúc của họ.",
+      "estimatedMinutes": 15
+    }
   },
   {
     "id": "conditional-concessions",
@@ -298,7 +363,20 @@
         "en": "Conditional Concession",
         "vi": "Nhượng bộ có điều kiện"
       }
-    ]
+    ],
+    "definition": "Nhượng bộ có điều kiện là việc điều chỉnh một yêu cầu của mình để đổi lấy một điều khoản có giá trị tương ứng, thay vì liên tục nhượng bộ một chiều.",
+    "useCases": [
+      "Khi bị yêu cầu giảm giá, tăng phạm vi công việc hoặc thêm dịch vụ.",
+      "Khi cần đổi thời hạn, số lượng, thanh toán hoặc bảo hành để đạt thỏa thuận."
+    ],
+    "exercise": {
+      "title": "Bài tập: Tạo tình huống khách yêu cầu giảm 10% giá dịch vụ.",
+      "scenario": "Tạo tình huống khách yêu cầu giảm 10% giá dịch vụ.",
+      "instructions": "Tính chi phí nhượng bộ và đề xuất hai điều kiện trao đổi như tăng số lượng, đặt cọc hoặc giảm phạm vi.",
+      "deliverable": "hai phương án nhượng bộ có điều kiện.",
+      "successCriteria": "mỗi nhượng bộ có giá trị đổi lại và không hứa vượt quyền hạn.",
+      "estimatedMinutes": 15
+    }
   },
   {
     "id": "meso",
@@ -348,7 +426,20 @@
         "en": "Issue Package",
         "vi": "Gói điều khoản"
       }
-    ]
+    ],
+    "definition": "MESO là cách đưa ra đồng thời nhiều gói đề nghị có giá trị gần tương đương với bên đề xuất nhưng khác nhau về cấu trúc, nhằm khám phá ưu tiên của đối phương.",
+    "useCases": [
+      "Khi giao dịch có từ hai biến số trở lên như giá, thời hạn, khối lượng hoặc hậu mãi.",
+      "Khi chưa rõ đối phương ưu tiên điều kiện nào."
+    ],
+    "exercise": {
+      "title": "Bài tập: Thiết kế ba gói cung cấp cùng một dịch vụ: tiết kiệm chi phí, giao nhanh và hỗ trợ dài hạn.",
+      "scenario": "Thiết kế ba gói cung cấp cùng một dịch vụ: tiết kiệm chi phí, giao nhanh và hỗ trợ dài hạn.",
+      "instructions": "Đảm bảo giá trị ròng gần tương đương với phía bạn; ghi rõ khác biệt và hỏi người nhận chọn gói nào, vì sao.",
+      "deliverable": "ba gói đề nghị kèm bảng giá trị.",
+      "successCriteria": "các gói minh bạch, so sánh được và không giấu phí.",
+      "estimatedMinutes": 25
+    }
   },
   {
     "id": "hardball-defense",
@@ -400,7 +491,20 @@
         "en": "Independent Verification",
         "vi": "Xác minh độc lập"
       }
-    ]
+    ],
+    "definition": "Hardball tactics là các cách gây sức ép trong đàm phán như tối hậu thư, thời hạn gấp hoặc thay đổi điều kiện. Phòng vệ là tách dữ kiện khỏi áp lực, xác minh và giữ quyền dừng.",
+    "useCases": [
+      "Khi bị yêu cầu ký, chuyển tiền hoặc quyết định ngay mà chưa đủ thông tin.",
+      "Khi điều kiện thay đổi sau khi đã thống nhất hoặc xuất hiện lời đe dọa."
+    ],
+    "exercise": {
+      "title": "Bài tập: Phân tích một tin nhắn giả định yêu cầu thanh toán trong 30 phút để giữ ưu đãi.",
+      "scenario": "Phân tích một tin nhắn giả định yêu cầu thanh toán trong 30 phút để giữ ưu đãi.",
+      "instructions": "Đánh dấu dữ kiện có thể xác minh, điểm gây áp lực, thông tin còn thiếu và ba hành động an toàn.",
+      "deliverable": "phiếu phân tích áp lực và kịch bản phản hồi.",
+      "successCriteria": "không kết luận thao túng chỉ từ một yếu tố và có bước xác minh độc lập.",
+      "estimatedMinutes": 15
+    }
   },
   {
     "id": "objective-criteria",
@@ -452,7 +556,20 @@
         "en": "Total Cost of Ownership",
         "vi": "Tổng chi phí sở hữu"
       }
-    ]
+    ],
+    "definition": "Tiêu chí khách quan là chuẩn đánh giá độc lập như quy chuẩn kỹ thuật, dữ liệu thị trường hoặc điều khoản đo lường được, giúp hai bên so sánh phương án thay vì tranh luận bằng cảm tính.",
+    "useCases": [
+      "Khi bất đồng về giá, chất lượng, trách nhiệm, tiến độ hoặc hiệu quả.",
+      "Khi cần đánh giá nhiều nhà cung cấp hoặc đề nghị khác nhau."
+    ],
+    "exercise": {
+      "title": "Bài tập: So sánh hai báo giá cho cùng một dịch vụ.",
+      "scenario": "So sánh hai báo giá cho cùng một dịch vụ.",
+      "instructions": "Lập bảng tiêu chí: phạm vi, chất lượng, bảo hành, thời gian, tổng chi phí và nguồn xác minh.",
+      "deliverable": "bảng so sánh có dẫn nguồn.",
+      "successCriteria": "điều kiện so sánh tương đương và tiêu chí có thể kiểm tra.",
+      "estimatedMinutes": 20
+    }
   },
   {
     "id": "baseline-reading",
@@ -508,7 +625,20 @@
         "en": "Context",
         "vi": "Bối cảnh"
       }
-    ]
+    ],
+    "definition": "Baseline là mức hành vi thường thấy của một cá nhân trong một bối cảnh cụ thể. Quan sát hành vi cần ghi nhận thay đổi so với mức nền, xét cụm tín hiệu và tìm cách kiểm tra; không giải mã cử chỉ đơn lẻ.",
+    "useCases": [
+      "Khi quan sát tương tác kéo dài và có đủ thời gian hiểu cách giao tiếp thông thường của người đó.",
+      "Khi cần mô tả thay đổi trong cuộc trò chuyện mà không vội gán ý nghĩa."
+    ],
+    "exercise": {
+      "title": "Bài tập: Xem một đoạn phỏng vấn công khai hoặc luyện với người tham gia tự nguyện.",
+      "scenario": "Xem một đoạn phỏng vấn công khai hoặc luyện với người tham gia tự nguyện.",
+      "instructions": "Ghi riêng lời nói, tư thế, nhịp nói và khoảng dừng ở phần đầu; sau đó đánh dấu thay đổi ở một chủ đề khác.",
+      "deliverable": "bảng quan sát gồm dữ kiện, giả thuyết và câu hỏi kiểm tra.",
+      "successCriteria": "không dùng dấu hiệu đơn lẻ để kết luận nói dối hay động cơ.",
+      "estimatedMinutes": 20
+    }
   },
   {
     "id": "microexpressions",
@@ -560,7 +690,20 @@
         "en": "Action Units",
         "vi": "Đơn vị hành động cơ mặt"
       }
-    ]
+    ],
+    "definition": "Vi biểu cảm là những chuyển động cơ mặt ngắn và khó nhận thấy. FACS là hệ thống mã hóa chuyển động cơ mặt; nó mô tả hành động cơ, không tự xác định cảm xúc thật hay phát hiện nói dối.",
+    "useCases": [
+      "Khi học khoa học biểu cảm khuôn mặt hoặc mã hóa chuyển động theo tài liệu chuyên môn.",
+      "Khi phân tích video được phép sử dụng cho mục đích học tập."
+    ],
+    "exercise": {
+      "title": "Bài tập: Dùng video đào tạo FACS có bản quyền hoặc tài liệu mẫu được phép.",
+      "scenario": "Dùng video đào tạo FACS có bản quyền hoặc tài liệu mẫu được phép.",
+      "instructions": "Ghi lại chuyển động nhìn thấy được bằng mô tả trung tính; không đoán ý định hay tính trung thực.",
+      "deliverable": "bảng mô tả Action Units hoặc chuyển động quan sát.",
+      "successCriteria": "phân biệt rõ mô tả cơ mặt với suy luận cảm xúc và ghi cả mức không chắc chắn.",
+      "estimatedMinutes": 25
+    }
   },
   {
     "id": "cold-reading",
@@ -619,7 +762,20 @@
         "en": "Barnum / Forer Effect",
         "vi": "Hiệu ứng Barnum / Forer"
       }
-    ]
+    ],
+    "definition": "Cold reading là nhóm kỹ thuật tạo cảm giác hiểu biết cá nhân về người khác bằng mô tả rộng, suy luận, phản hồi và điều chỉnh phát biểu. Nó không chứng minh khả năng ngoại cảm hay độ chính xác tâm lý.",
+    "useCases": [
+      "Khi nghiên cứu mentalism, biểu diễn giải trí có đồng thuận hoặc nhận diện tuyên bố đọc vị đáng ngờ.",
+      "Khi kiểm tra một lời nhận định có vẻ rất riêng tư nhưng thiếu nguồn thông tin rõ ràng."
+    ],
+    "exercise": {
+      "title": "Bài tập: Thực hành phân tích với một đoạn biểu diễn công khai hoặc mô phỏng trong nhóm tự nguyện.",
+      "scenario": "Thực hành phân tích với một đoạn biểu diễn công khai hoặc mô phỏng trong nhóm tự nguyện.",
+      "instructions": "Đánh dấu câu mô tả rộng, phản hồi của người nghe, phần điều chỉnh và những dự đoán sai.",
+      "deliverable": "bảng hit/miss và cơ chế tạo cảm giác chính xác.",
+      "successCriteria": "ghi cả dự đoán sai, không khai thác bí mật hay người dễ tổn thương.",
+      "estimatedMinutes": 20
+    }
   },
   {
     "id": "barnum-effect",
@@ -669,7 +825,20 @@
         "en": "Subjective Validation",
         "vi": "Sự xác nhận chủ quan"
       }
-    ]
+    ],
+    "definition": "Hiệu ứng Barnum/Forer là xu hướng xem những mô tả chung chung, có vẻ tích cực hoặc hai chiều như thể chúng được viết riêng cho mình.",
+    "useCases": [
+      "Khi đánh giá bài trắc nghiệm tính cách, lời tư vấn, quảng cáo cá nhân hóa hoặc lời đọc vị.",
+      "Khi một mô tả nghe rất đúng nhưng không có tiêu chí đo lường cụ thể."
+    ],
+    "exercise": {
+      "title": "Bài tập: Viết ba nhận định tính cách chung có thể đúng với nhiều người.",
+      "scenario": "Viết ba nhận định tính cách chung có thể đúng với nhiều người.",
+      "instructions": "Đưa cho nhóm tự nguyện đánh giá mức độ phù hợp mà không nói trước mục đích; sau đó giải thích độ rộng của câu chữ.",
+      "deliverable": "bảng nhận định và phân tích từ mơ hồ.",
+      "successCriteria": "chỉ ra được vì sao mô tả có thể áp dụng cho nhiều người và cách kiểm chứng.",
+      "estimatedMinutes": 15
+    }
   },
   {
     "id": "mentalism",
@@ -722,7 +891,20 @@
         "en": "Stagecraft",
         "vi": "Kỹ thuật dàn dựng và biểu diễn"
       }
-    ]
+    ],
+    "definition": "Mentalism là nghệ thuật trình diễn tạo ấn tượng về khả năng đọc suy nghĩ hoặc dự đoán bằng cấu trúc tiết mục, quản lý chú ý, trí nhớ và kỹ thuật ảo thuật.",
+    "useCases": [
+      "Khi thiết kế tiết mục giải trí cho khán giả biết rõ họ đang tham gia một màn trình diễn.",
+      "Khi phân tích cách sân khấu tạo kỳ vọng và hướng sự chú ý."
+    ],
+    "exercise": {
+      "title": "Bài tập: Thiết kế một tiết mục ngắn dựa trên lựa chọn tự nguyện, không hỏi bí mật cá nhân.",
+      "scenario": "Thiết kế một tiết mục ngắn dựa trên lựa chọn tự nguyện, không hỏi bí mật cá nhân.",
+      "instructions": "Viết lời giới thiệu minh bạch, các bước trình diễn và phần giải thích sau tiết mục.",
+      "deliverable": "kịch bản trình diễn 3–5 phút có quy tắc đồng thuận.",
+      "successCriteria": "người tham gia có thể từ chối và không bị dẫn tới tiết lộ thông tin riêng tư.",
+      "estimatedMinutes": 30
+    }
   },
   {
     "id": "voice-signals",
@@ -782,7 +964,20 @@
         "en": "Pause",
         "vi": "Khoảng ngắt"
       }
-    ]
+    ],
+    "definition": "Paralinguistics là các đặc trưng phi ngôn từ của giọng nói như cao độ, âm lượng, tốc độ, nhịp, ngữ điệu và khoảng ngắt. Chúng ảnh hưởng cách thông điệp được truyền tải nhưng không tự chứng minh nói dối.",
+    "useCases": [
+      "Khi chuẩn bị thuyết trình, tư vấn, phỏng vấn hoặc cuộc gọi công việc.",
+      "Khi muốn cải thiện độ rõ ràng và nhịp giao tiếp của chính mình."
+    ],
+    "exercise": {
+      "title": "Bài tập: Ghi âm một đoạn trình bày 60 giây với sự đồng ý của người tham gia nếu có người khác.",
+      "scenario": "Ghi âm một đoạn trình bày 60 giây với sự đồng ý của người tham gia nếu có người khác.",
+      "instructions": "Ghi tốc độ, khoảng dừng, âm lượng và từ đệm; thu lại lần hai với một thay đổi có chủ đích.",
+      "deliverable": "bảng tự đánh giá trước và sau.",
+      "successCriteria": "nhận diện được thay đổi đo được thay vì gán tính cách từ giọng nói.",
+      "estimatedMinutes": 15
+    }
   },
   {
     "id": "ocean",
@@ -844,7 +1039,20 @@
         "en": "Neuroticism",
         "vi": "Khuynh hướng bất ổn cảm xúc"
       }
-    ]
+    ],
+    "definition": "Big Five/OCEAN là mô hình mô tả khác biệt tính cách theo năm chiều liên tục: cởi mở, tận tâm, hướng ngoại, dễ chịu và bất ổn cảm xúc. Đây không phải bộ nhãn cố định hoặc công cụ chẩn đoán.",
+    "useCases": [
+      "Khi tự phản tư, nghiên cứu hành vi lặp lại hoặc thảo luận phát triển đội nhóm.",
+      "Khi cần tạo giả thuyết về xu hướng hành vi, không phải kết luận một người sẽ luôn hành xử thế nào."
+    ],
+    "exercise": {
+      "title": "Bài tập: Tự đánh giá một chiều tính cách bằng công cụ có cơ sở và quan sát hành vi của mình ở ba bối cảnh.",
+      "scenario": "Tự đánh giá một chiều tính cách bằng công cụ có cơ sở và quan sát hành vi của mình ở ba bối cảnh.",
+      "instructions": "Ghi yếu tố tình huống có thể làm hành vi thay đổi; tránh đánh giá người khác chỉ qua một lần gặp.",
+      "deliverable": "bản phản tư năm chiều kèm ví dụ và giới hạn.",
+      "successCriteria": "mô tả xu hướng theo phổ, không dán nhãn hay chẩn đoán.",
+      "estimatedMinutes": 20
+    }
   },
   {
     "id": "active-listening",
@@ -895,7 +1103,20 @@
         "en": "Reflective Listening",
         "vi": "Lắng nghe phản hồi / phản chiếu"
       }
-    ]
+    ],
+    "definition": "Lắng nghe chủ động là quá trình tập trung vào nội dung và góc nhìn của người nói, diễn đạt lại để kiểm tra hiểu đúng, rồi hỏi làm rõ trước khi phản hồi.",
+    "useCases": [
+      "Khi có bất đồng, tư vấn, phỏng vấn, hỗ trợ khách hàng hoặc trao đổi nhạy cảm.",
+      "Khi người nói cảm thấy chưa được hiểu hoặc cuộc trò chuyện đang đi lệch vấn đề."
+    ],
+    "exercise": {
+      "title": "Bài tập: Thực hiện cuộc hội thoại 5 phút với người tham gia tự nguyện.",
+      "scenario": "Thực hiện cuộc hội thoại 5 phút với người tham gia tự nguyện.",
+      "instructions": "Không ngắt lời; diễn đạt lại hai lần và hỏi xác nhận trước khi đưa giải pháp.",
+      "deliverable": "bản tóm tắt nhu cầu, dữ kiện và điều chưa rõ.",
+      "successCriteria": "người nói xác nhận bản tóm tắt phản ánh đúng ý họ.",
+      "estimatedMinutes": 15
+    }
   },
   {
     "id": "rapport",
@@ -943,7 +1164,20 @@
         "en": "Rapport Building",
         "vi": "Quá trình thiết lập quan hệ"
       }
-    ]
+    ],
+    "definition": "Rapport là trạng thái tương tác có sự thoải mái, tôn trọng và phối hợp. Xây dựng rapport đến từ chú ý thật, nhịp trao đổi phù hợp và nhất quán, không phải bắt chước cử chỉ máy móc.",
+    "useCases": [
+      "Khi bắt đầu quan hệ công việc, chăm sóc khách hàng hoặc làm việc với đối tác mới.",
+      "Khi cần tạo môi trường để trao đổi rõ ràng mà không ép thân mật."
+    ],
+    "exercise": {
+      "title": "Bài tập: Chuẩn bị cuộc gặp với một người chưa quen.",
+      "scenario": "Chuẩn bị cuộc gặp với một người chưa quen.",
+      "instructions": "Viết ba cách mở đầu dựa trên bối cảnh thật, ba câu hỏi thể hiện quan tâm phù hợp và một cách tôn trọng khi người kia không muốn chia sẻ.",
+      "deliverable": "kịch bản mở đầu cuộc gặp.",
+      "successCriteria": "câu hỏi không xâm phạm riêng tư và không giả tạo điểm chung.",
+      "estimatedMinutes": 15
+    }
   },
   {
     "id": "influence",
@@ -1015,7 +1249,20 @@
         "en": "Unity",
         "vi": "Cảm giác cùng nhóm"
       }
-    ]
+    ],
+    "definition": "Ảnh hưởng xã hội là quá trình niềm tin hoặc hành vi thay đổi dưới tác động của người khác, chuẩn mực, thẩm quyền, quan hệ hoặc cách trình bày thông tin. Các nguyên tắc ảnh hưởng không bảo đảm người khác sẽ bị thuyết phục.",
+    "useCases": [
+      "Khi đánh giá thông điệp quảng cáo, lời đề nghị, áp lực nhóm hoặc lời khuyên từ người có thẩm quyền.",
+      "Khi trình bày một đề xuất và muốn bảo đảm người nghe hiểu lựa chọn cùng hệ quả."
+    ],
+    "exercise": {
+      "title": "Bài tập: Phân tích một quảng cáo công khai.",
+      "scenario": "Phân tích một quảng cáo công khai.",
+      "instructions": "Đánh dấu bằng chứng xã hội, thẩm quyền, khan hiếm, cam kết hoặc có đi có lại; kiểm tra yếu tố nào có bằng chứng và yếu tố nào chỉ là lời khẳng định.",
+      "deliverable": "bảng phân tích nguyên tắc ảnh hưởng.",
+      "successCriteria": "phân biệt bằng chứng thật với khan hiếm, đánh giá hoặc thẩm quyền giả.",
+      "estimatedMinutes": 20
+    }
   },
   {
     "id": "framing",
@@ -1068,7 +1315,20 @@
         "en": "Storytelling",
         "vi": "Kể chuyện có cấu trúc"
       }
-    ]
+    ],
+    "definition": "Framing là cách lựa chọn và sắp xếp thông tin để làm nổi bật một góc nhìn nhất định. Một khung tốt làm thông tin dễ hiểu hơn nhưng không được bóp méo dữ kiện hoặc giấu lựa chọn khác.",
+    "useCases": [
+      "Khi viết báo cáo, thuyết trình, đề xuất hoặc nội dung giải thích quyết định.",
+      "Khi cùng một dữ kiện có thể được hiểu theo nhiều cách và cần làm rõ hệ quả."
+    ],
+    "exercise": {
+      "title": "Bài tập: Chọn một vấn đề có dữ liệu đơn giản.",
+      "scenario": "Chọn một vấn đề có dữ liệu đơn giản.",
+      "instructions": "Viết hai cách trình bày khác nhau nhưng giữ nguyên dữ kiện; nêu rõ điểm được nhấn mạnh, điều bị lược bỏ và lựa chọn thay thế.",
+      "deliverable": "hai bản tóm tắt và bảng kiểm tính trung thực.",
+      "successCriteria": "không thay đổi dữ kiện và người đọc vẫn nhìn thấy giới hạn.",
+      "estimatedMinutes": 20
+    }
   },
   {
     "id": "boundaries",
@@ -1126,7 +1386,20 @@
         "en": "Consequence",
         "vi": "Hành động mình sẽ thực hiện khi ranh giới bị vượt"
       }
-    ]
+    ],
+    "definition": "Ranh giới cá nhân là giới hạn về hành vi, thời gian, quyền riêng tư và cách đối xử mà một người xác định cho bản thân. Giao tiếp quyết đoán nêu rõ hành vi cần thay đổi và hành động mình sẽ thực hiện.",
+    "useCases": [
+      "Khi có yêu cầu vượt quá khả năng, xâm phạm riêng tư hoặc lặp lại hành vi thiếu tôn trọng.",
+      "Khi cần xử lý xung đột mà không đe dọa hoặc kiểm soát người khác."
+    ],
+    "exercise": {
+      "title": "Bài tập: Chọn một tình huống giả định có yêu cầu không phù hợp.",
+      "scenario": "Chọn một tình huống giả định có yêu cầu không phù hợp.",
+      "instructions": "Viết câu phản hồi gồm hành vi cụ thể, ảnh hưởng, yêu cầu và giới hạn hành động của mình.",
+      "deliverable": "một câu ranh giới rõ ràng và một phương án tiếp theo.",
+      "successCriteria": "câu nói tập trung vào điều mình kiểm soát, không xúc phạm hoặc đe dọa.",
+      "estimatedMinutes": 15
+    }
   },
   {
     "id": "social-engineering",
@@ -1178,7 +1451,20 @@
         "en": "Attack Surface",
         "vi": "Bề mặt tấn công"
       }
-    ]
+    ],
+    "definition": "Kỹ nghệ xã hội là việc khai thác lòng tin, thói quen hoặc áp lực tâm lý để khiến một người tiết lộ thông tin hoặc thực hiện hành động có lợi cho kẻ tấn công. Học phần này tập trung nhận diện và phòng vệ.",
+    "useCases": [
+      "Khi xây quy trình chống giả mạo, phishing, lừa chuyển tiền hoặc cấp quyền trái phép.",
+      "Khi đào tạo nhân viên, gia đình hoặc bản thân về xác minh yêu cầu nhạy cảm."
+    ],
+    "exercise": {
+      "title": "Bài tập: Phân tích một email lừa đảo mẫu đã được công khai hoặc dữ liệu mô phỏng.",
+      "scenario": "Phân tích một email lừa đảo mẫu đã được công khai hoặc dữ liệu mô phỏng.",
+      "instructions": "Xác định tài sản bị nhắm tới, người bị tác động, cơ chế gây áp lực, dấu hiệu cần kiểm tra và cách xác minh độc lập.",
+      "deliverable": "threat model phòng vệ một trang.",
+      "successCriteria": "giải thích được chuỗi rủi ro và đề xuất kiểm soát cụ thể; không tạo kịch bản lừa đảo thực tế.",
+      "estimatedMinutes": 20
+    }
   },
   {
     "id": "verification",
@@ -1231,7 +1517,20 @@
         "en": "Callback",
         "vi": "Gọi lại qua số/kênh đã xác thực"
       }
-    ]
+    ],
+    "definition": "Xác minh độc lập là kiểm tra danh tính hoặc yêu cầu qua một kênh đã biết và tự tìm được, không dựa vào số điện thoại, đường link hay thông tin nằm trong chính yêu cầu đáng ngờ.",
+    "useCases": [
+      "Trước khi chuyển tiền, đổi tài khoản nhận, cấp quyền, chia sẻ dữ liệu hoặc đặt lại xác thực.",
+      "Khi có yêu cầu khẩn cấp từ người tự xưng là sếp, người thân hoặc nhà cung cấp."
+    ],
+    "exercise": {
+      "title": "Bài tập: Tạo quy trình xác minh cho yêu cầu đổi tài khoản ngân hàng của nhà cung cấp.",
+      "scenario": "Tạo quy trình xác minh cho yêu cầu đổi tài khoản ngân hàng của nhà cung cấp.",
+      "instructions": "Viết các bước dừng, gọi lại số đã lưu, xác nhận qua người thứ hai và lưu vết phê duyệt.",
+      "deliverable": "checklist xác minh giao dịch.",
+      "successCriteria": "kênh xác minh độc lập với thông tin vừa nhận và có bước xác nhận kép.",
+      "estimatedMinutes": 15
+    }
   },
   {
     "id": "elicitation",
@@ -1284,7 +1583,20 @@
         "en": "Need to Know",
         "vi": "Nguyên tắc chỉ biết khi cần thiết"
       }
-    ]
+    ],
+    "definition": "Elicitation là khơi gợi thông tin qua hội thoại. Elicitation Awareness là khả năng nhận diện khi chuỗi câu hỏi đang dần thu thập dữ liệu nhạy cảm hoặc thông tin ghép lại có thể tạo rủi ro.",
+    "useCases": [
+      "Khi networking, tiếp xúc người lạ, hỗ trợ kỹ thuật hoặc trao đổi với nhà cung cấp.",
+      "Khi câu hỏi về lịch trình, quyền truy cập, quy trình nội bộ hoặc thông tin xác thực xuất hiện không đúng vai trò."
+    ],
+    "exercise": {
+      "title": "Bài tập: Xem một đoạn hội thoại mô phỏng giữa nhân viên và người lạ.",
+      "scenario": "Xem một đoạn hội thoại mô phỏng giữa nhân viên và người lạ.",
+      "instructions": "Đánh dấu dữ liệu công khai, nội bộ và nhạy cảm; xác định điểm cần dừng hoặc chuyển sang quy trình chính thức.",
+      "deliverable": "sơ đồ phân loại thông tin và câu trả lời an toàn.",
+      "successCriteria": "nhận diện rủi ro theo chuỗi câu hỏi, không coi mọi câu hỏi tò mò là tấn công.",
+      "estimatedMinutes": 20
+    }
   },
   {
     "id": "osint",
@@ -1336,7 +1648,20 @@
         "en": "Metadata",
         "vi": "Siêu dữ liệu"
       }
-    ]
+    ],
+    "definition": "OSINT là tình báo được thu thập từ các nguồn công khai. Trong REBORN, trọng tâm là tự kiểm toán dấu chân số để biết thông tin nào về bản thân hoặc tổ chức đang công khai quá mức.",
+    "useCases": [
+      "Khi rà soát quyền riêng tư, hồ sơ mạng xã hội và thông tin doanh nghiệp.",
+      "Khi chuẩn bị giảm rủi ro bị giả mạo, theo dõi hoặc khai thác thông tin công khai."
+    ],
+    "exercise": {
+      "title": "Bài tập: Tự rà soát tên hoặc thương hiệu của chính mình trên các nguồn công khai mà không truy cập tài khoản người khác.",
+      "scenario": "Tự rà soát tên hoặc thương hiệu của chính mình trên các nguồn công khai mà không truy cập tài khoản người khác.",
+      "instructions": "Ghi vị trí, lịch trình, chức danh, ảnh, tài liệu và metadata có thể làm lộ thông tin; đề xuất cách giảm phơi lộ.",
+      "deliverable": "báo cáo tự kiểm toán dấu chân số.",
+      "successCriteria": "chỉ dùng thông tin công khai hợp pháp và không lập hồ sơ xâm phạm người khác.",
+      "estimatedMinutes": 25
+    }
   },
   {
     "id": "incident-response",
@@ -1393,7 +1718,20 @@
         "en": "Recovery",
         "vi": "Khôi phục"
       }
-    ]
+    ],
+    "definition": "Ứng phó sự cố là quy trình phát hiện, khoanh vùng, ngăn thiệt hại, bảo toàn bằng chứng, thông báo và khôi phục sau một hành động đáng ngờ hoặc sự cố an ninh.",
+    "useCases": [
+      "Khi đã bấm link lạ, nhập mật khẩu, chia sẻ OTP, chuyển tiền hoặc cấp quyền bất thường.",
+      "Khi phát hiện tài khoản, thiết bị hoặc quy trình thanh toán có dấu hiệu bị xâm phạm."
+    ],
+    "exercise": {
+      "title": "Bài tập: Lập kịch bản giả định đã nhập mật khẩu vào trang phishing.",
+      "scenario": "Lập kịch bản giả định đã nhập mật khẩu vào trang phishing.",
+      "instructions": "Viết thứ tự hành động trong 15 phút đầu: dừng tương tác, dùng kênh sạch, thu hồi phiên/đổi thông tin xác thực phù hợp, liên hệ nhà cung cấp và lưu bằng chứng.",
+      "deliverable": "playbook ứng phó một trang.",
+      "successCriteria": "trình tự ưu tiên khoanh vùng, liên hệ kênh chính thức và không xóa bằng chứng.",
+      "estimatedMinutes": 20
+    }
   },
   {
     "id": "customer-discovery",
@@ -1445,7 +1783,20 @@
         "en": "Switching Behavior",
         "vi": "Hành vi chuyển đổi giải pháp"
       }
-    ]
+    ],
+    "definition": "Customer Discovery là quá trình nghiên cứu vấn đề, hành vi và giải pháp thay thế mà khách hàng đang dùng, nhằm kiểm tra nhu cầu thực thay vì dựa vào lời khen hoặc giả định.",
+    "useCases": [
+      "Trước khi xây sản phẩm, mở dịch vụ, thay đổi giá hoặc chọn phân khúc khách hàng.",
+      "Khi chưa hiểu vì sao khách mua, trì hoãn hoặc chuyển sang giải pháp khác."
+    ],
+    "exercise": {
+      "title": "Bài tập: Phỏng vấn ba khách hàng tiềm năng về lần gần nhất họ gặp vấn đề liên quan đến dịch vụ.",
+      "scenario": "Phỏng vấn ba khách hàng tiềm năng về lần gần nhất họ gặp vấn đề liên quan đến dịch vụ.",
+      "instructions": "Hỏi họ đã làm gì, tốn gì, vì sao chọn giải pháp hiện tại và điều gì khiến họ đổi lựa chọn.",
+      "deliverable": "bảng ghi nhận vấn đề, hành vi và giả thuyết.",
+      "successCriteria": "ghi hành vi trong quá khứ thay vì hỏi dự đoán hoặc dẫn dắt khách khen ý tưởng.",
+      "estimatedMinutes": 30
+    }
   },
   {
     "id": "spin-selling",
@@ -1506,7 +1857,20 @@
         "en": "Need-payoff",
         "vi": "Giá trị khi giải quyết nhu cầu"
       }
-    ]
+    ],
+    "definition": "SPIN Selling là khung bán hàng tư vấn dùng bốn nhóm câu hỏi: Situation (bối cảnh), Problem (vấn đề), Implication (hệ quả) và Need-payoff (giá trị khi giải quyết).",
+    "useCases": [
+      "Khi bán sản phẩm hoặc dịch vụ cần tư vấn, so sánh cấu hình hay giải quyết vấn đề kỹ thuật.",
+      "Khi khách chưa nhận ra chi phí hoặc hệ quả của vấn đề hiện tại."
+    ],
+    "exercise": {
+      "title": "Bài tập: Dùng tình huống tư vấn thay lốp xe hoặc chăm sóc xe.",
+      "scenario": "Dùng tình huống tư vấn thay lốp xe hoặc chăm sóc xe.",
+      "instructions": "Viết mỗi nhóm hai câu hỏi SPIN; chỉ đưa giải pháp sau khi đã hiểu vấn đề và kiểm tra tính chính xác kỹ thuật.",
+      "deliverable": "bộ tám câu hỏi và bản ghi nhu cầu.",
+      "successCriteria": "không phóng đại rủi ro và câu hỏi dẫn đến nhu cầu có thật.",
+      "estimatedMinutes": 20
+    }
   },
   {
     "id": "objection-handling",
@@ -1565,7 +1929,20 @@
         "en": "Proof Point",
         "vi": "Bằng chứng hỗ trợ tuyên bố"
       }
-    ]
+    ],
+    "definition": "Objection Handling là quy trình xác định nguyên nhân thực sự đứng sau lời phản đối — giá, giá trị, niềm tin, rủi ro hoặc thời điểm — rồi trả lời bằng thông tin phù hợp.",
+    "useCases": [
+      "Khi khách nói đắt, cần suy nghĩ, so sánh với đối thủ hoặc chưa tin vào chất lượng.",
+      "Khi một đề xuất bị từ chối nhưng lý do chưa rõ."
+    ],
+    "exercise": {
+      "title": "Bài tập: Viết năm lời từ chối thường gặp khi bán lốp hoặc dịch vụ chăm sóc xe.",
+      "scenario": "Viết năm lời từ chối thường gặp khi bán lốp hoặc dịch vụ chăm sóc xe.",
+      "instructions": "Phân loại từng lời từ chối, tạo một câu hỏi làm rõ và một bằng chứng phản hồi; ghi rõ trường hợp nên dừng.",
+      "deliverable": "bảng chẩn đoán phản đối.",
+      "successCriteria": "không tranh cãi, bịa cam kết hoặc gây áp lực; tôn trọng quyền từ chối.",
+      "estimatedMinutes": 20
+    }
   },
   {
     "id": "positioning",
@@ -1634,7 +2011,20 @@
         "en": "Promotion",
         "vi": "Xúc tiến"
       }
-    ]
+    ],
+    "definition": "STP là mô hình phân khúc thị trường, lựa chọn khách hàng mục tiêu và định vị. Marketing Mix 4P kết nối sản phẩm, giá, phân phối và xúc tiến với định vị đó.",
+    "useCases": [
+      "Khi xây thương hiệu, mở tiệm, thiết kế dịch vụ hoặc chọn nhóm khách hàng muốn phục vụ.",
+      "Khi quảng cáo đang nói chung chung và chưa thể hiện khác biệt có thể chứng minh."
+    ],
+    "exercise": {
+      "title": "Bài tập: Chọn một dịch vụ chăm sóc xe cụ thể.",
+      "scenario": "Chọn một dịch vụ chăm sóc xe cụ thể.",
+      "instructions": "Mô tả hai phân khúc, chọn một nhóm mục tiêu, nêu vấn đề họ cần giải quyết và viết định vị; sau đó ghép 4P.",
+      "deliverable": "bản STP và Marketing Mix một trang.",
+      "successCriteria": "định vị có bằng chứng vận hành và bốn yếu tố không mâu thuẫn.",
+      "estimatedMinutes": 30
+    }
   },
   {
     "id": "human-nature",
@@ -1692,7 +2082,20 @@
         "en": "Incentives",
         "vi": "Động cơ / lợi ích thúc đẩy"
       }
-    ]
+    ],
+    "definition": "Human Nature trong REBORN là lăng kính phân tích các động cơ xã hội như địa vị, danh tiếng, lợi ích và cạnh tranh. Các diễn giải từ sách phổ thông phải được xem là giả thuyết, không phải quy luật áp dụng cho mọi người.",
+    "useCases": [
+      "Khi phân tích quan hệ quyền lực, cạnh tranh hoặc động lực trong tổ chức.",
+      "Khi một hành vi khó hiểu và cần tạo nhiều cách giải thích thay vì quy kết tính cách."
+    ],
+    "exercise": {
+      "title": "Bài tập: Chọn một tình huống tổ chức có bất đồng về quyết định.",
+      "scenario": "Chọn một tình huống tổ chức có bất đồng về quyết định.",
+      "instructions": "Viết ít nhất ba giả thuyết về hành vi dựa trên lợi ích, thông tin, áp lực vai trò và động cơ xã hội; xác định dữ kiện có thể kiểm tra.",
+      "deliverable": "bản phân tích giả thuyết cạnh tranh.",
+      "successCriteria": "không coi một lăng kính của Robert Greene là bằng chứng khoa học và có tiêu chí bác bỏ.",
+      "estimatedMinutes": 25
+    }
   },
   {
     "id": "power-mapping",
@@ -1749,7 +2152,20 @@
         "en": "Informal Influence",
         "vi": "Ảnh hưởng phi chính thức"
       }
-    ]
+    ],
+    "definition": "Stakeholder & Power Mapping là cách xác định ai có quyền quyết định, ai có ảnh hưởng, ai chịu tác động và các quan hệ phụ thuộc trong một vấn đề.",
+    "useCases": [
+      "Khi triển khai thay đổi, đàm phán B2B hoặc xử lý công việc có nhiều bên liên quan.",
+      "Khi chưa rõ ai phê duyệt, ai cung cấp thông tin hoặc ai chịu hậu quả."
+    ],
+    "exercise": {
+      "title": "Bài tập: Lập bản đồ cho một dự án nhỏ hoặc quy trình làm việc.",
+      "scenario": "Lập bản đồ cho một dự án nhỏ hoặc quy trình làm việc.",
+      "instructions": "Liệt kê bên liên quan, quyền hạn chính thức, ảnh hưởng phi chính thức, lợi ích và trách nhiệm; xác minh qua quy trình hợp pháp.",
+      "deliverable": "sơ đồ stakeholder và kế hoạch trao đổi.",
+      "successCriteria": "phân biệt quyền lực với suy đoán tính cách và không dùng bản đồ để cô lập cá nhân.",
+      "estimatedMinutes": 20
+    }
   },
   {
     "id": "game-theory",
@@ -1809,7 +2225,20 @@
         "en": "Incentive",
         "vi": "Động cơ khuyến khích"
       }
-    ]
+    ],
+    "definition": "Lý thuyết trò chơi là bộ mô hình phân tích tình huống trong đó kết quả của mỗi bên phụ thuộc vào lựa chọn của các bên khác. Giá trị của mô hình phụ thuộc các giả định về người chơi, thông tin và lợi ích.",
+    "useCases": [
+      "Khi phân tích cạnh tranh, hợp tác, chiến lược giá hoặc quan hệ phụ thuộc lặp lại.",
+      "Khi hành động của một bên có thể thay đổi động cơ của bên còn lại."
+    ],
+    "exercise": {
+      "title": "Bài tập: Mô hình hóa một tình huống hợp tác hoặc cạnh tranh đơn giản với hai bên và hai lựa chọn mỗi bên.",
+      "scenario": "Mô hình hóa một tình huống hợp tác hoặc cạnh tranh đơn giản với hai bên và hai lựa chọn mỗi bên.",
+      "instructions": "Ghi lợi ích, giả định, thông tin mỗi bên biết và cách kết quả đổi khi trò chơi lặp lại.",
+      "deliverable": "ma trận payoff và một chiến lược khả thi.",
+      "successCriteria": "nêu giả định rõ và không coi mô hình đơn giản là dự báo chắc chắn.",
+      "estimatedMinutes": 25
+    }
   },
   {
     "id": "emotion-regulation",
@@ -1859,7 +2288,20 @@
         "en": "Response Modulation",
         "vi": "Điều chỉnh phản ứng"
       }
-    ]
+    ],
+    "definition": "Emotion Regulation là quá trình nhận biết, điều chỉnh hoặc lựa chọn cách phản ứng với cảm xúc để hành động phù hợp mục tiêu. Điều tiết không đồng nghĩa phủ nhận hay đè nén cảm xúc.",
+    "useCases": [
+      "Khi bị kích động, xúc phạm hoặc thúc ép ra quyết định.",
+      "Trước cuộc trò chuyện khó hoặc quyết định có hệ quả lớn."
+    ],
+    "exercise": {
+      "title": "Bài tập: Ghi lại một tình huống giả định khiến bạn tức giận hoặc lo lắng.",
+      "scenario": "Ghi lại một tình huống giả định khiến bạn tức giận hoặc lo lắng.",
+      "instructions": "Nhận diện tác nhân, cảm xúc, suy nghĩ tự động, phản ứng muốn làm và một cách tái đánh giá trước khi hành động.",
+      "deliverable": "phiếu điều tiết cảm xúc.",
+      "successCriteria": "phân biệt cảm xúc với hành động và chọn bước tạm dừng phù hợp.",
+      "estimatedMinutes": 15
+    }
   },
   {
     "id": "decision-journal",
@@ -1912,7 +2354,20 @@
         "en": "Premortem",
         "vi": "Phân tích trước thất bại"
       }
-    ]
+    ],
+    "definition": "Decision Journal là nhật ký ghi lại lựa chọn, dữ kiện, giả định, mức độ tin cậy và tiêu chí đổi ý trước khi biết kết quả, giúp đánh giá chất lượng phán đoán về sau.",
+    "useCases": [
+      "Khi quyết định có rủi ro tài chính, thời gian, quan hệ hoặc chiến lược.",
+      "Khi muốn biết mình thường dự đoán sai ở đâu và vì sao."
+    ],
+    "exercise": {
+      "title": "Bài tập: Ghi một quyết định thật nhưng có rủi ro thấp.",
+      "scenario": "Ghi một quyết định thật nhưng có rủi ro thấp.",
+      "instructions": "Viết các phương án, dữ kiện, giả định, xác suất chủ quan và điều sẽ khiến bạn đổi ý; đặt ngày xem lại.",
+      "deliverable": "một bản ghi quyết định có mốc đánh giá.",
+      "successCriteria": "ghi trước kết quả và đánh giá quy trình thay vì chỉ phán xét bằng kết quả.",
+      "estimatedMinutes": 15
+    }
   },
   {
     "id": "cognitive-bias",
@@ -1979,6 +2434,19 @@
         "en": "Overconfidence",
         "vi": "Quá tự tin"
       }
-    ]
+    ],
+    "definition": "Thiên kiến nhận thức là những sai lệch có hệ thống trong cách chú ý, ghi nhớ, diễn giải hoặc ra quyết định. Nhận diện thiên kiến giúp kiểm tra suy luận, không phải nhãn để bác bỏ người khác.",
+    "useCases": [
+      "Khi đánh giá người, tin tức, cơ hội hoặc quyết định của chính mình.",
+      "Khi cảm thấy chắc chắn nhưng dữ liệu còn ít hoặc chỉ có một phía."
+    ],
+    "exercise": {
+      "title": "Bài tập: Chọn một niềm tin bạn đang có về một vấn đề.",
+      "scenario": "Chọn một niềm tin bạn đang có về một vấn đề.",
+      "instructions": "Viết bằng chứng ủng hộ, bằng chứng phản bác, ít nhất hai giải thích thay thế và thông tin có thể khiến bạn đổi ý.",
+      "deliverable": "phiếu kiểm tra thiên kiến.",
+      "successCriteria": "tìm được dữ liệu bất lợi cho giả thuyết và không dùng tên thiên kiến thay cho lập luận.",
+      "estimatedMinutes": 20
+    }
   }
 ]
