@@ -1,0 +1,152 @@
+const state = { skills: [], scenarios: [], domain: 'Tất cả', query: '', savedOnly: false, bookmarks: new Set() };
+const $ = (q, root = document) => root.querySelector(q);
+const $$ = (q, root = document) => Array.from(root.querySelectorAll(q));
+const esc = value => String(value == null ? '' : value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+try { state.bookmarks = new Set(JSON.parse(localStorage.getItem('reborn-bookmarks') || '[]')); } catch (_) {}
+
+function renderDomains() {
+  const domains = [
+    ['Đàm phán','Chuẩn bị, BATNA, neo giá, nhượng bộ và phòng vệ.'],
+    ['Đọc người & tín hiệu','Body language, FACS, microexpressions, cold reading và mentalism.'],
+    ['Giao tiếp & ảnh hưởng','Lắng nghe, rapport, persuasion, framing và ranh giới.'],
+    ['Human Security','Social engineering awareness, xác minh, OSINT tự kiểm toán.'],
+    ['Marketing & Sales','Customer discovery, SPIN, định vị và xử lý từ chối.'],
+    ['Chiến lược & quyền lực','Human nature, stakeholder mapping và game theory.'],
+    ['Tự chủ & ra quyết định','Điều tiết cảm xúc, cognitive bias và decision journal.']
+  ];
+  $('#domainGrid').innerHTML = domains.map((d,i) =>
+    '<a class="domain-card" href="#skills"><small>DOMAIN / 0' + (i+1) + '</small><h3>' + esc(d[0]) + '</h3><p>' + esc(d[1]) + '</p></a>'
+  ).join('');
+}
+function renderFilters() {
+  const domains = ['Tất cả'].concat(Array.from(new Set(state.skills.map(s => s.domain))));
+  $('#filters').innerHTML = domains.map(d =>
+    '<button class="filter ' + (d === state.domain ? 'active' : '') + '" data-domain="' + esc(d) + '">' + esc(d) + '</button>'
+  ).join('');
+  $$('[data-domain]').forEach(button => button.addEventListener('click', () => {
+    state.domain = button.dataset.domain;
+    state.savedOnly = false;
+    $('#savedOnly').textContent = 'Kỹ năng đã lưu ☆';
+    renderFilters();
+    renderSkills();
+  }));
+}
+function skillCard(skill) {
+  const saved = state.bookmarks.has(skill.id);
+  const related = (skill.related || []).map(id => {
+    const target = state.skills.find(s => s.id === id);
+    return target ? '<a href="#skill-' + esc(id) + '">' + esc(target.title) + '</a>' : '';
+  }).filter(Boolean).join(' · ');
+  return '<article class="skill-card" id="skill-' + esc(skill.id) + '">' +
+    '<div class="skill-head"><div class="skill-overline"><span class="skill-domain">' + esc(skill.domain) + '</span><span class="skill-level">' + esc(skill.level) + '</span></div>' +
+    '<h3>' + esc(skill.title) + '</h3><p class="summary">' + esc(skill.summary) + '</p></div>' +
+    '<div class="skill-foot"><small>' + esc(skill.id.toUpperCase()) + '</small><div>' +
+    '<button class="bookmark ' + (saved ? 'saved' : '') + '" data-bookmark="' + esc(skill.id) + '" aria-label="Lưu kỹ năng">' + (saved ? '★' : '☆') + '</button>' +
+    '<button class="expand" data-expand="' + esc(skill.id) + '">Mở playbook ↗</button></div></div>' +
+    '<div class="skill-detail" id="detail-' + esc(skill.id) + '" hidden>' +
+    '<h4>Khi nào dùng</h4><p>' + esc(skill.when) + '</p>' +
+    '<h4>Quy trình thực hành</h4><ul>' + (skill.steps || []).map(x => '<li>' + esc(x) + '</li>').join('') + '</ul>' +
+    '<h4>Câu nói / mẫu diễn đạt</h4><div class="say">“' + esc(skill.say) + '”</div>' +
+    '<h4>Phòng vệ / kiểm tra ngược</h4><p>' + esc(skill.counter) + '</p>' +
+    '<h4>Giới hạn cần nhớ</h4><p>' + esc(skill.caution) + '</p>' +
+    '<h4>Kết nối trong REBORN</h4><p>' + (related || 'Đang chờ liên kết bổ sung.') + '</p>' +
+    '<div class="skill-sources"><a href="' + esc(skill.source) + '" target="_blank" rel="noopener">Nguồn tham khảo ↗</a></div></div></article>';
+}
+function renderSkills() {
+  const query = state.query.toLocaleLowerCase('vi');
+  const visible = state.skills.filter(skill => {
+    const domainOK = state.domain === 'Tất cả' || skill.domain === state.domain;
+    const savedOK = !state.savedOnly || state.bookmarks.has(skill.id);
+    const haystack = [skill.title, skill.summary, skill.domain, skill.level, skill.when].concat(skill.steps || [], skill.related || []).join(' ').toLocaleLowerCase('vi');
+    return domainOK && savedOK && (!query || haystack.includes(query));
+  });
+  $('#skillGrid').innerHTML = visible.map(skillCard).join('');
+  $('#skillCount').textContent = visible.length + ' / ' + state.skills.length + ' KỸ NĂNG';
+  $('#empty').style.display = visible.length ? 'none' : 'block';
+  $$('[data-expand]').forEach(button => button.addEventListener('click', () => {
+    const detail = $('#detail-' + button.dataset.expand);
+    const open = detail.hidden;
+    detail.hidden = !open;
+    button.textContent = open ? 'Thu gọn ↑' : 'Mở playbook ↗';
+  }));
+  $$('[data-bookmark]').forEach(button => button.addEventListener('click', () => {
+    const id = button.dataset.bookmark;
+    if (state.bookmarks.has(id)) state.bookmarks.delete(id); else state.bookmarks.add(id);
+    localStorage.setItem('reborn-bookmarks', JSON.stringify(Array.from(state.bookmarks)));
+    renderSkills();
+  }));
+}
+function openScenario(id) {
+  const scenario = state.scenarios.find(s => s.id === id);
+  if (!scenario) return;
+  $$('[data-scenario]').forEach(button => button.classList.toggle('active', button.dataset.scenario === id));
+  $('#scenarioResult').classList.add('open');
+  $('#scenarioTitle').textContent = scenario.title;
+  $('#scenarioIntent').textContent = scenario.intent;
+  $('#scenarioSkills').innerHTML = scenario.skills.map(skillID => {
+    const skill = state.skills.find(s => s.id === skillID);
+    return skill ? '<li><a href="#skill-' + esc(skillID) + '">' + esc(skill.title) + '</a></li>' : '';
+  }).join('');
+  $('#scenarioChecklist').innerHTML = scenario.check.map(item => '<li>' + esc(item) + '</li>').join('');
+  $('#scenarioLine').textContent = '“' + scenario.line + '”';
+}
+function renderScenarios() {
+  $('#scenarioQuick').innerHTML = state.scenarios.map((s,i) =>
+    '<button class="quick-option ' + (i === 0 ? 'active' : '') + '" data-scenario="' + esc(s.id) + '"><span>' + esc(s.title) + '</span><span>↗</span></button>'
+  ).join('');
+  $$('[data-scenario]').forEach(button => button.addEventListener('click', () => openScenario(button.dataset.scenario)));
+  if (state.scenarios.length) openScenario(state.scenarios[0].id);
+}
+function initNotes() {
+  const key = 'reborn-fieldbook-v2';
+  const form = $('#noteForm');
+  const status = $('#noteStatus');
+  const records = () => { try { return JSON.parse(localStorage.getItem(key) || '[]'); } catch (_) { return []; } };
+  const update = () => { status.textContent = records().length + ' ghi chú đang lưu cục bộ trên trình duyệt này.'; };
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    const row = { date: new Date().toLocaleString('vi-VN') };
+    $$('[data-note]', form).forEach(field => row[field.dataset.note] = field.value.trim());
+    const all = records();
+    all.unshift(row);
+    localStorage.setItem(key, JSON.stringify(all));
+    form.reset();
+    update();
+  });
+  $('#exportNotes').addEventListener('click', () => {
+    const all = records();
+    if (!all.length) { status.textContent = 'Chưa có ghi chú để xuất.'; return; }
+    const labels = {context:'Bối cảnh',observation:'Quan sát',hypothesis:'Giả thuyết',action:'Hành động',result:'Kết quả'};
+    const markdown = '# REBORN / Field Notes\n\n' + all.map((row,i) =>
+      '## ' + (i+1) + '. ' + (row.situation || 'Tình huống') + '\n\n_' + row.date + '_\n\n' +
+      Object.keys(labels).map(k => '**' + labels[k] + '**\n\n' + (row[k] || '—')).join('\n\n')
+    ).join('\n\n---\n\n');
+    const url = URL.createObjectURL(new Blob([markdown], {type:'text/markdown;charset=utf-8'}));
+    const a = document.createElement('a'); a.href = url; a.download = 'reborn-field-notes.md'; a.click(); URL.revokeObjectURL(url);
+  });
+  $('#clearNotes').addEventListener('click', () => {
+    if (confirm('Xóa toàn bộ ghi chú REBORN trên trình duyệt hiện tại?')) { localStorage.removeItem(key); update(); }
+  });
+  update();
+}
+async function init() {
+  try {
+    const responses = await Promise.all([fetch('data/skills.json'), fetch('data/scenarios.json')]);
+    if (!responses[0].ok || !responses[1].ok) throw new Error('Không tải được JSON');
+    const data = await Promise.all(responses.map(response => response.json()));
+    state.skills = data[0]; state.scenarios = data[1];
+    renderDomains(); renderFilters(); renderSkills(); renderScenarios();
+    $('#loading').hidden = true; $('#manual') && ($('#manual').hidden = false);
+    $('#search').addEventListener('input', event => { state.query = event.target.value; renderSkills(); });
+    $('#savedOnly').addEventListener('click', () => {
+      state.savedOnly = !state.savedOnly;
+      $('#savedOnly').textContent = state.savedOnly ? 'Đang xem kỹ năng đã lưu ★' : 'Kỹ năng đã lưu ☆';
+      renderSkills();
+    });
+    initNotes();
+  } catch (error) {
+    $('#loading').textContent = 'Không tải được thư viện kỹ năng. Hãy tải lại trang hoặc kiểm tra thư mục data/.';
+    console.error(error);
+  }
+}
+document.addEventListener('DOMContentLoaded', init);
