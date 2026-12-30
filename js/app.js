@@ -113,6 +113,19 @@ const SPECIALIZATION_TRACKS = [
 ];
 try { state.bookmarks = new Set(JSON.parse(localStorage.getItem('reborn-bookmarks') || '[]')); } catch (_) {}
 
+const STAGE_VISUALS = {
+  foundations: { url:"https://images.pexels.com/photos/10141014/pexels-photo-10141014.jpeg?auto=compress&cs=tinysrgb&w=700", alt:"Chân dung nghiêng trong ánh sáng tương phản" },
+  "people-observation": { url:"https://images.pexels.com/photos/32731969/pexels-photo-32731969.jpeg?auto=compress&cs=tinysrgb&w=700", alt:"Cận cảnh mắt người trong ánh sáng tự nhiên" },
+  communication: { url:"https://images.pexels.com/photos/4262001/pexels-photo-4262001.jpeg?auto=compress&cs=tinysrgb&w=700", alt:"Hai người đang trao đổi trực tiếp" },
+  "strategic-influence": { url:"https://images.pexels.com/photos/36973940/pexels-photo-36973940.jpeg?auto=compress&cs=tinysrgb&w=700", alt:"Quân cờ trên bàn cờ, hình ảnh ẩn dụ cho chiến lược" },
+  negotiation: { url:"https://images.pexels.com/photos/7693144/pexels-photo-7693144.jpeg?auto=compress&cs=tinysrgb&w=700", alt:"Bắt tay trên bàn tài liệu thương lượng" },
+  "human-security": { url:"https://images.pexels.com/photos/4973899/pexels-photo-4973899.jpeg?auto=compress&cs=tinysrgb&w=700", alt:"Máy tính hiển thị biểu tượng khóa bảo mật" }
+};
+const TRACK_VISUALS = {
+  commercial: { url:"https://images.pexels.com/photos/23496866/pexels-photo-23496866.jpeg?auto=compress&cs=tinysrgb&w=1200", alt:"Hai doanh nhân trao đổi tại bàn làm việc" },
+  mentalism: { url:"https://images.pexels.com/photos/6254939/pexels-photo-6254939.jpeg?auto=compress&cs=tinysrgb&w=1200", alt:"Nghệ sĩ biểu diễn tiết mục ảo thuật bài tây cận cảnh" }
+};
+
 function renderLearningSystem() {
   const lessonRow = (id,index) => {
     const skill = state.skills.find(item => item.id === id);
@@ -134,14 +147,14 @@ function renderLearningSystem() {
       '</ol></section>'
     ).join('');
     return '<details class="curriculum-stage" ' + (stageIndex===0?'open':'') + '>' +
-      '<summary><span class="stage-index">' + esc(stage.no) + '</span><span class="stage-heading"><small>GIAI ĐOẠN ' + esc(stage.no) + ' · ' + stage.lessons.length + ' BÀI HỌC</small><b>' + esc(stage.title) + '</b><em>' + esc(stage.outcome) + '</em></span><span class="stage-chevron">+</span></summary>' +
+      '<summary><span class="stage-visual"><img src="' + esc((STAGE_VISUALS[stage.id] || {}).url || "") + '" alt="' + esc((STAGE_VISUALS[stage.id] || {}).alt || "") + '" loading="lazy" decoding="async"></span><span class="stage-index">' + esc(stage.no) + '</span><span class="stage-heading"><small>GIAI ĐOẠN ' + esc(stage.no) + ' · ' + stage.lessons.length + ' BÀI HỌC</small><b>' + esc(stage.title) + '</b><em>' + esc(stage.outcome) + '</em></span><span class="stage-chevron">+</span></summary>' +
       '<div class="stage-body"><div class="stage-purpose"><small>MỤC TIÊU GIAI ĐOẠN</small><p>' + esc(stage.purpose) + '</p></div>' +
       unitMarkup +
       '<div class="stage-assessment"><small>ĐIỂM KIỂM TRA CUỐI GIAI ĐOẠN</small><p>' + esc(stage.assessment) + '</p></div></div></details>';
   }).join('');
 
   $('#trackGrid').innerHTML = SPECIALIZATION_TRACKS.map(track =>
-    '<article class="specialization-track"><div class="track-top"><span>CHUYÊN ĐỀ TỰ CHỌN / NHÁNH ' + esc(track.no) + '</span><span>' + track.lessons.length + ' BÀI</span></div>' +
+    '<article class="specialization-track"><div class="track-image"><img src="' + esc((TRACK_VISUALS[track.id] || {}).url || "") + '" alt="' + esc((TRACK_VISUALS[track.id] || {}).alt || "") + '" loading="lazy" decoding="async"><span>REBORN / SPECIAL STUDY</span></div><div class="track-top"><span>CHUYÊN ĐỀ TỰ CHỌN / NHÁNH ' + esc(track.no) + '</span><span>' + track.lessons.length + ' BÀI</span></div>' +
     '<h3>' + esc(track.title) + '</h3><p class="track-purpose">' + esc(track.purpose) + '</p>' +
     '<div class="track-entry"><small>KIẾN THỨC ĐẦU VÀO</small><p>' + esc(track.entry) + '</p></div>' +
     '<ol class="track-lessons">' + track.lessons.map((id,i) => {
