@@ -488,3 +488,11 @@ button{cursor:pointer}
 .track-assessment{padding-top:10px;border-top:1px solid #243a5c}
 @media(max-width:820px){.curriculum-overview{grid-template-columns:1fr;gap:10px}.curriculum-overview>div{padding:0 0 8px;border-right:0;border-bottom:1px solid #314a72}.stage-body{padding-left:17px}.specialization-grid{grid-template-columns:1fr}}
 @media(max-width:560px){.curriculum-stage>summary{grid-template-columns:36px 1fr 22px;gap:9px;padding:12px}.stage-index{width:34px;height:34px}.stage-heading b{font-size:14px}.stage-heading em{font-size:9px}.stage-body{padding:0 12px 13px}.curriculum-lesson{grid-template-columns:22px minmax(0,1fr);gap:8px}.lesson-open{grid-column:2;justify-self:start}.specialization-intro{display:block}.specialization-intro p{margin-top:5px}}
+
+
+/* REBORN 2.4 — GROUP RELATED LESSONS INTO VISIBLE LEARNING UNITS */
+.curriculum-unit{margin:10px 0 2px;padding:10px 12px 2px;border:1px solid #243957;border-radius:7px;background:rgba(8,17,30,.46)}
+.curriculum-unit-title{margin:0 0 2px;padding:0 0 8px;border-bottom:1px solid #213550;color:#9db8e9;font:500 9px var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.curriculum-unit .curriculum-lesson-list{margin:0}
+.curriculum-unit .curriculum-lesson:first-child{border-top:0}
+@media(max-width:560px){.curriculum-unit{padding:9px 9px 1px}.curriculum-unit-title{font-size:8px}}

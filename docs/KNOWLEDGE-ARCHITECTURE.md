@@ -4,7 +4,7 @@
 
 REBORN là cẩm nang **Applied Human Intelligence & Strategic Interaction** — khoa học hành vi ứng dụng, quan sát con người, giao tiếp, ảnh hưởng, đàm phán, an ninh con người và tư duy chiến lược.
 
-Kiến trúc có sáu domain cốt lõi và hai nhánh chuyên biệt; khi học, các domain tương thích được gom thành năm cụm năng lực cốt lõi và hai nhánh chuyên biệt. Chi tiết nằm trong [LEARNING-PACKAGES-v1.md](LEARNING-PACKAGES-v1.md) và [DOMAIN-TAXONOMY-v2.md](DOMAIN-TAXONOMY-v2.md).
+Kiến trúc có sáu domain cốt lõi và hai nhánh chuyên biệt; khi học, các domain tương thích được gom thành năm cụm năng lực cốt lõi và hai nhánh chuyên biệt. Chi tiết nằm trong [LEARNING-SYSTEM-v2.md](LEARNING-SYSTEM-v2.md) và [DOMAIN-TAXONOMY-v2.md](DOMAIN-TAXONOMY-v2.md).
 
 ## Mô hình năng lực
 
@@ -64,6 +64,6 @@ Chỉ bổ sung kỹ năng mới khi:
 5. Không trùng với kỹ năng đã tồn tại; nếu trùng, mở rộng bài hiện có.
 
 
-## Learning System v2.0
+## Hệ thống học tập v2.1
 
-Lộ trình học chính thức gồm một Core Curriculum sáu giai đoạn, hai Elective Tracks, một Reference Library để tra cứu và một Field Lab để luyện tình huống. Không nhân đôi lộ trình bằng cách coi domain là khóa học độc lập. Xem [Learning System v2.0](LEARNING-SYSTEM-v2.md).
+Lộ trình học chính thức gồm sáu giai đoạn, 30 bài cốt lõi; hai chuyên đề tự chọn; thư viện bài học để tra cứu; và phần thực hành tình huống. Phân bổ mới tách phân tích chiến lược khỏi kỹ năng đàm phán, đồng thời nhóm bài theo quan hệ tiên quyết. Xem [Hệ thống học tập v2.1](LEARNING-SYSTEM-v2.md).

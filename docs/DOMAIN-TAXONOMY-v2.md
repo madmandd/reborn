@@ -77,7 +77,7 @@ Cấp độ phản ánh độ phức tạp của năng lực, không biểu th�
 
 ## Lộ trình khuyến nghị
 
-**Lộ trình theo cụm năng lực:** Hiểu con người & quan sát hành vi → Giao tiếp & xử lý tương tác → Ảnh hưởng & đàm phán → Phân tích tình huống & tư duy chiến lược → An ninh con người & phòng vệ. Hai nhánh chuyên biệt là Ứng dụng thương mại và Mentalism & trình diễn.
+**Lộ trình sáu giai đoạn:** Nền tảng nhận thức & tự điều chỉnh → Hiểu con người & quan sát hành vi → Giao tiếp & tương tác → Phân tích chiến lược & ảnh hưởng → Đàm phán & bảo vệ lợi ích → An ninh con người & phòng vệ. Hai chuyên đề tự chọn là Ứng dụng thương mại và Nghệ thuật trình diễn (Mentalism).
 
 **Nhánh thương mại:** Customer Discovery → Jobs-to-be-Done → SPIN Selling → Objection Handling → STP & Marketing Mix.
 
@@ -94,4 +94,4 @@ Cấp độ phản ánh độ phức tạp của năng lực, không biểu th�
 
 ## Vị trí trong Learning System v2.0
 
-Domain là nhãn phân loại kiến thức, không phải đơn vị khóa học. Các domain được phân bổ vào sáu giai đoạn cốt lõi và hai nhánh tự chọn theo [Learning System v2.0](LEARNING-SYSTEM-v2.md).
+Chuyên ngành là nhãn phân loại kiến thức, không phải đơn vị khóa học. Các chuyên ngành được phân bổ vào sáu giai đoạn cốt lõi và hai chuyên đề tự chọn theo [Hệ thống học tập v2.1](LEARNING-SYSTEM-v2.md).
