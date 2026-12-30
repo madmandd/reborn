@@ -1,69 +1,8 @@
 [
   {
-    "id": "price-negotiation",
-    "title": "Đang thương lượng giá hoặc điều khoản",
-    "intent": "Không bị kéo vào mặc cả một chiều; mở thêm biến số và giữ quyền rút lui.",
-    "skills": [
-      "nego-prep",
-      "batna-zopa",
-      "anchoring",
-      "conditional-concessions",
-      "meso",
-      "objective-criteria"
-    ],
-    "check": [
-      "Viết mục tiêu, điểm dừng và BATNA.",
-      "So sánh cùng cấu hình và điều kiện.",
-      "Chuẩn bị ít nhất hai gói phương án.",
-      "Chỉ nhượng bộ khi có điều kiện trao đổi.",
-      "Chốt toàn bộ điều khoản bằng văn bản."
-    ],
-    "line": "Ngoài giá, mình có thể điều chỉnh thời hạn, khối lượng, bảo hành hoặc thanh toán để tìm phương án tốt hơn không?"
-  },
-  {
-    "id": "customer-hesitation",
-    "title": "Khách hàng đang do dự hoặc từ chối",
-    "intent": "Phân biệt vấn đề về giá, niềm tin, rủi ro, nhu cầu và thời điểm.",
-    "skills": [
-      "customer-discovery",
-      "spin-selling",
-      "tactical-empathy",
-      "calibrated-questions",
-      "objection-handling"
-    ],
-    "check": [
-      "Không phản biện câu từ chối ngay.",
-      "Hỏi về lần gần nhất khách gặp vấn đề.",
-      "Tìm tiêu chí so sánh và rủi ro họ lo.",
-      "Đưa bằng chứng phù hợp, không phóng đại.",
-      "Tôn trọng quyết định và thống nhất follow-up."
-    ],
-    "line": "Anh đang chưa phù hợp về ngân sách, chưa thấy đủ khác biệt, hay còn rủi ro nào chưa được giải đáp?"
-  },
-  {
-    "id": "pressure-manipulation",
-    "title": "Có người đang gây áp lực hoặc thao túng",
-    "intent": "Tách thông tin khỏi ảnh hưởng và lấy lại quyền suy nghĩ.",
-    "skills": [
-      "hardball-defense",
-      "verification",
-      "emotion-regulation",
-      "cognitive-bias",
-      "active-listening"
-    ],
-    "check": [
-      "Không trả lời khi đang bị kích động.",
-      "Yêu cầu điều kiện bằng văn bản.",
-      "Kiểm tra tính khẩn cấp qua nguồn độc lập.",
-      "Tìm phương án thay thế và người phản biện.",
-      "Từ chối nếu không đủ thông tin."
-    ],
-    "line": "Tôi không quyết định dưới áp lực thời gian chưa được xác minh. Tôi sẽ kiểm tra và phản hồi sau."
-  },
-  {
-    "id": "suspicious-contact",
-    "title": "Cuộc gọi, email hoặc tin nhắn đáng ngờ",
-    "intent": "Bảo vệ tài khoản, tiền và thông tin; không để uy quyền hoặc khẩn cấp thay thế xác minh.",
+    "id": "supplier-payment-change",
+    "title": "Nhà cung cấp yêu cầu đổi tài khoản nhận tiền trước kỳ thanh toán",
+    "intent": "Một đơn vị vận tải hoặc nhà cung cấp dịch vụ quen thuộc gửi tin nhắn và hóa đơn điều chỉnh, yêu cầu chuyển khoản sang tài khoản mới trước khi giao hàng. Người gửi biết đúng mã hóa đơn, lịch phương tiện và tên nhân viên phụ trách. Đây là tình huống mô phỏng tổng hợp dựa trên cảnh báo chính thức về giả mạo và chiếm quyền tài khoản đối tác; không phải mô tả một vụ án cụ thể.",
     "skills": [
       "social-engineering",
       "verification",
@@ -72,92 +11,14 @@
       "incident-response"
     ],
     "check": [
-      "Dừng chuyển tiền và chia sẻ dữ liệu.",
-      "Không dùng link hoặc số trong tin nhắn để xác minh.",
-      "Gọi lại qua kênh chính thức.",
-      "Không chia sẻ OTP, mật khẩu hoặc duyệt MFA lạ.",
-      "Báo cáo và lưu bằng chứng."
+      "Tạm giữ lệnh chi và không cập nhật hồ sơ thụ hưởng từ email hoặc tin nhắn vừa nhận.",
+      "Phân biệt khả năng giả mạo địa chỉ với khả năng tài khoản thật của đối tác đã bị chiếm quyền.",
+      "Lấy số liên hệ từ hợp đồng hoặc hồ sơ đối tác đã xác minh trước đó; không dùng số mới trong yêu cầu.",
+      "Gọi lại để xác nhận pháp nhân, chủ tài khoản, ngân hàng, số tài khoản, lý do và thời điểm thay đổi.",
+      "Đối chiếu hợp đồng, hóa đơn, lịch sử giao dịch và tên người thụ hưởng; yêu cầu xác nhận văn bản qua kênh đã đăng ký.",
+      "Phân tách người tiếp nhận, người xác minh, người lập lệnh và người phê duyệt; lưu lại bằng chứng kiểm tra.",
+      "Chỉ thanh toán sau khi mọi kiểm tra đạt yêu cầu. Nếu đã chuyển tiền, liên hệ ngân hàng ngay và bảo toàn chứng cứ."
     ],
-    "line": "Tôi sẽ liên hệ qua kênh chính thức đã có trong hồ sơ, không xác minh qua thông tin vừa gửi."
-  },
-  {
-    "id": "read-the-room",
-    "title": "Cần quan sát một người hoặc đọc tình huống",
-    "intent": "Quan sát có kỷ luật nhưng không tự suy ra ý nghĩ từ nét mặt hay một cử chỉ.",
-    "skills": [
-      "baseline-reading",
-      "microexpressions",
-      "voice-signals",
-      "active-listening",
-      "cognitive-bias"
-    ],
-    "check": [
-      "Mô tả dữ kiện trước khi diễn giải.",
-      "So với hành vi nền trong cùng bối cảnh.",
-      "Tìm cụm tín hiệu và chuỗi thời gian.",
-      "Đưa ra giả thuyết cạnh tranh.",
-      "Hỏi trung tính để kiểm tra."
-    ],
-    "line": "Tôi có thể đang hiểu sai; có điều gì ở chủ đề này khiến anh/chị cần cân nhắc thêm không?"
-  },
-  {
-    "id": "difficult-conversation",
-    "title": "Cuộc trò chuyện căng thẳng hoặc xung đột",
-    "intent": "Giảm phòng thủ, làm rõ nhu cầu và duy trì ranh giới.",
-    "skills": [
-      "active-listening",
-      "tactical-empathy",
-      "boundaries",
-      "emotion-regulation",
-      "calibrated-questions"
-    ],
-    "check": [
-      "Chọn thời điểm và mục tiêu cuộc nói chuyện.",
-      "Mô tả hành vi thay vì gán tính cách.",
-      "Phản ánh điều đã nghe và xác nhận lại.",
-      "Nêu yêu cầu có thể thực hiện.",
-      "Tạm dừng nếu không còn an toàn hoặc tôn trọng."
-    ],
-    "line": "Tôi muốn giải quyết vấn đề, không quy kết con người. Đây là điều đã xảy ra và điều tôi cần thay đổi."
-  },
-  {
-    "id": "mentalism-study",
-    "title": "Học cold reading hoặc luyện mentalism",
-    "intent": "Hiểu cơ chế, luyện biểu diễn có đồng thuận và nhận biết cách kỹ thuật bị lạm dụng.",
-    "skills": [
-      "cold-reading",
-      "barnum-effect",
-      "mentalism",
-      "baseline-reading",
-      "active-listening"
-    ],
-    "check": [
-      "Phân biệt biểu diễn với khẳng định năng lực siêu nhiên.",
-      "Ghi rõ phần nào là quan sát, phần nào là suy luận.",
-      "Không khai thác thông tin riêng tư.",
-      "Thực hành với khán giả đồng thuận.",
-      "Ghi cả lần dự đoán sai."
-    ],
-    "line": "Đây là một tiết mục giải trí; bạn có thể bỏ qua bất kỳ câu hỏi nào và không cần chia sẻ điều riêng tư."
-  },
-  {
-    "id": "map-the-game",
-    "title": "Cần hiểu quyền lực và động cơ trong tổ chức",
-    "intent": "Hiểu ai quyết định, ai ảnh hưởng và lợi ích nào định hình hành vi.",
-    "skills": [
-      "power-mapping",
-      "human-nature",
-      "game-theory",
-      "nego-prep",
-      "decision-journal"
-    ],
-    "check": [
-      "Liệt kê bên liên quan và quyền hạn.",
-      "Tách lợi ích, rủi ro, thông tin và phụ thuộc.",
-      "Tìm nhiều lời giải thích cho hành vi.",
-      "Kiểm tra qua dữ liệu và trao đổi trực tiếp.",
-      "Chọn hành động phù hợp mục tiêu dài hạn."
-    ],
-    "line": "Ai chịu tác động, ai phê duyệt và điều kiện nào khiến mỗi bên xem đây là kết quả tốt?"
+    "line": "Chúng tôi đã ghi nhận yêu cầu nhưng chưa thay đổi thông tin nhận tiền. Bộ phận phụ trách sẽ gọi lại số đã lưu trong hợp đồng và chỉ xử lý sau khi xác minh độc lập, đối chiếu chứng từ và có phê duyệt thứ hai."
   }
 ]

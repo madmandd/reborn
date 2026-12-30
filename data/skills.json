@@ -1,2452 +1,331 @@
 [
   {
-    "id": "nego-prep",
-    "domain": "Ảnh hưởng & đàm phán",
-    "level": "Nền tảng",
-    "title": "Chuẩn bị đàm phán (Negotiation Preparation): mục tiêu, giới hạn và BATNA",
-    "summary": "Xác định mục tiêu, điểm dừng, phương án thay thế và các biến số có thể trao đổi trước khi gặp.",
-    "when": "Mua bán, lương, hợp đồng, hợp tác hoặc tranh chấp.",
-    "steps": [
-      "Viết mục tiêu lý tưởng, mục tiêu thực tế và điểm dừng.",
-      "Xác định BATNA nếu không có thỏa thuận.",
-      "Lập bản đồ lợi ích, người quyết định và tiêu chí khách quan.",
-      "Liệt kê biến số ngoài giá: thời hạn, chất lượng, bảo hành, thanh toán."
-    ],
-    "say": "Trước khi bàn giá, mình thống nhất các điều kiện cần đạt để cả hai bên đánh giá cùng một cơ sở nhé.",
-    "counter": "Không để đối phương ép quyết định trước khi hiểu toàn bộ điều kiện; xin đề xuất bằng văn bản.",
-    "caution": "BATNA là phương án thay thế thật, không phải lời đe dọa.",
-    "related": [
-      "batna-zopa",
-      "anchoring",
-      "conditional-concessions"
-    ],
-    "source": "https://www.pon.harvard.edu/daily/batna/batna-and-dealmaking-negotiations-defending-yourself-against-influence-negotiation-strategies/",
-    "domainId": "influence-negotiation",
-    "domainKind": "core",
-    "domainOrder": 4,
-    "subdomain": "Hoạch định đàm phán (Negotiation Planning)",
-    "levelId": "foundation",
-    "skillType": "framework",
-    "evidenceClass": "practitioner-framework",
-    "evidenceLabel": "Khung thực hành (Practitioner Framework)",
-    "prerequisites": [],
-    "learningOutcomes": [
-      "Lập bản chuẩn bị gồm mục tiêu, giới hạn và phương án thay thế.",
-      "Liệt kê các lợi ích và biến số có thể trao đổi trước cuộc đàm phán."
-    ],
-    "terms": [
-      {
-        "en": "Negotiation Preparation",
-        "vi": "Chuẩn bị đàm phán"
-      },
-      {
-        "en": "BATNA",
-        "vi": "Phương án thay thế tốt nhất nếu không đạt thỏa thuận"
-      },
-      {
-        "en": "Reservation Point",
-        "vi": "Ngưỡng chấp nhận cuối cùng / điểm dừng"
-      }
-    ],
-    "definition": "Chuẩn bị đàm phán là quá trình xác định điều mình muốn đạt, mức tối thiểu có thể chấp nhận, phương án nếu không đạt thỏa thuận và các điều khoản có thể trao đổi trước khi gặp bên kia.",
-    "useCases": [
-      "Trước khi thương lượng giá, lương, hợp đồng, hợp tác hoặc xử lý tranh chấp.",
-      "Khi giao dịch có nhiều điều khoản ngoài giá như thời hạn, chất lượng, thanh toán và bảo hành."
-    ],
-    "exercise": {
-      "title": "Bài tập: Lập một trang chuẩn bị cho việc mua hoặc bán một món hàng có giá trị.",
-      "scenario": "Lập một trang chuẩn bị cho việc mua hoặc bán một món hàng có giá trị.",
-      "instructions": "Ghi mục tiêu lý tưởng, mục tiêu thực tế, điểm dừng, phương án thay thế và ba biến số có thể trao đổi.",
-      "deliverable": "bản chuẩn bị đàm phán một trang.",
-      "successCriteria": "điểm dừng có căn cứ, BATNA là phương án thực tế và các biến số có thể kiểm chứng.",
-      "estimatedMinutes": 20
-    }
-  },
-  {
-    "id": "batna-zopa",
-    "domain": "Ảnh hưởng & đàm phán",
-    "level": "Nền tảng",
-    "title": "Phương án thay thế (BATNA) & vùng thỏa thuận (ZOPA)",
-    "summary": "Biết lựa chọn thay thế của mình và giữ quyền từ chối khi giao dịch kém hơn phương án khác.",
-    "when": "Giá mua/bán, hợp đồng, lương hoặc hợp tác nhiều bên.",
-    "steps": [
-      "Viết phương án tốt nhất nếu không có thỏa thuận.",
-      "Xác định điểm dừng từ chi phí, rủi ro, thời gian và cơ hội khác.",
-      "Ước lượng giới hạn bên kia từ dữ kiện, không định kiến.",
-      "Tìm vùng thỏa thuận chỉ khi hai vùng chấp nhận giao nhau."
-    ],
-    "say": "Ở điều kiện hiện tại, mức này chưa phù hợp với giới hạn của tôi. Có điều khoản nào khác có thể điều chỉnh không?",
-    "counter": "Đừng tiết lộ điểm dừng quá sớm; cũng đừng giả vờ có BATNA nếu không có.",
-    "caution": "Ước lượng giới hạn đối phương luôn là giả thuyết.",
-    "related": [
-      "nego-prep",
-      "anchoring",
-      "hardball-defense"
-    ],
-    "source": "https://www.pon.harvard.edu/?s=BATNA+ZOPA",
-    "domainId": "influence-negotiation",
-    "domainKind": "core",
-    "domainOrder": 4,
-    "subdomain": "Phương án thay thế và vùng thỏa thuận (Negotiation Range)",
-    "levelId": "foundation",
-    "skillType": "framework",
-    "evidenceClass": "practitioner-framework",
-    "evidenceLabel": "Khung thực hành (Practitioner Framework)",
-    "prerequisites": [
-      "nego-prep"
-    ],
-    "learningOutcomes": [
-      "Phân biệt BATNA, điểm dừng và ZOPA.",
-      "Đánh giá một đề nghị dựa trên phương án thay thế thực tế, không dựa vào áp lực."
-    ],
-    "terms": [
-      {
-        "en": "BATNA",
-        "vi": "Best Alternative to a Negotiated Agreement — phương án thay thế tốt nhất nếu không đạt thỏa thuận"
-      },
-      {
-        "en": "ZOPA",
-        "vi": "Zone of Possible Agreement — vùng có thể đạt thỏa thuận"
-      },
-      {
-        "en": "Reservation Point",
-        "vi": "Ngưỡng chấp nhận cuối cùng"
-      }
-    ],
-    "definition": "BATNA là phương án tốt nhất khi không đạt thỏa thuận; ZOPA là vùng mà giới hạn chấp nhận của hai bên có thể giao nhau. Hai khái niệm giúp biết khi nào nên tiếp tục, điều chỉnh hoặc rút lui.",
-    "useCases": [
-      "Khi phải chọn giữa một đề nghị hiện tại và các lựa chọn thay thế.",
-      "Khi thương lượng nhiều bên hoặc cần xác định ngưỡng rút lui."
-    ],
-    "exercise": {
-      "title": "Bài tập: Giả lập thương lượng mua một chiếc xe cũ với ngân sách và hai lựa chọn thay thế.",
-      "scenario": "Giả lập thương lượng mua một chiếc xe cũ với ngân sách và hai lựa chọn thay thế.",
-      "instructions": "Tính tổng chi phí, đặt điểm dừng của mình, ước lượng khoảng chấp nhận của bên kia bằng dữ kiện và xác định ZOPA giả định.",
-      "deliverable": "sơ đồ BATNA, reservation point và ZOPA.",
-      "successCriteria": "phân biệt được dữ kiện với ước lượng và không coi giới hạn đối phương là sự thật đã biết.",
-      "estimatedMinutes": 25
-    }
-  },
-  {
-    "id": "anchoring",
-    "domain": "Ảnh hưởng & đàm phán",
-    "level": "Ứng dụng",
-    "title": "Hiệu ứng neo (Anchoring): tạo điểm tham chiếu và xử lý neo",
-    "summary": "Con số đầu tiên có thể tạo điểm tham chiếu cho thương lượng; neo cần dữ liệu và điều kiện rõ ràng.",
-    "when": "Báo giá, mua bán tài sản, lương, định giá dịch vụ.",
-    "steps": [
-      "Tìm dữ liệu so sánh trước khi đưa con số.",
-      "Nếu neo trước, nêu mức cụ thể kèm lý do và điều kiện.",
-      "Nếu đối phương neo thiếu căn cứ, không tự động lấy đó làm gốc.",
-      "Đưa cuộc nói chuyện về tiêu chí khách quan và tổng chi phí."
-    ],
-    "say": "Tôi muốn định giá dựa trên cùng cấu hình, tình trạng và điều kiện bảo hành, không chỉ so một con số.",
-    "counter": "Ghi mức tham chiếu độc lập; tách giá, chất lượng, thời hạn và rủi ro.",
-    "caution": "Neo quá cực đoan có thể phá niềm tin.",
-    "related": [
-      "batna-zopa",
-      "objective-criteria",
-      "meso"
-    ],
-    "source": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/types-of-negotiation-skills/",
-    "domainId": "influence-negotiation",
-    "domainKind": "core",
-    "domainOrder": 4,
-    "subdomain": "Hiệu ứng nhận thức trong đàm phán (Negotiation Cognition)",
-    "levelId": "applied",
-    "skillType": "technique",
-    "evidenceClass": "research-and-practice",
-    "evidenceLabel": "Nghiên cứu và ứng dụng (Research & Practice)",
-    "prerequisites": [
-      "cognitive-bias",
-      "nego-prep"
-    ],
-    "learningOutcomes": [
-      "Nhận diện khi con số hoặc thông tin ban đầu đang chi phối đánh giá.",
-      "Thiết lập hoặc điều chỉnh điểm tham chiếu bằng tiêu chí so sánh độc lập."
-    ],
-    "terms": [
-      {
-        "en": "Anchoring Effect",
-        "vi": "Hiệu ứng neo"
-      },
-      {
-        "en": "Reference Point",
-        "vi": "Điểm tham chiếu"
-      },
-      {
-        "en": "Reservation Point",
-        "vi": "Ngưỡng chấp nhận"
-      }
-    ],
-    "definition": "Hiệu ứng neo là xu hướng đánh giá một con số hoặc thông tin dựa quá nhiều vào điểm tham chiếu xuất hiện ban đầu. Trong đàm phán, neo có thể ảnh hưởng đến vùng thương lượng nhưng cần được đối chiếu với dữ liệu độc lập.",
-    "useCases": [
-      "Khi nhận báo giá đầu tiên hoặc cần đưa ra mức đề nghị mở đầu.",
-      "Khi định giá tài sản, dịch vụ, lương hoặc so sánh báo giá."
-    ],
-    "exercise": {
-      "title": "Bài tập: Tìm ba mức giá độc lập cho cùng một sản phẩm hoặc dịch vụ.",
-      "scenario": "Tìm ba mức giá độc lập cho cùng một sản phẩm hoặc dịch vụ.",
-      "instructions": "Ghi mức neo đầu tiên bạn nhìn thấy, sau đó định giá lại chỉ dựa trên dữ liệu và điều kiện tương đương.",
-      "deliverable": "bảng so sánh ba mức giá và mức tham chiếu hợp lý.",
-      "successCriteria": "nêu được vì sao mức neo có thể sai lệch và tiêu chí nào hỗ trợ mức giá của mình.",
-      "estimatedMinutes": 15
-    }
-  },
-  {
-    "id": "calibrated-questions",
-    "domain": "Giao tiếp & tương tác",
-    "level": "Ứng dụng",
-    "title": "Câu hỏi mở có định hướng (Calibrated Questions)",
-    "summary": "Khám phá ràng buộc, ưu tiên và tiêu chí quyết định mà không biến cuộc nói chuyện thành thẩm vấn.",
-    "when": "Khi thiếu thông tin hoặc nghe lời từ chối chung chung.",
-    "steps": [
-      "Dùng câu hỏi điều gì, như thế nào, vì sao khi cần bối cảnh.",
-      "Hỏi từng vấn đề một và để khoảng lặng.",
-      "Tóm tắt câu trả lời trước khi chuyển chủ đề.",
-      "Chuyển câu trả lời thành điều kiện có thể kiểm tra."
-    ],
-    "say": "Điều gì cần thay đổi để phương án này phù hợp với anh? Làm thế nào để kiểm soát rủi ro đó?",
-    "counter": "Nhận diện câu hỏi dẫn dắt đã cài sẵn kết luận; yêu cầu làm rõ tiền đề.",
-    "caution": "Không dùng câu hỏi mở để khai thác bí mật hoặc dữ liệu nhạy cảm.",
-    "related": [
-      "nego-prep",
-      "spin-selling",
-      "elicitation"
-    ],
-    "source": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/top-10-negotiation-skills/",
-    "domainId": "communication-interaction",
-    "domainKind": "core",
-    "domainOrder": 3,
-    "subdomain": "Đặt câu hỏi và phỏng vấn (Questioning & Interviewing)",
-    "levelId": "applied",
-    "skillType": "communication-method",
-    "evidenceClass": "practitioner-framework",
-    "evidenceLabel": "Khung thực hành (Practitioner Framework)",
-    "prerequisites": [
-      "active-listening"
-    ],
-    "learningOutcomes": [
-      "Đặt câu hỏi mở để làm rõ ràng buộc và tiêu chí quyết định.",
-      "Chuyển câu trả lời thành thông tin có thể kiểm tra mà không dẫn dắt hoặc thẩm vấn."
-    ],
-    "terms": [
-      {
-        "en": "Calibrated Questions",
-        "vi": "Câu hỏi mở có chủ đích để làm rõ điều kiện và góc nhìn"
-      },
-      {
-        "en": "Open-ended Question",
-        "vi": "Câu hỏi mở"
-      }
-    ],
-    "definition": "Calibrated questions là câu hỏi mở được thiết kế để làm rõ nhu cầu, ràng buộc và cách đối phương nhìn vấn đề, thay vì ép họ trả lời có hoặc không.",
-    "useCases": [
-      "Khi đối phương từ chối nhưng chưa giải thích lý do.",
-      "Khi thông tin còn thiếu hoặc hai bên đang nhìn vấn đề theo các tiêu chí khác nhau."
-    ],
-    "exercise": {
-      "title": "Bài tập: Chọn một tình huống khách hàng do dự khi mua dịch vụ.",
-      "scenario": "Chọn một tình huống khách hàng do dự khi mua dịch vụ.",
-      "instructions": "Viết năm câu hỏi bắt đầu bằng “điều gì”, “như thế nào” hoặc “yếu tố nào”; loại bỏ câu hỏi đã cài sẵn kết luận.",
-      "deliverable": "bộ năm câu hỏi và mục đích của từng câu.",
-      "successCriteria": "câu hỏi trung tính, mỗi câu hỏi kiểm tra một giả thuyết và không dò hỏi dữ liệu riêng tư.",
-      "estimatedMinutes": 15
-    }
-  },
-  {
-    "id": "tactical-empathy",
-    "domain": "Giao tiếp & tương tác",
-    "level": "Ứng dụng",
-    "title": "Đồng cảm chiến thuật (Tactical Empathy)",
-    "summary": "Phản ánh điều đối phương có thể quan tâm để làm rõ vấn đề, không giả vờ đồng ý.",
-    "when": "Đối phương phòng thủ, tức giận, lo rủi ro hoặc không được lắng nghe.",
-    "steps": [
-      "Nghe hết câu, chưa vội phản biện.",
-      "Tóm tắt nội dung và gọi tên mối bận tâm dưới dạng giả thuyết.",
-      "Để đối phương sửa nếu bạn hiểu sai.",
-      "Sau khi được xác nhận, chuyển sang tiêu chí và phương án."
-    ],
-    "say": "Có vẻ điều khiến anh ngần ngại nhất không chỉ là giá, mà là rủi ro chất lượng. Tôi hiểu đúng không?",
-    "counter": "Nếu ai đó dùng đồng cảm để thúc ép, quay về điều kiện, bằng chứng và lựa chọn.",
-    "caution": "Gọi tên cảm xúc bằng ngôn ngữ thăm dò, không tuyên bố biết nội tâm.",
-    "related": [
-      "active-listening",
-      "calibrated-questions",
-      "cold-reading"
-    ],
-    "source": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/top-10-negotiation-skills/",
-    "domainId": "communication-interaction",
-    "domainKind": "core",
-    "domainOrder": 3,
-    "subdomain": "Giao tiếp trong tình huống căng thẳng (Conflict Communication)",
-    "levelId": "applied",
-    "skillType": "communication-method",
-    "evidenceClass": "practitioner-framework",
-    "evidenceLabel": "Khung thực hành (Practitioner Framework)",
-    "prerequisites": [
-      "active-listening",
-      "emotion-regulation"
-    ],
-    "learningOutcomes": [
-      "Phản ánh mối bận tâm mà không giả vờ đồng ý hoặc nhượng bộ.",
-      "Kiểm tra cách hiểu với đối phương trước khi đề xuất giải pháp."
-    ],
-    "terms": [
-      {
-        "en": "Tactical Empathy",
-        "vi": "Đồng cảm chiến thuật: nhận diện và phản ánh mối bận tâm để làm rõ vấn đề"
-      },
-      {
-        "en": "Labeling",
-        "vi": "Gọi tên cảm xúc hoặc mối bận tâm dưới dạng giả thuyết"
-      }
-    ],
-    "definition": "Đồng cảm chiến thuật là cách phản ánh mối bận tâm hoặc cảm xúc có thể có của người đối diện để kiểm tra xem mình hiểu đúng vấn đề hay không. Đây không phải giả vờ đồng ý hoặc thao túng cảm xúc.",
-    "useCases": [
-      "Khi cuộc trò chuyện trở nên căng thẳng hoặc đối phương cảm thấy không được lắng nghe.",
-      "Khi cần làm rõ nỗi lo trước khi chuyển sang giải pháp."
-    ],
-    "exercise": {
-      "title": "Bài tập: Dùng một tình huống bất đồng trong công việc.",
-      "scenario": "Dùng một tình huống bất đồng trong công việc.",
-      "instructions": "Viết lại điều đối phương nói bằng ngôn ngữ trung tính, đưa ra một câu phản ánh cảm xúc dưới dạng giả thuyết, rồi hỏi họ xác nhận hoặc sửa.",
-      "deliverable": "đoạn hội thoại bốn lượt.",
-      "successCriteria": "người nói có quyền sửa cách bạn hiểu và bạn không tự nhận biết chắc cảm xúc của họ.",
-      "estimatedMinutes": 15
-    }
-  },
-  {
-    "id": "conditional-concessions",
-    "domain": "Ảnh hưởng & đàm phán",
-    "level": "Ứng dụng",
-    "title": "Nhượng bộ có điều kiện (Conditional Concessions)",
-    "summary": "Mỗi nhượng bộ cần đổi lấy điều khoản có giá trị; tránh giảm giá vô điều kiện.",
-    "when": "Đối phương yêu cầu giảm giá, thêm dịch vụ hoặc đổi phạm vi.",
-    "steps": [
-      "Xác định chi phí thực của nhượng bộ.",
-      "Nêu điều kiện trao đổi: khối lượng, thời hạn, thanh toán hoặc phạm vi.",
-      "Nhượng bộ từng bước nhỏ và ghi nhận.",
-      "Chốt toàn bộ gói điều khoản."
-    ],
-    "say": "Nếu anh xác nhận khối lượng và lịch thanh toán này, tôi có thể xem xét điều chỉnh giá.",
-    "counter": "Khi bị yêu cầu nhượng bộ đơn phương, hỏi điều kiện tương ứng và tổng giá trị giao dịch.",
-    "caution": "Không hứa điều ngoài quyền hạn hoặc khả năng thực hiện.",
-    "related": [
-      "meso",
-      "nego-prep",
-      "objective-criteria"
-    ],
-    "source": "https://www.pon.harvard.edu/tag/negotiation-tactics/",
-    "domainId": "influence-negotiation",
-    "domainKind": "core",
-    "domainOrder": 4,
-    "subdomain": "Chiến lược nhượng bộ (Concession Strategy)",
-    "levelId": "applied",
-    "skillType": "negotiation-framework",
-    "evidenceClass": "practitioner-framework",
-    "evidenceLabel": "Khung thực hành (Practitioner Framework)",
-    "prerequisites": [
-      "nego-prep",
-      "batna-zopa"
-    ],
-    "learningOutcomes": [
-      "Định lượng chi phí của một nhượng bộ.",
-      "Gắn mỗi nhượng bộ với điều kiện trao đổi và ghi nhận trong gói thỏa thuận."
-    ],
-    "terms": [
-      {
-        "en": "Concession",
-        "vi": "Sự nhượng bộ"
-      },
-      {
-        "en": "Conditional Concession",
-        "vi": "Nhượng bộ có điều kiện"
-      }
-    ],
-    "definition": "Nhượng bộ có điều kiện là việc điều chỉnh một yêu cầu của mình để đổi lấy một điều khoản có giá trị tương ứng, thay vì liên tục nhượng bộ một chiều.",
-    "useCases": [
-      "Khi bị yêu cầu giảm giá, tăng phạm vi công việc hoặc thêm dịch vụ.",
-      "Khi cần đổi thời hạn, số lượng, thanh toán hoặc bảo hành để đạt thỏa thuận."
-    ],
-    "exercise": {
-      "title": "Bài tập: Tạo tình huống khách yêu cầu giảm 10% giá dịch vụ.",
-      "scenario": "Tạo tình huống khách yêu cầu giảm 10% giá dịch vụ.",
-      "instructions": "Tính chi phí nhượng bộ và đề xuất hai điều kiện trao đổi như tăng số lượng, đặt cọc hoặc giảm phạm vi.",
-      "deliverable": "hai phương án nhượng bộ có điều kiện.",
-      "successCriteria": "mỗi nhượng bộ có giá trị đổi lại và không hứa vượt quyền hạn.",
-      "estimatedMinutes": 15
-    }
-  },
-  {
-    "id": "meso",
-    "domain": "Ảnh hưởng & đàm phán",
-    "level": "Nâng cao",
-    "title": "Nhiều đề nghị tương đương đồng thời (MESO)",
-    "summary": "Đưa 2–3 gói phương án gần tương đương với bạn nhưng khác cấu trúc để khám phá ưu tiên đối phương.",
-    "when": "Đàm phán giá, thời hạn, khối lượng, bảo hành hoặc thanh toán.",
-    "steps": [
-      "Chọn các biến số có thể trao đổi.",
-      "Tạo 2–3 gói khác nhau có giá trị gần tương đương.",
-      "Trình bày minh bạch khác biệt giữa các gói.",
-      "Hỏi gói nào gần nhu cầu hơn và vì sao."
-    ],
-    "say": "Tôi chuẩn bị ba phương án: ưu tiên giá, ưu tiên thời hạn hoặc ưu tiên hỗ trợ sau bán. Phương án nào phù hợp hơn?",
-    "counter": "So sánh tổng điều kiện; đừng che giấu chi phí.",
-    "caution": "Không làm phức tạp một giao dịch đơn giản.",
-    "related": [
-      "conditional-concessions",
-      "batna-zopa",
-      "customer-discovery"
-    ],
-    "source": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/types-of-negotiation-skills/",
-    "domainId": "influence-negotiation",
-    "domainKind": "core",
-    "domainOrder": 4,
-    "subdomain": "Thiết kế đề nghị (Offer Design)",
-    "levelId": "advanced",
-    "skillType": "negotiation-framework",
-    "evidenceClass": "practitioner-framework",
-    "evidenceLabel": "Khung thực hành (Practitioner Framework)",
-    "prerequisites": [
-      "nego-prep",
-      "batna-zopa",
-      "objective-criteria"
-    ],
-    "learningOutcomes": [
-      "Thiết kế nhiều gói đề nghị khác cấu trúc nhưng có giá trị gần tương đương với bên đưa ra.",
-      "Dùng phản hồi để hiểu ưu tiên mà không che giấu khác biệt hoặc chi phí."
-    ],
-    "terms": [
-      {
-        "en": "MESO",
-        "vi": "Multiple Equivalent Simultaneous Offers — nhiều đề nghị tương đương được đưa ra đồng thời"
-      },
-      {
-        "en": "Issue Package",
-        "vi": "Gói điều khoản"
-      }
-    ],
-    "definition": "MESO là cách đưa ra đồng thời nhiều gói đề nghị có giá trị gần tương đương với bên đề xuất nhưng khác nhau về cấu trúc, nhằm khám phá ưu tiên của đối phương.",
-    "useCases": [
-      "Khi giao dịch có từ hai biến số trở lên như giá, thời hạn, khối lượng hoặc hậu mãi.",
-      "Khi chưa rõ đối phương ưu tiên điều kiện nào."
-    ],
-    "exercise": {
-      "title": "Bài tập: Thiết kế ba gói cung cấp cùng một dịch vụ: tiết kiệm chi phí, giao nhanh và hỗ trợ dài hạn.",
-      "scenario": "Thiết kế ba gói cung cấp cùng một dịch vụ: tiết kiệm chi phí, giao nhanh và hỗ trợ dài hạn.",
-      "instructions": "Đảm bảo giá trị ròng gần tương đương với phía bạn; ghi rõ khác biệt và hỏi người nhận chọn gói nào, vì sao.",
-      "deliverable": "ba gói đề nghị kèm bảng giá trị.",
-      "successCriteria": "các gói minh bạch, so sánh được và không giấu phí.",
-      "estimatedMinutes": 25
-    }
-  },
-  {
-    "id": "hardball-defense",
-    "domain": "Ảnh hưởng & đàm phán",
-    "level": "Nâng cao",
-    "title": "Chiến thuật gây áp lực trong đàm phán (Hardball Tactics): nhận diện và phòng vệ",
-    "summary": "Nhận biết áp lực thời gian giả, thay đổi điều kiện, đe dọa và yêu cầu chốt ngay.",
-    "when": "Bạn cảm thấy bị thúc ép hoặc điều kiện thay đổi sau khi thống nhất.",
-    "steps": [
-      "Tách dữ kiện, đề xuất và lời gây áp lực.",
-      "Yêu cầu thay đổi bằng văn bản.",
-      "Xác minh người có quyền quyết định.",
-      "So sánh với BATNA và điểm dừng.",
-      "Rời bàn nếu điều kiện không còn chấp nhận được."
-    ],
-    "say": "Tôi không thể xác nhận khi điều kiện vừa thay đổi. Gửi bản đầy đủ để tôi rà soát.",
-    "counter": "Tạo quy trình kiểm tra độc lập; không ký hoặc chuyển tiền chỉ dựa trên khẩn cấp.",
-    "caution": "Không phải bất đồng hay thời hạn nào cũng là thao túng; hãy xác minh.",
-    "related": [
-      "batna-zopa",
-      "verification",
-      "emotion-regulation"
-    ],
-    "source": "https://www.pon.harvard.edu/daily/batna/batna-and-dealmaking-negotiations-defending-yourself-against-influence-negotiation-strategies/",
-    "domainId": "influence-negotiation",
-    "domainKind": "core",
-    "domainOrder": 4,
-    "subdomain": "Phòng vệ trước chiến thuật gây áp lực (Negotiation Defense)",
-    "levelId": "advanced",
-    "skillType": "defensive-protocol",
-    "evidenceClass": "practitioner-framework",
-    "evidenceLabel": "Khung thực hành (Practitioner Framework)",
-    "prerequisites": [
-      "nego-prep",
-      "batna-zopa",
-      "objective-criteria",
-      "emotion-regulation"
-    ],
-    "learningOutcomes": [
-      "Phân biệt dữ kiện, đề nghị, thời hạn thật và thủ thuật gây áp lực.",
-      "Áp dụng quy trình tạm dừng, xác minh, rà soát điều khoản và rút lui khi cần."
-    ],
-    "terms": [
-      {
-        "en": "Hardball Tactics",
-        "vi": "Chiến thuật đàm phán cứng rắn hoặc gây áp lực"
-      },
-      {
-        "en": "Independent Verification",
-        "vi": "Xác minh độc lập"
-      }
-    ],
-    "definition": "Hardball tactics là các cách gây sức ép trong đàm phán như tối hậu thư, thời hạn gấp hoặc thay đổi điều kiện. Phòng vệ là tách dữ kiện khỏi áp lực, xác minh và giữ quyền dừng.",
-    "useCases": [
-      "Khi bị yêu cầu ký, chuyển tiền hoặc quyết định ngay mà chưa đủ thông tin.",
-      "Khi điều kiện thay đổi sau khi đã thống nhất hoặc xuất hiện lời đe dọa."
-    ],
-    "exercise": {
-      "title": "Bài tập: Phân tích một tin nhắn giả định yêu cầu thanh toán trong 30 phút để giữ ưu đãi.",
-      "scenario": "Phân tích một tin nhắn giả định yêu cầu thanh toán trong 30 phút để giữ ưu đãi.",
-      "instructions": "Đánh dấu dữ kiện có thể xác minh, điểm gây áp lực, thông tin còn thiếu và ba hành động an toàn.",
-      "deliverable": "phiếu phân tích áp lực và kịch bản phản hồi.",
-      "successCriteria": "không kết luận thao túng chỉ từ một yếu tố và có bước xác minh độc lập.",
-      "estimatedMinutes": 15
-    }
-  },
-  {
-    "id": "objective-criteria",
-    "domain": "Ảnh hưởng & đàm phán",
-    "level": "Nền tảng",
-    "title": "Tiêu chí khách quan (Objective Criteria) và chuẩn đánh giá độc lập",
-    "summary": "Chuyển tranh luận từ ý kiến sang dữ liệu, quy chuẩn, báo giá so sánh và phép đo có thể kiểm tra.",
-    "when": "Bất đồng về giá, chất lượng, trách nhiệm hoặc tiến độ.",
-    "steps": [
-      "Xác định nội dung tranh cãi.",
-      "Chọn tiêu chí: chuẩn kỹ thuật, giá thị trường, SLA hoặc bảo hành.",
-      "Thống nhất cùng nguồn hoặc cách đo.",
-      "Lưu tiêu chí trong thỏa thuận."
-    ],
-    "say": "Mình thống nhất tiêu chuẩn đánh giá trước, sau đó đối chiếu từng phương án nhé.",
-    "counter": "Hỏi nguồn, thời điểm, điều kiện so sánh và bên xác nhận.",
-    "caution": "Một chỉ số thuận tiện không nhất thiết đại diện toàn bộ giá trị.",
-    "related": [
-      "nego-prep",
-      "anchoring",
-      "customer-discovery"
-    ],
-    "source": "https://www.pon.harvard.edu/tag/negotiation-strategies/",
-    "domainId": "influence-negotiation",
-    "domainKind": "core",
-    "domainOrder": 4,
-    "subdomain": "Tiêu chuẩn đánh giá độc lập (Objective Standards)",
-    "levelId": "foundation",
-    "skillType": "framework",
-    "evidenceClass": "practitioner-framework",
-    "evidenceLabel": "Khung thực hành (Practitioner Framework)",
-    "prerequisites": [
-      "nego-prep"
-    ],
-    "learningOutcomes": [
-      "Chọn tiêu chí có thể kiểm chứng để đánh giá các phương án.",
-      "Kiểm tra nguồn, thời điểm và điều kiện so sánh của dữ liệu."
-    ],
-    "terms": [
-      {
-        "en": "Objective Criteria",
-        "vi": "Tiêu chí khách quan"
-      },
-      {
-        "en": "Independent Standard",
-        "vi": "Tiêu chuẩn độc lập"
-      },
-      {
-        "en": "Total Cost of Ownership",
-        "vi": "Tổng chi phí sở hữu"
-      }
-    ],
-    "definition": "Tiêu chí khách quan là chuẩn đánh giá độc lập như quy chuẩn kỹ thuật, dữ liệu thị trường hoặc điều khoản đo lường được, giúp hai bên so sánh phương án thay vì tranh luận bằng cảm tính.",
-    "useCases": [
-      "Khi bất đồng về giá, chất lượng, trách nhiệm, tiến độ hoặc hiệu quả.",
-      "Khi cần đánh giá nhiều nhà cung cấp hoặc đề nghị khác nhau."
-    ],
-    "exercise": {
-      "title": "Bài tập: So sánh hai báo giá cho cùng một dịch vụ.",
-      "scenario": "So sánh hai báo giá cho cùng một dịch vụ.",
-      "instructions": "Lập bảng tiêu chí: phạm vi, chất lượng, bảo hành, thời gian, tổng chi phí và nguồn xác minh.",
-      "deliverable": "bảng so sánh có dẫn nguồn.",
-      "successCriteria": "điều kiện so sánh tương đương và tiêu chí có thể kiểm tra.",
-      "estimatedMinutes": 20
-    }
-  },
-  {
-    "id": "baseline-reading",
-    "domain": "Quan sát hành vi",
-    "level": "Nền tảng",
-    "title": "Quan sát ngôn ngữ cơ thể (Body Language): mức nền, cụm tín hiệu và bối cảnh",
-    "summary": "Ghi nhận thay đổi tương đối so với hành vi thường thấy của chính người đó; không dùng từ điển một cử chỉ bằng một ý nghĩa.",
-    "when": "Gặp gỡ, tư vấn, phỏng vấn hoặc xử lý bất đồng.",
-    "steps": [
-      "Mô tả dữ kiện: tư thế, hướng nhìn, tốc độ nói, khoảng dừng.",
-      "Tìm hiểu mức nền tự nhiên; tính đến văn hóa, sức khỏe và môi trường.",
-      "Tìm nhiều tín hiệu cùng thời điểm.",
-      "Đặt câu hỏi trung tính để kiểm tra diễn giải."
-    ],
-    "say": "Tôi muốn chắc mình hiểu đúng: phần này có điều gì khiến anh/chị chưa thoải mái không?",
-    "counter": "Không gán nhãn nói dối chỉ từ một cử chỉ.",
-    "caution": "Dấu hiệu phi ngôn ngữ của nói dối yếu và thiếu độ tin cậy.",
-    "related": [
-      "microexpressions",
-      "voice-signals",
-      "active-listening"
-    ],
-    "source": "https://pubmed.ncbi.nlm.nih.gov/30609913/",
-    "domainId": "behavioral-observation",
-    "domainKind": "core",
-    "domainOrder": 2,
-    "subdomain": "Quan sát phi ngôn ngữ (Nonverbal Observation)",
-    "levelId": "foundation",
-    "skillType": "observation-method",
-    "evidenceClass": "context-dependent",
-    "evidenceLabel": "Phụ thuộc bối cảnh (Context-dependent)",
-    "prerequisites": [
-      "cognitive-bias"
-    ],
-    "learningOutcomes": [
-      "Ghi nhận hành vi quan sát được trước khi diễn giải.",
-      "So sánh thay đổi với mức nền và kiểm tra giả thuyết bằng câu hỏi trung tính."
-    ],
-    "terms": [
-      {
-        "en": "Body Language",
-        "vi": "Ngôn ngữ cơ thể"
-      },
-      {
-        "en": "Baseline",
-        "vi": "Mức nền hành vi của một cá nhân trong bối cảnh cụ thể"
-      },
-      {
-        "en": "Clusters",
-        "vi": "Cụm tín hiệu xuất hiện cùng nhau"
-      },
-      {
-        "en": "Context",
-        "vi": "Bối cảnh"
-      }
-    ],
-    "definition": "Baseline là mức hành vi thường thấy của một cá nhân trong một bối cảnh cụ thể. Quan sát hành vi cần ghi nhận thay đổi so với mức nền, xét cụm tín hiệu và tìm cách kiểm tra; không giải mã cử chỉ đơn lẻ.",
-    "useCases": [
-      "Khi quan sát tương tác kéo dài và có đủ thời gian hiểu cách giao tiếp thông thường của người đó.",
-      "Khi cần mô tả thay đổi trong cuộc trò chuyện mà không vội gán ý nghĩa."
-    ],
-    "exercise": {
-      "title": "Bài tập: Xem một đoạn phỏng vấn công khai hoặc luyện với người tham gia tự nguyện.",
-      "scenario": "Xem một đoạn phỏng vấn công khai hoặc luyện với người tham gia tự nguyện.",
-      "instructions": "Ghi riêng lời nói, tư thế, nhịp nói và khoảng dừng ở phần đầu; sau đó đánh dấu thay đổi ở một chủ đề khác.",
-      "deliverable": "bảng quan sát gồm dữ kiện, giả thuyết và câu hỏi kiểm tra.",
-      "successCriteria": "không dùng dấu hiệu đơn lẻ để kết luận nói dối hay động cơ.",
-      "estimatedMinutes": 20
-    }
-  },
-  {
-    "id": "microexpressions",
-    "domain": "Quan sát hành vi",
-    "level": "Nâng cao",
-    "title": "Vi biểu cảm (Microexpressions) & FACS: mô tả chuyển động cơ mặt, không đọc suy nghĩ",
-    "summary": "Học biểu hiện khuôn mặt rất ngắn và Facial Action Coding System như hệ mô tả chuyển động cơ mặt, không phải máy phát hiện nói dối.",
-    "when": "Nghiên cứu cảm xúc, quan sát hoặc học tài liệu Paul Ekman.",
-    "steps": [
-      "Tách chuyển động quan sát khỏi suy luận cảm xúc.",
-      "Học Action Units/FACS như mã mô tả chuyển động.",
-      "Đặt tín hiệu vào chuỗi thời gian và bối cảnh.",
-      "Kiểm tra bằng lời nói, hành vi và thông tin khác."
-    ],
-    "say": "Tôi có thể đang hiểu sai, nhưng có vẻ chủ đề này khiến anh/chị cần cân nhắc. Điều gì đang là mối bận tâm?",
-    "counter": "Yêu cầu người viện microexpression phân biệt quan sát với giả thuyết và bằng chứng độc lập.",
-    "caution": "Biểu hiện thay đổi theo người, văn hóa, bối cảnh; không tự xác định nói dối.",
-    "related": [
-      "baseline-reading",
-      "emotion-regulation",
-      "cold-reading"
-    ],
-    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6640856/",
-    "domainId": "behavioral-observation",
-    "domainKind": "core",
-    "domainOrder": 2,
-    "subdomain": "Mã hóa chuyển động khuôn mặt (Facial Action Coding)",
-    "levelId": "advanced",
-    "skillType": "observation-framework",
-    "evidenceClass": "context-dependent",
-    "evidenceLabel": "Phụ thuộc bối cảnh (Context-dependent)",
-    "prerequisites": [
-      "baseline-reading"
-    ],
-    "learningOutcomes": [
-      "Phân biệt chuyển động cơ mặt quan sát được với suy luận về cảm xúc.",
-      "Sử dụng FACS như hệ thống mô tả, không xem nó là công cụ phát hiện nói dối."
-    ],
-    "terms": [
-      {
-        "en": "Microexpressions",
-        "vi": "Vi biểu cảm"
-      },
-      {
-        "en": "FACS",
-        "vi": "Facial Action Coding System — Hệ thống mã hóa hoạt động cơ mặt"
-      },
-      {
-        "en": "Action Units",
-        "vi": "Đơn vị hành động cơ mặt"
-      }
-    ],
-    "definition": "Vi biểu cảm là những chuyển động cơ mặt ngắn và khó nhận thấy. FACS là hệ thống mã hóa chuyển động cơ mặt; nó mô tả hành động cơ, không tự xác định cảm xúc thật hay phát hiện nói dối.",
-    "useCases": [
-      "Khi học khoa học biểu cảm khuôn mặt hoặc mã hóa chuyển động theo tài liệu chuyên môn.",
-      "Khi phân tích video được phép sử dụng cho mục đích học tập."
-    ],
-    "exercise": {
-      "title": "Bài tập: Dùng video đào tạo FACS có bản quyền hoặc tài liệu mẫu được phép.",
-      "scenario": "Dùng video đào tạo FACS có bản quyền hoặc tài liệu mẫu được phép.",
-      "instructions": "Ghi lại chuyển động nhìn thấy được bằng mô tả trung tính; không đoán ý định hay tính trung thực.",
-      "deliverable": "bảng mô tả Action Units hoặc chuyển động quan sát.",
-      "successCriteria": "phân biệt rõ mô tả cơ mặt với suy luận cảm xúc và ghi cả mức không chắc chắn.",
-      "estimatedMinutes": 25
-    }
-  },
-  {
-    "id": "cold-reading",
-    "domain": "Nghệ thuật trình diễn",
-    "level": "Nâng cao",
-    "title": "Kỹ thuật đọc nguội (Cold Reading): cơ chế phản hồi và cách phòng vệ",
-    "summary": "Phân tích mô tả rộng, giả thuyết điều chỉnh, feedback và trí nhớ chọn lọc tạo cảm giác người đọc biết nhiều hơn thực tế.",
-    "when": "Nghiên cứu mentalism, thuyết phục hoặc nhận diện lời khẳng định đọc vị.",
-    "steps": [
-      "Phân biệt cold reading, hot reading và mentalism biểu diễn.",
-      "Nhận diện Barnum/Forer statements.",
-      "Quan sát cách phản hồi biến nhận định mơ hồ thành cụ thể.",
-      "Ghi cả hit và miss.",
-      "Trong biểu diễn, xin đồng thuận và không khai thác thông tin riêng tư."
-    ],
-    "say": "Bạn có thể nói rõ điều gì khiến bạn đi đến kết luận đó, và thông tin nào được biết trước?",
-    "counter": "Đừng tự điền khoảng trống; hỏi nguồn, mức chắc chắn và ghi cả dự đoán sai.",
-    "caution": "Biểu diễn khác với giả mạo năng lực để trục lợi hoặc khai thác người dễ tổn thương.",
-    "related": [
-      "microexpressions",
-      "barnum-effect",
-      "active-listening"
-    ],
-    "source": "https://psi-encyclopedia.spr.ac.uk/articles/cold-reading/",
-    "domainId": "mentalism-performance",
-    "domainKind": "specialization",
-    "domainOrder": 8,
-    "subdomain": "Kỹ thuật trình diễn và phân tích giả đọc vị (Cold Reading)",
-    "levelId": "advanced",
-    "skillType": "performance-method",
-    "evidenceClass": "performance-method",
-    "evidenceLabel": "Kỹ thuật trình diễn (Performance Method)",
-    "prerequisites": [
-      "barnum-effect",
-      "active-listening",
-      "cognitive-bias"
-    ],
-    "learningOutcomes": [
-      "Phân biệt cold reading, hot reading và suy luận có bằng chứng.",
-      "Ghi cả nhận định đúng lẫn sai để tránh trí nhớ chọn lọc và cảm giác chính xác giả."
-    ],
-    "terms": [
-      {
-        "en": "Cold Reading",
-        "vi": "Đọc nguội: kỹ thuật trình diễn hoặc suy luận dựa vào phản hồi và thông tin bối cảnh"
-      },
-      {
-        "en": "Hot Reading",
-        "vi": "Đọc nóng: sử dụng thông tin có được từ trước"
-      },
-      {
-        "en": "Feedback Loop",
-        "vi": "Vòng phản hồi"
-      },
-      {
-        "en": "Barnum / Forer Effect",
-        "vi": "Hiệu ứng Barnum / Forer"
-      }
-    ],
-    "definition": "Cold reading là nhóm kỹ thuật tạo cảm giác hiểu biết cá nhân về người khác bằng mô tả rộng, suy luận, phản hồi và điều chỉnh phát biểu. Nó không chứng minh khả năng ngoại cảm hay độ chính xác tâm lý.",
-    "useCases": [
-      "Khi nghiên cứu mentalism, biểu diễn giải trí có đồng thuận hoặc nhận diện tuyên bố đọc vị đáng ngờ.",
-      "Khi kiểm tra một lời nhận định có vẻ rất riêng tư nhưng thiếu nguồn thông tin rõ ràng."
-    ],
-    "exercise": {
-      "title": "Bài tập: Thực hành phân tích với một đoạn biểu diễn công khai hoặc mô phỏng trong nhóm tự nguyện.",
-      "scenario": "Thực hành phân tích với một đoạn biểu diễn công khai hoặc mô phỏng trong nhóm tự nguyện.",
-      "instructions": "Đánh dấu câu mô tả rộng, phản hồi của người nghe, phần điều chỉnh và những dự đoán sai.",
-      "deliverable": "bảng hit/miss và cơ chế tạo cảm giác chính xác.",
-      "successCriteria": "ghi cả dự đoán sai, không khai thác bí mật hay người dễ tổn thương.",
-      "estimatedMinutes": 20
-    }
-  },
-  {
-    "id": "barnum-effect",
-    "domain": "Khoa học hành vi",
-    "level": "Nền tảng",
-    "title": "Hiệu ứng Barnum/Forer: vì sao mô tả chung có vẻ rất riêng",
-    "summary": "Con người có thể chấp nhận mô tả mơ hồ, tích cực hoặc hai chiều như thể chúng chỉ đúng với riêng mình.",
-    "when": "Đánh giá lời khuyên, bài test, quảng cáo cá nhân hóa hoặc lời khen.",
-    "steps": [
-      "Tìm từ mơ hồ như đôi khi, có tiềm năng.",
-      "Hỏi mô tả có thể áp dụng cho hầu hết mọi người không.",
-      "Tìm tiêu chí bác bỏ nhận định.",
-      "So sánh với đánh giá độc lập."
-    ],
-    "say": "Bạn có ví dụ cụ thể nào khiến nhận định đó đúng, và điều gì có thể cho thấy nó không đúng?",
-    "counter": "Không đồng nhất cảm giác rất đúng với độ chính xác.",
-    "caution": "Không có nghĩa mọi phản hồi tâm lý đều vô giá trị.",
-    "related": [
-      "cold-reading",
-      "ocean",
-      "cognitive-bias"
-    ],
-    "source": "https://journals.sagepub.com/doi/10.2466/pr0.1985.57.2.367",
-    "domainId": "behavioral-science",
-    "domainKind": "core",
-    "domainOrder": 1,
-    "subdomain": "Thiên kiến tự quy chiếu và hiệu ứng mô tả (Self-Reference & Validation)",
-    "levelId": "foundation",
-    "skillType": "psychological-concept",
-    "evidenceClass": "research-literature",
-    "evidenceLabel": "Nghiên cứu học thuật (Research Literature)",
-    "prerequisites": [],
-    "learningOutcomes": [
-      "Nhận diện mô tả mơ hồ có thể áp dụng cho nhiều người.",
-      "Tìm tiêu chí bác bỏ và bằng chứng độc lập trước khi chấp nhận một nhận định cá nhân hóa."
-    ],
-    "terms": [
-      {
-        "en": "Barnum Effect",
-        "vi": "Hiệu ứng Barnum: xu hướng xem mô tả chung là mô tả riêng về bản thân"
-      },
-      {
-        "en": "Forer Effect",
-        "vi": "Hiệu ứng Forer"
-      },
-      {
-        "en": "Subjective Validation",
-        "vi": "Sự xác nhận chủ quan"
-      }
-    ],
-    "definition": "Hiệu ứng Barnum/Forer là xu hướng xem những mô tả chung chung, có vẻ tích cực hoặc hai chiều như thể chúng được viết riêng cho mình.",
-    "useCases": [
-      "Khi đánh giá bài trắc nghiệm tính cách, lời tư vấn, quảng cáo cá nhân hóa hoặc lời đọc vị.",
-      "Khi một mô tả nghe rất đúng nhưng không có tiêu chí đo lường cụ thể."
-    ],
-    "exercise": {
-      "title": "Bài tập: Viết ba nhận định tính cách chung có thể đúng với nhiều người.",
-      "scenario": "Viết ba nhận định tính cách chung có thể đúng với nhiều người.",
-      "instructions": "Đưa cho nhóm tự nguyện đánh giá mức độ phù hợp mà không nói trước mục đích; sau đó giải thích độ rộng của câu chữ.",
-      "deliverable": "bảng nhận định và phân tích từ mơ hồ.",
-      "successCriteria": "chỉ ra được vì sao mô tả có thể áp dụng cho nhiều người và cách kiểm chứng.",
-      "estimatedMinutes": 15
-    }
-  },
-  {
-    "id": "mentalism",
-    "domain": "Nghệ thuật trình diễn",
-    "level": "Nâng cao",
-    "title": "Nghệ thuật trình diễn đọc suy nghĩ (Mentalism): cấu trúc tiết mục và quản lý chú ý",
-    "summary": "Mentalism kết hợp cấu trúc tiết mục, lời dẫn, quan sát, trí nhớ và ảo thuật để tạo trải nghiệm đọc suy nghĩ.",
-    "when": "Thiết kế tiết mục, thuyết trình hoặc biểu diễn cho khán giả đồng thuận.",
-    "steps": [
-      "Đặt mục tiêu trải nghiệm và giới hạn chủ đề.",
-      "Thiết kế hiệu ứng như một câu chuyện.",
-      "Luyện nhịp, chuyển tiếp và xử lý sai sót.",
-      "Không dùng bí mật cá nhân hoặc giả mạo tư vấn chuyên môn.",
-      "Debrief rõ đây là trình diễn."
-    ],
-    "say": "Đây là một màn trình diễn về nhận thức và sự chú ý; hãy tham gia trong giới hạn bạn thấy thoải mái.",
-    "counter": "Phân biệt trình diễn, thông tin biết trước và suy luận thật.",
-    "caution": "Không mang kỹ thuật sân khấu sang lừa đảo hoặc khai thác người đang khủng hoảng.",
-    "related": [
-      "cold-reading",
-      "framing",
-      "baseline-reading"
-    ],
-    "source": "https://www.ianrowland.com/",
-    "domainId": "mentalism-performance",
-    "domainKind": "specialization",
-    "domainOrder": 8,
-    "subdomain": "Nghệ thuật biểu diễn (Performance Art)",
-    "levelId": "advanced",
-    "skillType": "performance-method",
-    "evidenceClass": "performance-method",
-    "evidenceLabel": "Kỹ thuật trình diễn (Performance Method)",
-    "prerequisites": [
-      "cold-reading"
-    ],
-    "learningOutcomes": [
-      "Phân biệt hiệu ứng sân khấu với năng lực đọc suy nghĩ hoặc đánh giá tâm lý có căn cứ.",
-      "Thiết kế tiết mục trong giới hạn đồng thuận, không khai thác bí mật hay tình trạng dễ tổn thương."
-    ],
-    "terms": [
-      {
-        "en": "Mentalism",
-        "vi": "Nghệ thuật trình diễn tạo ấn tượng đọc suy nghĩ"
-      },
-      {
-        "en": "Misdirection",
-        "vi": "Điều hướng sự chú ý"
-      },
-      {
-        "en": "Stagecraft",
-        "vi": "Kỹ thuật dàn dựng và biểu diễn"
-      }
-    ],
-    "definition": "Mentalism là nghệ thuật trình diễn tạo ấn tượng về khả năng đọc suy nghĩ hoặc dự đoán bằng cấu trúc tiết mục, quản lý chú ý, trí nhớ và kỹ thuật ảo thuật.",
-    "useCases": [
-      "Khi thiết kế tiết mục giải trí cho khán giả biết rõ họ đang tham gia một màn trình diễn.",
-      "Khi phân tích cách sân khấu tạo kỳ vọng và hướng sự chú ý."
-    ],
-    "exercise": {
-      "title": "Bài tập: Thiết kế một tiết mục ngắn dựa trên lựa chọn tự nguyện, không hỏi bí mật cá nhân.",
-      "scenario": "Thiết kế một tiết mục ngắn dựa trên lựa chọn tự nguyện, không hỏi bí mật cá nhân.",
-      "instructions": "Viết lời giới thiệu minh bạch, các bước trình diễn và phần giải thích sau tiết mục.",
-      "deliverable": "kịch bản trình diễn 3–5 phút có quy tắc đồng thuận.",
-      "successCriteria": "người tham gia có thể từ chối và không bị dẫn tới tiết lộ thông tin riêng tư.",
-      "estimatedMinutes": 30
-    }
-  },
-  {
-    "id": "voice-signals",
-    "domain": "Quan sát hành vi",
-    "level": "Ứng dụng",
-    "title": "Đặc trưng cận ngôn ngữ (Paralinguistic Cues): giọng nói và cách diễn đạt",
-    "summary": "Tốc độ, âm lượng, nhịp, khoảng ngắt và ngữ điệu ảnh hưởng cách thông điệp được tiếp nhận; không tự chứng minh nói dối.",
-    "when": "Gọi điện tư vấn, thuyết trình, phỏng vấn và đàm phán từ xa.",
-    "steps": [
-      "Nghe thay đổi tương đối so với chính người nói.",
-      "Tách yếu tố kỹ thuật, mệt mỏi và ngôn ngữ khỏi suy luận.",
-      "Ghi nội dung và cách nói như hai lớp dữ liệu.",
-      "Kiểm tra bằng tóm tắt hoặc hỏi lại."
-    ],
-    "say": "Tôi muốn chắc phần này được hiểu đúng. Anh/chị muốn tôi nói chậm lại hoặc làm rõ không?",
-    "counter": "Không coi run giọng hoặc ngập ngừng là dấu hiệu gian dối.",
-    "caution": "Giọng nói chịu ảnh hưởng của sức khỏe, văn hóa, môi trường và ngôn ngữ.",
-    "related": [
-      "baseline-reading",
-      "microexpressions",
-      "active-listening"
-    ],
-    "source": "https://pubmed.ncbi.nlm.nih.gov/30609913/",
-    "domainId": "behavioral-observation",
-    "domainKind": "core",
-    "domainOrder": 2,
-    "subdomain": "Đặc trưng cận ngôn ngữ (Paralinguistics)",
-    "levelId": "applied",
-    "skillType": "observation-method",
-    "evidenceClass": "context-dependent",
-    "evidenceLabel": "Phụ thuộc bối cảnh (Context-dependent)",
-    "prerequisites": [
-      "baseline-reading"
-    ],
-    "learningOutcomes": [
-      "Mô tả tốc độ, âm lượng, nhịp, cao độ và khoảng ngắt mà không gán ngay ý nghĩa tâm lý.",
-      "Kiểm tra cách diễn giải bằng nội dung lời nói và bối cảnh."
-    ],
-    "terms": [
-      {
-        "en": "Paralinguistics",
-        "vi": "Đặc trưng cận ngôn ngữ"
-      },
-      {
-        "en": "Prosody",
-        "vi": "Ngữ điệu"
-      },
-      {
-        "en": "Pitch",
-        "vi": "Cao độ giọng nói"
-      },
-      {
-        "en": "Pace",
-        "vi": "Tốc độ nói"
-      },
-      {
-        "en": "Pause",
-        "vi": "Khoảng ngắt"
-      }
-    ],
-    "definition": "Paralinguistics là các đặc trưng phi ngôn từ của giọng nói như cao độ, âm lượng, tốc độ, nhịp, ngữ điệu và khoảng ngắt. Chúng ảnh hưởng cách thông điệp được truyền tải nhưng không tự chứng minh nói dối.",
-    "useCases": [
-      "Khi chuẩn bị thuyết trình, tư vấn, phỏng vấn hoặc cuộc gọi công việc.",
-      "Khi muốn cải thiện độ rõ ràng và nhịp giao tiếp của chính mình."
-    ],
-    "exercise": {
-      "title": "Bài tập: Ghi âm một đoạn trình bày 60 giây với sự đồng ý của người tham gia nếu có người khác.",
-      "scenario": "Ghi âm một đoạn trình bày 60 giây với sự đồng ý của người tham gia nếu có người khác.",
-      "instructions": "Ghi tốc độ, khoảng dừng, âm lượng và từ đệm; thu lại lần hai với một thay đổi có chủ đích.",
-      "deliverable": "bảng tự đánh giá trước và sau.",
-      "successCriteria": "nhận diện được thay đổi đo được thay vì gán tính cách từ giọng nói.",
-      "estimatedMinutes": 15
-    }
-  },
-  {
-    "id": "ocean",
-    "domain": "Khoa học hành vi",
-    "level": "Nền tảng",
-    "title": "Mô hình Năm yếu tố tính cách (Big Five / OCEAN)",
-    "summary": "Năm yếu tố mô tả các chiều khác biệt cá nhân. Dùng để hình thành câu hỏi, không khẳng định người khác luôn hành xử theo một cách.",
-    "when": "Tự đánh giá, phát triển đội nhóm hoặc phản hồi công việc.",
-    "steps": [
-      "Phân biệt Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism.",
-      "Mô tả hành vi lặp lại trong nhiều bối cảnh.",
-      "Xem xét vai trò, khuyến khích và áp lực môi trường.",
-      "Đối chiếu tự đánh giá với quan sát."
-    ],
-    "say": "Trong bối cảnh nào bạn thường làm tốt nhất, và điều gì khiến cách làm đó khó phát huy?",
-    "counter": "Đừng để nhãn tính cách thay thế dữ kiện về năng lực hoặc điều kiện làm việc.",
-    "caution": "Big Five không phải máy đọc tâm trí hoặc công cụ chẩn đoán.",
-    "related": [
-      "barnum-effect",
-      "baseline-reading",
-      "human-nature"
-    ],
-    "source": "https://psycnet.apa.org/record/1999-04371-004",
-    "domainId": "behavioral-science",
-    "domainKind": "core",
-    "domainOrder": 1,
-    "subdomain": "Tâm lý học nhân cách (Personality Psychology)",
-    "levelId": "foundation",
-    "skillType": "personality-model",
-    "evidenceClass": "research-literature",
-    "evidenceLabel": "Nghiên cứu học thuật (Research Literature)",
-    "prerequisites": [],
-    "learningOutcomes": [
-      "Giải thích năm chiều tính cách như các phổ liên tục, không phải nhãn cố định.",
-      "Dùng mô hình để hình thành giả thuyết và câu hỏi, không chẩn đoán một cá nhân."
-    ],
-    "terms": [
-      {
-        "en": "Big Five",
-        "vi": "Mô hình Năm yếu tố tính cách"
-      },
-      {
-        "en": "Openness",
-        "vi": "Cởi mở với trải nghiệm"
-      },
-      {
-        "en": "Conscientiousness",
-        "vi": "Tận tâm / có trách nhiệm"
-      },
-      {
-        "en": "Extraversion",
-        "vi": "Hướng ngoại"
-      },
-      {
-        "en": "Agreeableness",
-        "vi": "Dễ chịu / hợp tác"
-      },
-      {
-        "en": "Neuroticism",
-        "vi": "Khuynh hướng bất ổn cảm xúc"
-      }
-    ],
-    "definition": "Big Five/OCEAN là mô hình mô tả khác biệt tính cách theo năm chiều liên tục: cởi mở, tận tâm, hướng ngoại, dễ chịu và bất ổn cảm xúc. Đây không phải bộ nhãn cố định hoặc công cụ chẩn đoán.",
-    "useCases": [
-      "Khi tự phản tư, nghiên cứu hành vi lặp lại hoặc thảo luận phát triển đội nhóm.",
-      "Khi cần tạo giả thuyết về xu hướng hành vi, không phải kết luận một người sẽ luôn hành xử thế nào."
-    ],
-    "exercise": {
-      "title": "Bài tập: Tự đánh giá một chiều tính cách bằng công cụ có cơ sở và quan sát hành vi của mình ở ba bối cảnh.",
-      "scenario": "Tự đánh giá một chiều tính cách bằng công cụ có cơ sở và quan sát hành vi của mình ở ba bối cảnh.",
-      "instructions": "Ghi yếu tố tình huống có thể làm hành vi thay đổi; tránh đánh giá người khác chỉ qua một lần gặp.",
-      "deliverable": "bản phản tư năm chiều kèm ví dụ và giới hạn.",
-      "successCriteria": "mô tả xu hướng theo phổ, không dán nhãn hay chẩn đoán.",
-      "estimatedMinutes": 20
-    }
-  },
-  {
-    "id": "active-listening",
-    "domain": "Giao tiếp & tương tác",
-    "level": "Nền tảng",
-    "title": "Lắng nghe chủ động (Active Listening)",
-    "summary": "Tóm tắt, hỏi lại, phản ánh cảm xúc và xác nhận ý chính giúp giảm hiểu lầm và mở ra thông tin cần thiết.",
-    "when": "Mâu thuẫn, tư vấn, phỏng vấn, hỗ trợ khách hàng và đàm phán.",
-    "steps": [
-      "Dành trọn sự chú ý, không cắt ngang.",
-      "Diễn đạt lại nội dung trung lập.",
-      "Hỏi xem bạn hiểu đúng chưa.",
-      "Tách sự kiện, cảm xúc, nhu cầu và yêu cầu.",
-      "Chốt hành động hoặc câu hỏi còn mở."
-    ],
-    "say": "Để tôi xem mình hiểu đúng chưa: điều anh đang lo là…, còn điều anh cần là… Có đúng không?",
-    "counter": "Nhận ra kiểu nghe chọn lọc: chỉ bắt chi tiết xác nhận điều mình muốn tin.",
-    "caution": "Lắng nghe không đồng nghĩa đồng ý hoặc bỏ qua ranh giới.",
-    "related": [
-      "tactical-empathy",
-      "calibrated-questions",
-      "boundaries"
-    ],
-    "source": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/top-10-negotiation-skills/",
-    "domainId": "communication-interaction",
-    "domainKind": "core",
-    "domainOrder": 3,
-    "subdomain": "Kỹ năng lắng nghe (Listening Skills)",
-    "levelId": "foundation",
-    "skillType": "communication-method",
-    "evidenceClass": "practitioner-framework",
-    "evidenceLabel": "Khung thực hành (Practitioner Framework)",
-    "prerequisites": [],
-    "learningOutcomes": [
-      "Diễn đạt lại nội dung để kiểm tra mức độ hiểu đúng.",
-      "Tách sự kiện, cảm xúc, nhu cầu và yêu cầu trước khi phản hồi."
-    ],
-    "terms": [
-      {
-        "en": "Active Listening",
-        "vi": "Lắng nghe chủ động"
-      },
-      {
-        "en": "Paraphrasing",
-        "vi": "Diễn đạt lại bằng lời của mình"
-      },
-      {
-        "en": "Reflective Listening",
-        "vi": "Lắng nghe phản hồi / phản chiếu"
-      }
-    ],
-    "definition": "Lắng nghe chủ động là quá trình tập trung vào nội dung và góc nhìn của người nói, diễn đạt lại để kiểm tra hiểu đúng, rồi hỏi làm rõ trước khi phản hồi.",
-    "useCases": [
-      "Khi có bất đồng, tư vấn, phỏng vấn, hỗ trợ khách hàng hoặc trao đổi nhạy cảm.",
-      "Khi người nói cảm thấy chưa được hiểu hoặc cuộc trò chuyện đang đi lệch vấn đề."
-    ],
-    "exercise": {
-      "title": "Bài tập: Thực hiện cuộc hội thoại 5 phút với người tham gia tự nguyện.",
-      "scenario": "Thực hiện cuộc hội thoại 5 phút với người tham gia tự nguyện.",
-      "instructions": "Không ngắt lời; diễn đạt lại hai lần và hỏi xác nhận trước khi đưa giải pháp.",
-      "deliverable": "bản tóm tắt nhu cầu, dữ kiện và điều chưa rõ.",
-      "successCriteria": "người nói xác nhận bản tóm tắt phản ánh đúng ý họ.",
-      "estimatedMinutes": 15
-    }
-  },
-  {
-    "id": "rapport",
-    "domain": "Giao tiếp & tương tác",
-    "level": "Ứng dụng",
-    "title": "Thiết lập quan hệ (Rapport Building): tạo sự thoải mái và tin cậy",
-    "summary": "Rapport đến từ sự chú ý, tôn trọng, nhịp trao đổi phù hợp và mối quan tâm thật, không phải bắt chước máy móc.",
-    "when": "Gặp người mới, chăm sóc khách hàng hoặc xây quan hệ đối tác.",
-    "steps": [
-      "Tìm điểm chung thật sự trong bối cảnh hoặc mục tiêu.",
-      "Điều chỉnh tốc độ và mức chi tiết.",
-      "Cho họ không gian nói và từ chối.",
-      "Giữ nhất quán giữa lời nói và hành động."
-    ],
-    "say": "Tôi muốn hiểu cách anh đang nhìn vấn đề trước khi đề xuất phương án.",
-    "counter": "Nếu người khác tạo thân mật nhanh rồi xin tiền hoặc dữ liệu, tách cảm giác thân thiết khỏi xác minh.",
-    "caution": "Đừng mô phỏng cử chỉ để làm người khác mất cảnh giác.",
-    "related": [
-      "active-listening",
-      "social-engineering",
-      "influence"
-    ],
-    "source": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/top-10-negotiation-skills/",
-    "domainId": "communication-interaction",
-    "domainKind": "core",
-    "domainOrder": 3,
-    "subdomain": "Thiết lập quan hệ giao tiếp (Rapport Building)",
-    "levelId": "applied",
-    "skillType": "communication-method",
-    "evidenceClass": "practitioner-framework",
-    "evidenceLabel": "Khung thực hành (Practitioner Framework)",
-    "prerequisites": [
-      "active-listening"
-    ],
-    "learningOutcomes": [
-      "Tạo tương tác tôn trọng bằng chú ý, nhịp trao đổi phù hợp và tính nhất quán.",
-      "Phân biệt xây dựng quan hệ chân thực với mô phỏng hành vi để thao túng."
-    ],
-    "terms": [
-      {
-        "en": "Rapport",
-        "vi": "Trạng thái hòa hợp và tin cậy trong tương tác"
-      },
-      {
-        "en": "Rapport Building",
-        "vi": "Quá trình thiết lập quan hệ"
-      }
-    ],
-    "definition": "Rapport là trạng thái tương tác có sự thoải mái, tôn trọng và phối hợp. Xây dựng rapport đến từ chú ý thật, nhịp trao đổi phù hợp và nhất quán, không phải bắt chước cử chỉ máy móc.",
-    "useCases": [
-      "Khi bắt đầu quan hệ công việc, chăm sóc khách hàng hoặc làm việc với đối tác mới.",
-      "Khi cần tạo môi trường để trao đổi rõ ràng mà không ép thân mật."
-    ],
-    "exercise": {
-      "title": "Bài tập: Chuẩn bị cuộc gặp với một người chưa quen.",
-      "scenario": "Chuẩn bị cuộc gặp với một người chưa quen.",
-      "instructions": "Viết ba cách mở đầu dựa trên bối cảnh thật, ba câu hỏi thể hiện quan tâm phù hợp và một cách tôn trọng khi người kia không muốn chia sẻ.",
-      "deliverable": "kịch bản mở đầu cuộc gặp.",
-      "successCriteria": "câu hỏi không xâm phạm riêng tư và không giả tạo điểm chung.",
-      "estimatedMinutes": 15
-    }
-  },
-  {
-    "id": "influence",
-    "domain": "Ảnh hưởng & đàm phán",
-    "level": "Nâng cao",
-    "title": "Nguyên tắc ảnh hưởng xã hội (Principles of Social Influence)",
-    "summary": "Reciprocity, commitment, social proof, authority, liking, scarcity và unity là lăng kính phân tích ảnh hưởng, không bảo đảm kết quả.",
-    "when": "Marketing, leadership, truyền thông, tư vấn hoặc nhận diện áp lực.",
-    "steps": [
-      "Xác định nguyên tắc đang được dùng.",
-      "Kiểm tra đánh giá, thẩm quyền và khan hiếm có thật không.",
-      "Trình bày điều kiện và quyền lựa chọn.",
-      "Đánh giá bằng niềm tin và giá trị dài hạn."
-    ],
-    "say": "Đây là dữ liệu và điều kiện hiện có; anh/chị có thể so sánh với lựa chọn khác trước khi quyết định.",
-    "counter": "Hỏi về tính xác thực, mẫu số, tính đại diện và lợi ích người đưa thông điệp.",
-    "caution": "Không dùng khan hiếm giả, đánh giá giả hoặc áp lực để khai thác điểm yếu.",
-    "related": [
-      "framing",
-      "cold-reading",
-      "positioning"
-    ],
-    "source": "https://www.harpercollins.com/products/influence-new-and-expanded-robert-b-cialdini",
-    "domainId": "influence-negotiation",
-    "domainKind": "core",
-    "domainOrder": 4,
-    "subdomain": "Ảnh hưởng xã hội và thuyết phục (Social Influence & Persuasion)",
-    "levelId": "advanced",
-    "skillType": "influence-framework",
-    "evidenceClass": "research-and-practice",
-    "evidenceLabel": "Nghiên cứu và ứng dụng (Research & Practice)",
-    "prerequisites": [
-      "cognitive-bias"
-    ],
-    "learningOutcomes": [
-      "Nhận diện nguyên tắc ảnh hưởng đang xuất hiện trong một thông điệp hoặc tình huống.",
-      "Đánh giá tính xác thực của thẩm quyền, bằng chứng xã hội và sự khan hiếm trước khi quyết định."
-    ],
-    "terms": [
-      {
-        "en": "Social Influence",
-        "vi": "Ảnh hưởng xã hội"
-      },
-      {
-        "en": "Reciprocity",
-        "vi": "Có đi có lại"
-      },
-      {
-        "en": "Commitment & Consistency",
-        "vi": "Cam kết và nhất quán"
-      },
-      {
-        "en": "Social Proof",
-        "vi": "Bằng chứng xã hội"
-      },
-      {
-        "en": "Authority",
-        "vi": "Thẩm quyền"
-      },
-      {
-        "en": "Liking",
-        "vi": "Thiện cảm"
-      },
-      {
-        "en": "Scarcity",
-        "vi": "Sự khan hiếm"
-      },
-      {
-        "en": "Unity",
-        "vi": "Cảm giác cùng nhóm"
-      }
-    ],
-    "definition": "Ảnh hưởng xã hội là quá trình niềm tin hoặc hành vi thay đổi dưới tác động của người khác, chuẩn mực, thẩm quyền, quan hệ hoặc cách trình bày thông tin. Các nguyên tắc ảnh hưởng không bảo đảm người khác sẽ bị thuyết phục.",
-    "useCases": [
-      "Khi đánh giá thông điệp quảng cáo, lời đề nghị, áp lực nhóm hoặc lời khuyên từ người có thẩm quyền.",
-      "Khi trình bày một đề xuất và muốn bảo đảm người nghe hiểu lựa chọn cùng hệ quả."
-    ],
-    "exercise": {
-      "title": "Bài tập: Phân tích một quảng cáo công khai.",
-      "scenario": "Phân tích một quảng cáo công khai.",
-      "instructions": "Đánh dấu bằng chứng xã hội, thẩm quyền, khan hiếm, cam kết hoặc có đi có lại; kiểm tra yếu tố nào có bằng chứng và yếu tố nào chỉ là lời khẳng định.",
-      "deliverable": "bảng phân tích nguyên tắc ảnh hưởng.",
-      "successCriteria": "phân biệt bằng chứng thật với khan hiếm, đánh giá hoặc thẩm quyền giả.",
-      "estimatedMinutes": 20
-    }
-  },
-  {
-    "id": "framing",
-    "domain": "Ảnh hưởng & đàm phán",
-    "level": "Ứng dụng",
-    "title": "Định khung thông điệp (Framing), tu từ và kể chuyện",
-    "summary": "Cách chọn góc nhìn, cấu trúc bằng chứng và câu chuyện ảnh hưởng điều người nghe chú ý. Dùng để làm rõ giá trị, không che dữ kiện.",
-    "when": "Thuyết trình, viết quảng cáo, báo cáo và đàm phán.",
-    "steps": [
-      "Nêu vấn đề chính trước.",
-      "Chọn khung phù hợp mà không bóp méo dữ kiện.",
-      "Kết hợp luận điểm, bằng chứng và ví dụ.",
-      "Nêu giới hạn, chi phí và lựa chọn thay thế.",
-      "Kết thúc bằng bước tiếp theo."
-    ],
-    "say": "Có ba cách đánh giá phương án: chi phí ban đầu, chi phí vòng đời và rủi ro vận hành.",
-    "counter": "Tìm phần bị bỏ qua: mẫu số, mốc so sánh, giả định và rủi ro.",
-    "caution": "Framing không phải giấy phép đánh tráo bản chất.",
-    "related": [
-      "influence",
-      "positioning",
-      "anchoring"
-    ],
-    "source": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/types-of-negotiation-skills/",
-    "domainId": "influence-negotiation",
-    "domainKind": "core",
-    "domainOrder": 4,
-    "subdomain": "Định khung, tu từ và kể chuyện (Framing, Rhetoric & Storytelling)",
-    "levelId": "applied",
-    "skillType": "communication-framework",
-    "evidenceClass": "research-and-practice",
-    "evidenceLabel": "Nghiên cứu và ứng dụng (Research & Practice)",
-    "prerequisites": [
-      "cognitive-bias"
-    ],
-    "learningOutcomes": [
-      "Phân biệt cách trình bày thông tin với dữ kiện nền tảng.",
-      "Xây dựng thông điệp có luận điểm, bằng chứng, giới hạn và lựa chọn thay thế."
-    ],
-    "terms": [
-      {
-        "en": "Framing",
-        "vi": "Định khung thông tin"
-      },
-      {
-        "en": "Rhetoric",
-        "vi": "Nghệ thuật lập luận và diễn đạt"
-      },
-      {
-        "en": "Storytelling",
-        "vi": "Kể chuyện có cấu trúc"
-      }
-    ],
-    "definition": "Framing là cách lựa chọn và sắp xếp thông tin để làm nổi bật một góc nhìn nhất định. Một khung tốt làm thông tin dễ hiểu hơn nhưng không được bóp méo dữ kiện hoặc giấu lựa chọn khác.",
-    "useCases": [
-      "Khi viết báo cáo, thuyết trình, đề xuất hoặc nội dung giải thích quyết định.",
-      "Khi cùng một dữ kiện có thể được hiểu theo nhiều cách và cần làm rõ hệ quả."
-    ],
-    "exercise": {
-      "title": "Bài tập: Chọn một vấn đề có dữ liệu đơn giản.",
-      "scenario": "Chọn một vấn đề có dữ liệu đơn giản.",
-      "instructions": "Viết hai cách trình bày khác nhau nhưng giữ nguyên dữ kiện; nêu rõ điểm được nhấn mạnh, điều bị lược bỏ và lựa chọn thay thế.",
-      "deliverable": "hai bản tóm tắt và bảng kiểm tính trung thực.",
-      "successCriteria": "không thay đổi dữ kiện và người đọc vẫn nhìn thấy giới hạn.",
-      "estimatedMinutes": 20
-    }
-  },
-  {
-    "id": "boundaries",
-    "domain": "Giao tiếp & tương tác",
-    "level": "Nền tảng",
-    "title": "Ranh giới cá nhân (Personal Boundaries) và giao tiếp quyết đoán",
-    "summary": "Phân biệt sự kiện với phán xét, nói nhu cầu rõ ràng, đưa yêu cầu cụ thể và xác định điều mình sẽ làm nếu ranh giới bị vượt.",
-    "when": "Mâu thuẫn gia đình, công việc, đối tác hoặc quan hệ cá nhân.",
-    "steps": [
-      "Mô tả sự kiện cụ thể thay vì gắn nhãn.",
-      "Nêu ảnh hưởng và nhu cầu.",
-      "Đưa yêu cầu có thể quan sát và thực hiện.",
-      "Nêu giới hạn và hành động tiếp theo.",
-      "Đánh giá hành vi thay đổi theo thời gian."
-    ],
-    "say": "Khi lịch thay đổi mà không báo trước, tôi không thể sắp xếp công việc. Từ nay tôi cần được báo trước một ngày.",
-    "counter": "Không tranh luận trong lúc bị đe dọa; tạm dừng và tìm hỗ trợ phù hợp nếu có nguy cơ.",
-    "caution": "Ranh giới xác định hành động của mình, không kiểm soát người khác.",
-    "related": [
-      "active-listening",
-      "tactical-empathy",
-      "emotion-regulation"
-    ],
-    "source": "https://www.cnvc.org/",
-    "domainId": "communication-interaction",
-    "domainKind": "core",
-    "domainOrder": 3,
-    "subdomain": "Ranh giới cá nhân và giao tiếp quyết đoán (Boundaries & Assertiveness)",
-    "levelId": "foundation",
-    "skillType": "interpersonal-protocol",
-    "evidenceClass": "practitioner-framework",
-    "evidenceLabel": "Khung thực hành (Practitioner Framework)",
-    "prerequisites": [
-      "active-listening",
-      "emotion-regulation"
-    ],
-    "learningOutcomes": [
-      "Nêu hành vi cụ thể, ảnh hưởng, nhu cầu và yêu cầu có thể quan sát.",
-      "Xác định hành động thuộc quyền kiểm soát của bản thân khi giới hạn bị vượt."
-    ],
-    "terms": [
-      {
-        "en": "Personal Boundaries",
-        "vi": "Ranh giới cá nhân"
-      },
-      {
-        "en": "Assertive Communication",
-        "vi": "Giao tiếp quyết đoán"
-      },
-      {
-        "en": "Request",
-        "vi": "Yêu cầu cụ thể"
-      },
-      {
-        "en": "Consequence",
-        "vi": "Hành động mình sẽ thực hiện khi ranh giới bị vượt"
-      }
-    ],
-    "definition": "Ranh giới cá nhân là giới hạn về hành vi, thời gian, quyền riêng tư và cách đối xử mà một người xác định cho bản thân. Giao tiếp quyết đoán nêu rõ hành vi cần thay đổi và hành động mình sẽ thực hiện.",
-    "useCases": [
-      "Khi có yêu cầu vượt quá khả năng, xâm phạm riêng tư hoặc lặp lại hành vi thiếu tôn trọng.",
-      "Khi cần xử lý xung đột mà không đe dọa hoặc kiểm soát người khác."
-    ],
-    "exercise": {
-      "title": "Bài tập: Chọn một tình huống giả định có yêu cầu không phù hợp.",
-      "scenario": "Chọn một tình huống giả định có yêu cầu không phù hợp.",
-      "instructions": "Viết câu phản hồi gồm hành vi cụ thể, ảnh hưởng, yêu cầu và giới hạn hành động của mình.",
-      "deliverable": "một câu ranh giới rõ ràng và một phương án tiếp theo.",
-      "successCriteria": "câu nói tập trung vào điều mình kiểm soát, không xúc phạm hoặc đe dọa.",
-      "estimatedMinutes": 15
-    }
-  },
-  {
     "id": "social-engineering",
     "domain": "An ninh con người",
     "level": "Nền tảng",
-    "title": "Kỹ nghệ xã hội (Social Engineering): mô hình đe dọa con người",
-    "summary": "Trong cybersecurity, social engineering là thao túng tương tác để khiến người khác tiết lộ thông tin hoặc thực hiện hành động gây hại cho hệ thống. Học cấu trúc đe dọa để phòng vệ.",
-    "when": "Bảo vệ tài khoản, gia đình, doanh nghiệp nhỏ, quy trình thanh toán và dữ liệu.",
+    "title": "Kỹ nghệ xã hội: cách một yêu cầu giả mạo khai thác lòng tin",
+    "summary": "Phân tích cách kẻ gian giả danh hoặc chiếm quyền tài khoản đối tác để chuyển hướng khoản thanh toán sang tài khoản do chúng kiểm soát.",
+    "definition": "Kỹ nghệ xã hội là việc khai thác lòng tin, thói quen và áp lực tâm lý để khiến người nhận tiết lộ thông tin hoặc thực hiện hành động có lợi cho kẻ tấn công. Trong giao dịch doanh nghiệp, một biến thể phổ biến là giả mạo nhà cung cấp hoặc chiếm quyền hộp thư của đối tác, sau đó gửi yêu cầu đổi tài khoản thụ hưởng. Nội dung đúng ngữ cảnh không chứng minh người gửi là thật.",
+    "when": "Khi doanh nghiệp nhận hóa đơn, thông báo điều chỉnh tài khoản, yêu cầu thanh toán gấp, đề nghị cung cấp chứng từ hoặc mã xác thực qua email, ứng dụng nhắn tin hay điện thoại.",
     "steps": [
-      "Xác định tài sản cần bảo vệ: tài khoản, tiền, dữ liệu, quyền truy cập.",
-      "Nhận diện kênh: email, chat, điện thoại, mạng xã hội, trực tiếp.",
-      "Nhận ra cơ chế gây áp lực: uy quyền, khẩn cấp, sợ hãi, lợi ích, thân quen.",
-      "Thiết lập xác minh độc lập và kênh báo cáo.",
-      "Chỉ mô phỏng trong phạm vi được cho phép."
+      "Xác định tài sản bị đe dọa: tiền thanh toán, dữ liệu hóa đơn, danh bạ đối tác, tài khoản thư điện tử và quyền phê duyệt.",
+      "Xác định yêu cầu bất thường: đổi người thụ hưởng, đổi ngân hàng, đổi đầu mối liên hệ, thêm phí hoặc rút ngắn thời hạn thanh toán.",
+      "Xem xét hai khả năng khác nhau: địa chỉ gửi bị giả mạo hoặc tài khoản thật của đối tác đã bị chiếm quyền.",
+      "Nhận diện áp lực thường gặp: khẩn cấp, uy quyền, sợ chậm giao hàng, sợ phát sinh phí hoặc yêu cầu giữ bí mật.",
+      "Dừng xử lý thanh toán và chuyển yêu cầu sang quy trình xác minh độc lập; không tranh luận để tự kết luận người gửi có gian dối hay không."
     ],
-    "say": "Tôi sẽ không xử lý yêu cầu thay đổi thanh toán qua tin nhắn; tôi sẽ gọi lại số chính thức trong hồ sơ.",
-    "counter": "Dừng tương tác, xác minh qua kênh độc lập, không chia sẻ OTP hoặc duyệt MFA lạ.",
-    "caution": "Mọi red-team simulation cần phê duyệt, phạm vi và quy tắc rõ ràng.",
+    "say": "Thông tin thay đổi người thụ hưởng phải được xác minh ngoài luồng liên lạc đang nhận yêu cầu. Chúng tôi chưa thể cập nhật hoặc thanh toán chỉ dựa trên email hay tin nhắn này.",
+    "counter": "Tạm giữ lệnh chi; không mở đường dẫn, không dùng số điện thoại mới trong tin nhắn và không cung cấp mật khẩu, mã OTP hoặc mã chấp thuận đăng nhập.",
+    "caution": "Không phải mọi yêu cầu đổi tài khoản đều là lừa đảo. Dấu hiệu bất thường là lý do để dừng và xác minh, không phải bằng chứng đủ để buộc tội một cá nhân. Không dùng nét mặt, giọng nói hay một cử chỉ đơn lẻ để kết luận nói dối.",
     "related": [
       "verification",
       "elicitation",
       "osint",
       "incident-response"
     ],
-    "source": "https://csrc.nist.gov/glossary/term/social_engineering",
+    "source": "https://bocongan.gov.vn/chinh-sach-phap-luat/bai-viet/cong-an-lang-son-canh-bao-nguy-co-vi-pham-phap-luat-trong-giao-dich-dien-tu-cua-doanh-nghiep-1791864907",
     "domainId": "human-security",
     "domainKind": "core",
-    "domainOrder": 5,
-    "subdomain": "Mô hình đe dọa con người (Human Threat Modeling)",
+    "domainOrder": 1,
+    "subdomain": "Phòng vệ giao dịch và xác minh đối tác",
     "levelId": "foundation",
     "skillType": "security-concept",
-    "evidenceClass": "security-guidance",
-    "evidenceLabel": "Hướng dẫn và thực hành an ninh (Security Guidance)",
+    "evidenceClass": "official-guidance",
+    "evidenceLabel": "Hướng dẫn từ cơ quan chuyên môn",
     "prerequisites": [],
     "learningOutcomes": [
-      "Nhận diện tài sản, kênh liên lạc và cơ chế gây áp lực nhắm vào con người.",
-      "Thiết kế biện pháp xác minh và báo cáo theo hướng phòng vệ, chỉ mô phỏng trong phạm vi được phép."
+      "Mô tả được chuỗi giả mạo nhà cung cấp từ thu thập thông tin đến yêu cầu chuyển tiền.",
+      "Phân biệt được giả mạo địa chỉ với tình huống tài khoản thật bị chiếm quyền.",
+      "Giải thích vì sao nội dung đúng, tên hiển thị đúng hoặc cuộc gọi giống người quen không đủ để xác thực."
     ],
     "terms": [
       {
-        "en": "Social Engineering",
-        "vi": "Kỹ nghệ xã hội: khai thác tương tác và niềm tin để khiến người khác tiết lộ thông tin hoặc thực hiện hành động"
+        "en": "Business Email Compromise (BEC)",
+        "vi": "Lừa đảo giả mạo thư điện tử doanh nghiệp hoặc chiếm quyền hộp thư để chuyển hướng thanh toán."
       },
       {
-        "en": "Threat Model",
-        "vi": "Mô hình đe dọa"
+        "en": "Pretexting",
+        "vi": "Dựng một bối cảnh có vẻ hợp lý để khiến người nhận làm theo yêu cầu."
       },
       {
-        "en": "Attack Surface",
-        "vi": "Bề mặt tấn công"
+        "en": "Payment redirection",
+        "vi": "Chuyển hướng khoản thanh toán sang tài khoản thụ hưởng khác."
       }
     ],
-    "definition": "Kỹ nghệ xã hội là việc khai thác lòng tin, thói quen hoặc áp lực tâm lý để khiến một người tiết lộ thông tin hoặc thực hiện hành động có lợi cho kẻ tấn công. Học phần này tập trung nhận diện và phòng vệ.",
     "useCases": [
-      "Khi xây quy trình chống giả mạo, phishing, lừa chuyển tiền hoặc cấp quyền trái phép.",
-      "Khi đào tạo nhân viên, gia đình hoặc bản thân về xác minh yêu cầu nhạy cảm."
+      "Khi doanh nghiệp nhận hóa đơn, thông báo điều chỉnh tài khoản, yêu cầu thanh toán gấp, đề nghị cung cấp chứng từ hoặc mã xác thực qua email, ứng dụng nhắn tin hay điện thoại."
     ],
     "exercise": {
-      "title": "Bài tập: Phân tích một email lừa đảo mẫu đã được công khai hoặc dữ liệu mô phỏng.",
-      "scenario": "Phân tích một email lừa đảo mẫu đã được công khai hoặc dữ liệu mô phỏng.",
-      "instructions": "Xác định tài sản bị nhắm tới, người bị tác động, cơ chế gây áp lực, dấu hiệu cần kiểm tra và cách xác minh độc lập.",
-      "deliverable": "threat model phòng vệ một trang.",
-      "successCriteria": "giải thích được chuỗi rủi ro và đề xuất kiểm soát cụ thể; không tạo kịch bản lừa đảo thực tế.",
-      "estimatedMinutes": 20
+      "title": "Bài tập: phân tích yêu cầu đổi tài khoản của nhà cung cấp",
+      "scenario": "Một nhà cung cấp quen thuộc gửi email hoặc tin nhắn yêu cầu đổi tài khoản nhận tiền ngay trước kỳ thanh toán. Nội dung nhắc đúng mã hóa đơn, lịch giao hàng và tên người phụ trách; người gửi nói việc thay đổi có hiệu lực ngay.",
+      "instructions": "Đánh dấu tài sản bị nhắm tới, yêu cầu bất thường, yếu tố gây áp lực và thông tin nào có thể đã bị lộ. Viết ra ít nhất hai giả thuyết: giả mạo người gửi và chiếm quyền tài khoản thật. Không kết luận chỉ từ văn phong hoặc giọng nói.",
+      "deliverable": "Bản mô hình đe dọa một trang gồm tài sản, kênh liên lạc, giả thuyết tấn công, điểm kiểm soát và người chịu trách nhiệm.",
+      "successCriteria": "Chỉ rõ được lý do phải tạm dừng thanh toán; không biến dấu hiệu hành vi thành kết luận về tội lỗi.",
+      "estimatedMinutes": 30
     }
   },
   {
     "id": "verification",
     "domain": "An ninh con người",
     "level": "Nền tảng",
-    "title": "Xác minh độc lập (Independent Verification): chống giả mạo danh tính và yêu cầu",
-    "summary": "Yêu cầu có vẻ hợp lý vẫn có thể là giả mạo. Kiểm tra qua kênh bạn tự tìm, không dùng thông tin được cung cấp trong yêu cầu đáng ngờ.",
-    "when": "Đổi số tài khoản, chuyển tiền, reset MFA, gửi tài liệu hoặc cấp quyền.",
+    "title": "Xác minh độc lập: kiểm tra yêu cầu đổi tài khoản nhận tiền",
+    "summary": "Không xác thực yêu cầu qua chính kênh đang bị nghi ngờ; dùng đầu mối đã xác lập trước, chứng từ và phê duyệt tách biệt.",
+    "definition": "Xác minh độc lập là quy trình kiểm chứng danh tính và tính hợp lệ của yêu cầu bằng một kênh không phụ thuộc vào thông tin vừa nhận. Với thay đổi tài khoản thụ hưởng, phải kiểm tra người yêu cầu, pháp nhân nhận tiền, ngân hàng, lý do thay đổi và thẩm quyền phê duyệt. Gọi lại đúng số điện thoại nằm trong email mới không phải xác minh độc lập.",
+    "when": "Khi có thay đổi người thụ hưởng, số tài khoản, ngân hàng, địa chỉ liên hệ, điều khoản thanh toán hoặc khoản phí ngoài hợp đồng.",
     "steps": [
-      "Tạm dừng hành động có rủi ro.",
-      "Liên hệ qua số đã lưu hoặc danh bạ chính thức.",
-      "Yêu cầu xác minh kép cho giao dịch nhạy cảm.",
-      "Kiểm tra thay đổi trong hệ thống và ticket.",
-      "Báo cáo nếu nghi ngờ."
+      "Đặt yêu cầu ở trạng thái chờ; không sửa dữ liệu nhà cung cấp và không phát lệnh chi.",
+      "Lấy số liên hệ từ hợp đồng, hồ sơ nhà cung cấp hoặc danh bạ nội bộ đã được xác minh trước đó; không lấy từ nội dung yêu cầu mới.",
+      "Gọi đầu mối quen thuộc qua số đã lưu. Nếu đầu mối cũ có thể đã bị chiếm quyền, gọi tổng đài hoặc đại diện khác được tìm độc lập từ nguồn chính thức.",
+      "Xác nhận lại tên pháp nhân, tên chủ tài khoản, ngân hàng, số tài khoản, lý do và ngày hiệu lực; đối chiếu với hợp đồng, hóa đơn và lịch sử giao dịch.",
+      "Yêu cầu xác nhận bằng văn bản qua địa chỉ đã đăng ký, đồng thời ghi nhận cuộc gọi và người xác minh theo quy định nội bộ.",
+      "Yêu cầu người thứ hai độc lập kiểm tra và phê duyệt trước khi cập nhật hồ sơ hoặc thanh toán."
     ],
-    "say": "Tôi có quy trình xác minh độc lập cho yêu cầu này. Tôi sẽ liên hệ lại qua kênh chính thức.",
-    "counter": "Không chấp nhận chỉ vì tên hiển thị, giọng nói quen hoặc biết thông tin nội bộ.",
-    "caution": "Deepfake và tài khoản bị chiếm quyền khiến xác minh đơn lẻ không đủ mạnh.",
+    "say": "Chúng tôi đã nhận yêu cầu thay đổi tài khoản. Để bảo vệ cả hai bên, xin xác nhận qua đầu mối và số điện thoại đã đăng ký trong hợp đồng. Trong thời gian đó, thông tin nhận tiền hiện tại vẫn được giữ nguyên.",
+    "counter": "Nếu không xác minh được bằng kênh độc lập, tiếp tục giữ lệnh chi. Không chấp nhận ảnh chụp màn hình, mã QR hoặc một cuộc gọi đến như bằng chứng duy nhất.",
+    "caution": "Một kênh thứ hai chỉ thực sự độc lập khi thông tin liên hệ của nó không được lấy từ chính thư hoặc tin nhắn đang bị nghi ngờ. Nếu danh bạ nhà cung cấp cũng bị chỉnh sửa, phải dùng hồ sơ gốc hoặc nguồn chính thức khác.",
     "related": [
       "social-engineering",
-      "osint",
       "incident-response"
     ],
-    "source": "https://www.cisa.gov/sites/default/files/2025-03/Phishing%20Guidance%20-%20Stopping%20the%20Attack%20Cycle%20at%20Phase%20One%20508.pdf",
+    "source": "https://bocongan.gov.vn/chinh-sach-phap-luat/bai-viet/cong-an-lang-son-canh-bao-nguy-co-vi-pham-phap-luat-trong-giao-dich-dien-tu-cua-doanh-nghiep-1791864907",
     "domainId": "human-security",
     "domainKind": "core",
-    "domainOrder": 5,
-    "subdomain": "Xác minh danh tính và kênh liên lạc (Identity & Channel Verification)",
+    "domainOrder": 1,
+    "subdomain": "Phòng vệ giao dịch và xác minh đối tác",
     "levelId": "foundation",
     "skillType": "security-protocol",
-    "evidenceClass": "security-guidance",
-    "evidenceLabel": "Hướng dẫn và thực hành an ninh (Security Guidance)",
+    "evidenceClass": "official-guidance",
+    "evidenceLabel": "Hướng dẫn từ cơ quan chuyên môn",
     "prerequisites": [
       "social-engineering"
     ],
     "learningOutcomes": [
-      "Xác minh yêu cầu nhạy cảm qua kênh được biết trước và độc lập.",
-      "Thiết lập xác minh kép cho giao dịch, thay đổi thanh toán và cấp quyền."
+      "Thực hiện được cuộc gọi xác minh qua số liên hệ có trước.",
+      "Đối chiếu được chủ tài khoản, pháp nhân, hóa đơn và hợp đồng.",
+      "Thiết kế được bước kiểm tra chéo giữa người đề nghị, người xác minh và người phê duyệt."
     ],
     "terms": [
       {
-        "en": "Independent Verification",
-        "vi": "Xác minh độc lập"
+        "en": "Out-of-band verification",
+        "vi": "Xác minh qua một kênh độc lập với luồng liên lạc đang bị nghi ngờ."
       },
       {
-        "en": "Out-of-band Verification",
-        "vi": "Xác minh qua kênh độc lập"
+        "en": "Known-good contact",
+        "vi": "Đầu mối liên hệ đã được xác lập và xác minh từ trước."
       },
       {
-        "en": "Callback",
-        "vi": "Gọi lại qua số/kênh đã xác thực"
+        "en": "Segregation of duties",
+        "vi": "Phân tách nhiệm vụ tiếp nhận, kiểm tra, lập lệnh và phê duyệt."
       }
     ],
-    "definition": "Xác minh độc lập là kiểm tra danh tính hoặc yêu cầu qua một kênh đã biết và tự tìm được, không dựa vào số điện thoại, đường link hay thông tin nằm trong chính yêu cầu đáng ngờ.",
     "useCases": [
-      "Trước khi chuyển tiền, đổi tài khoản nhận, cấp quyền, chia sẻ dữ liệu hoặc đặt lại xác thực.",
-      "Khi có yêu cầu khẩn cấp từ người tự xưng là sếp, người thân hoặc nhà cung cấp."
+      "Khi có thay đổi người thụ hưởng, số tài khoản, ngân hàng, địa chỉ liên hệ, điều khoản thanh toán hoặc khoản phí ngoài hợp đồng."
     ],
     "exercise": {
-      "title": "Bài tập: Tạo quy trình xác minh cho yêu cầu đổi tài khoản ngân hàng của nhà cung cấp.",
-      "scenario": "Tạo quy trình xác minh cho yêu cầu đổi tài khoản ngân hàng của nhà cung cấp.",
-      "instructions": "Viết các bước dừng, gọi lại số đã lưu, xác nhận qua người thứ hai và lưu vết phê duyệt.",
-      "deliverable": "checklist xác minh giao dịch.",
-      "successCriteria": "kênh xác minh độc lập với thông tin vừa nhận và có bước xác nhận kép.",
-      "estimatedMinutes": 15
+      "title": "Bài tập: thiết kế cuộc gọi xác minh độc lập",
+      "scenario": "Một nhà cung cấp quen thuộc gửi email hoặc tin nhắn yêu cầu đổi tài khoản nhận tiền ngay trước kỳ thanh toán. Nội dung nhắc đúng mã hóa đơn, lịch giao hàng và tên người phụ trách; người gửi nói việc thay đổi có hiệu lực ngay.",
+      "instructions": "Soạn kịch bản gọi tới số điện thoại có sẵn trong hợp đồng. Nêu câu hỏi xác nhận pháp nhân, người thụ hưởng, tài khoản, ngân hàng, lý do và ngày hiệu lực. Chỉ rõ khi nào phải dừng vì không đủ bằng chứng.",
+      "deliverable": "Mẫu biên bản xác minh có người gọi, nguồn số điện thoại, thời điểm, người trả lời, nội dung xác nhận và người phê duyệt.",
+      "successCriteria": "Người thực hiện không sử dụng bất kỳ số điện thoại hay đường dẫn nào chỉ xuất hiện trong yêu cầu mới; có bước phê duyệt thứ hai.",
+      "estimatedMinutes": 25
     }
   },
   {
     "id": "elicitation",
     "domain": "An ninh con người",
-    "level": "Ứng dụng",
-    "title": "Nhận diện kỹ thuật khơi gợi thông tin (Elicitation Awareness)",
-    "summary": "Nhận biết khi trò chuyện chuyển dần sang thu thập dữ liệu nhạy cảm như lịch trình, hệ thống, người có quyền và quy trình nội bộ.",
-    "when": "Người lạ, networking, hỗ trợ, tuyển dụng, nhà cung cấp hoặc mạng xã hội.",
+    "level": "Nền tảng",
+    "title": "Nhận diện dò hỏi: bảo vệ thông tin nội bộ của giao dịch",
+    "summary": "Nhận ra dữ liệu tưởng như vô hại có thể giúp kẻ gian viết yêu cầu giả mạo sát quy trình và đúng thời điểm thanh toán.",
+    "definition": "Dò hỏi thông tin là quá trình thu thập dần những mảnh dữ liệu qua trò chuyện, email, mạng xã hội hoặc biểu mẫu. Trong lừa đảo đổi tài khoản, các mảnh ghép như tên kế toán, mã hóa đơn, lịch xe, phí lưu kho, người duyệt và thời điểm thanh toán có thể làm thông điệp giả mạo trở nên đáng tin.",
+    "when": "Khi trao đổi với người tự xưng là nhân viên đối tác, người giao hàng, nhà cung cấp dịch vụ, nhân viên hỗ trợ hoặc người lạ hỏi về hóa đơn, người phụ trách và quy trình thanh toán.",
     "steps": [
-      "Phân loại dữ liệu: công khai, nội bộ, bí mật, xác thực.",
-      "Chú ý câu hỏi ghép thành bức tranh về tổ chức hoặc tài khoản.",
-      "Không xác nhận quy trình và thông tin xác thực nếu không có thẩm quyền.",
-      "Chuyển yêu cầu vào quy trình chính thức."
+      "Liệt kê dữ liệu nhạy cảm trong chuỗi giao dịch: lịch thanh toán, mã hóa đơn, số tiền, hồ sơ đối tác, số điện thoại cá nhân, người có quyền duyệt.",
+      "Tự hỏi người hỏi cần dữ liệu đó để hoàn thành công việc cụ thể nào và họ có thẩm quyền nhận dữ liệu hay không.",
+      "Không xác nhận công khai lịch thanh toán, người duyệt, thông tin tài khoản, sơ đồ phân quyền hoặc danh sách nhân sự.",
+      "Chia sẻ theo nguyên tắc tối thiểu cần thiết; che thông tin không liên quan trên chứng từ và ảnh chụp màn hình.",
+      "Ghi nhận yêu cầu bất thường và xác minh qua đầu mối chính thức trước khi cung cấp thông tin."
     ],
-    "say": "Thông tin này thuộc quy trình nội bộ. Vui lòng gửi yêu cầu qua đầu mối chính thức.",
-    "counter": "Hỏi mục đích, quyền hạn và cơ sở cần biết; chỉ chia sẻ tối thiểu.",
-    "caution": "Không coi mọi câu hỏi tò mò là tấn công; đánh giá chuỗi yêu cầu và rủi ro.",
+    "say": "Tôi có thể xác nhận trạng thái chứng từ qua đầu mối chính thức, nhưng không thể cung cấp lịch thanh toán, thông tin tài khoản hoặc danh sách người phê duyệt qua kênh chưa xác minh.",
+    "counter": "Không cung cấp OTP, mật khẩu, mã chấp thuận đăng nhập, dữ liệu ngân hàng hoặc lịch thanh toán. Chuyển yêu cầu cho người phụ trách bảo mật hoặc quản lý.",
+    "caution": "Thông tin công khai không tự động là vô hại. Tuy nhiên, không nên coi mọi câu hỏi nghiệp vụ là tấn công; cần đánh giá mục đích, thẩm quyền và lượng dữ liệu được yêu cầu.",
     "related": [
       "social-engineering",
-      "verification",
-      "osint"
+      "osint",
+      "verification"
     ],
-    "source": "https://www.cyber.gc.ca/en/guidance/social-engineering-itsap00166",
+    "source": "https://bocongan.gov.vn/chinh-sach-phap-luat/bai-viet/cong-an-lang-son-canh-bao-nguy-co-vi-pham-phap-luat-trong-giao-dich-dien-tu-cua-doanh-nghiep-1791864907",
     "domainId": "human-security",
     "domainKind": "core",
-    "domainOrder": 5,
-    "subdomain": "Nhận diện dò hỏi thông tin (Elicitation Awareness)",
-    "levelId": "applied",
+    "domainOrder": 1,
+    "subdomain": "Phòng vệ giao dịch và xác minh đối tác",
+    "levelId": "foundation",
     "skillType": "defensive-communication-method",
-    "evidenceClass": "security-guidance",
-    "evidenceLabel": "Hướng dẫn và thực hành an ninh (Security Guidance)",
+    "evidenceClass": "official-guidance",
+    "evidenceLabel": "Hướng dẫn từ cơ quan chuyên môn",
     "prerequisites": [
-      "social-engineering",
-      "boundaries"
+      "social-engineering"
     ],
     "learningOutcomes": [
-      "Nhận diện chuỗi câu hỏi có thể ghép thành dữ liệu nhạy cảm.",
-      "Phân loại thông tin và chuyển yêu cầu không phù hợp sang quy trình chính thức."
+      "Nhận diện được dữ liệu vận hành có thể giúp kẻ gian giả mạo yêu cầu thanh toán.",
+      "Áp dụng nguyên tắc chia sẻ tối thiểu và xác minh thẩm quyền.",
+      "Rà soát được điểm rò rỉ dữ liệu trong quy trình hóa đơn và thanh toán."
     ],
     "terms": [
       {
         "en": "Elicitation",
-        "vi": "Khơi gợi thông tin thông qua tương tác"
+        "vi": "Dò hỏi để thu thập thông tin qua tương tác tưởng như bình thường."
       },
       {
-        "en": "Sensitive Information",
-        "vi": "Thông tin nhạy cảm"
+        "en": "Need-to-know",
+        "vi": "Chỉ cung cấp thông tin cần thiết cho đúng người và đúng nhiệm vụ."
       },
       {
-        "en": "Need to Know",
-        "vi": "Nguyên tắc chỉ biết khi cần thiết"
+        "en": "Attack surface",
+        "vi": "Bề mặt có thể bị khai thác, gồm con người, tài khoản, dữ liệu và quy trình."
       }
     ],
-    "definition": "Elicitation là khơi gợi thông tin qua hội thoại. Elicitation Awareness là khả năng nhận diện khi chuỗi câu hỏi đang dần thu thập dữ liệu nhạy cảm hoặc thông tin ghép lại có thể tạo rủi ro.",
     "useCases": [
-      "Khi networking, tiếp xúc người lạ, hỗ trợ kỹ thuật hoặc trao đổi với nhà cung cấp.",
-      "Khi câu hỏi về lịch trình, quyền truy cập, quy trình nội bộ hoặc thông tin xác thực xuất hiện không đúng vai trò."
+      "Khi trao đổi với người tự xưng là nhân viên đối tác, người giao hàng, nhà cung cấp dịch vụ, nhân viên hỗ trợ hoặc người lạ hỏi về hóa đơn, người phụ trách và quy trình thanh toán."
     ],
     "exercise": {
-      "title": "Bài tập: Xem một đoạn hội thoại mô phỏng giữa nhân viên và người lạ.",
-      "scenario": "Xem một đoạn hội thoại mô phỏng giữa nhân viên và người lạ.",
-      "instructions": "Đánh dấu dữ liệu công khai, nội bộ và nhạy cảm; xác định điểm cần dừng hoặc chuyển sang quy trình chính thức.",
-      "deliverable": "sơ đồ phân loại thông tin và câu trả lời an toàn.",
-      "successCriteria": "nhận diện rủi ro theo chuỗi câu hỏi, không coi mọi câu hỏi tò mò là tấn công.",
-      "estimatedMinutes": 20
+      "title": "Bài tập: kiểm toán một chuỗi thông tin giao dịch",
+      "scenario": "Một nhà cung cấp quen thuộc gửi email hoặc tin nhắn yêu cầu đổi tài khoản nhận tiền ngay trước kỳ thanh toán. Nội dung nhắc đúng mã hóa đơn, lịch giao hàng và tên người phụ trách; người gửi nói việc thay đổi có hiệu lực ngay.",
+      "instructions": "Liệt kê mười dữ liệu mà người ngoài có thể thu thập từ website, mạng xã hội, chữ ký email, hóa đơn mẫu và cuộc trò chuyện. Phân loại: công khai được, chỉ chia sẻ cho đối tác đã xác minh, hoặc tuyệt đối không gửi qua kênh liên lạc thông thường.",
+      "deliverable": "Bảng dữ liệu – mục đích sử dụng – người được phép xem – kênh chia sẻ – thời hạn lưu.",
+      "successCriteria": "Có quy tắc tối thiểu hóa dữ liệu và xác định được ít nhất ba điểm cần đóng hoặc hạn chế.",
+      "estimatedMinutes": 25
     }
   },
   {
     "id": "osint",
     "domain": "An ninh con người",
-    "level": "Ứng dụng",
-    "title": "Tình báo nguồn mở (OSINT): kiểm toán dấu chân số của chính mình",
-    "summary": "Hiểu thông tin công khai nào đang tiết lộ vai trò, mối quan hệ, lịch trình hoặc công nghệ của mình; sử dụng OSINT để tự kiểm toán.",
-    "when": "Bảo vệ bản thân, gia đình, nhân sự chủ chốt hoặc doanh nghiệp.",
+    "level": "Nền tảng",
+    "title": "Tự kiểm tra dấu vết số của doanh nghiệp",
+    "summary": "Rà soát thông tin công khai có thể giúp kẻ gian biết ai phụ trách, giao dịch diễn ra khi nào và cần giả danh ai.",
+    "definition": "Tình báo nguồn mở trong chủ đề này chỉ dùng cho mục đích tự kiểm toán: xem website, mạng xã hội, hồ sơ tuyển dụng, chữ ký email và tài liệu công khai đang tiết lộ gì về đầu mối thanh toán, lịch vận hành và quan hệ nhà cung cấp. Mục tiêu là giảm dữ liệu lộ ra, không lập hồ sơ xâm phạm quyền riêng tư của người khác.",
+    "when": "Khi doanh nghiệp thường xuyên công khai hình ảnh hóa đơn, biển số, lịch giao nhận, số điện thoại nhân viên, chức danh kế toán hoặc thông tin đối tác.",
     "steps": [
-      "Rà soát thông tin công khai về chính mình và doanh nghiệp.",
-      "Kiểm tra ảnh, metadata, lịch trình, chức danh và tài liệu.",
-      "Gỡ hoặc giới hạn chi tiết không cần thiết.",
-      "Kiểm tra nguồn, ngày và độ tin cậy trước khi dùng dữ liệu."
+      "Tìm tên doanh nghiệp, tên miền, số điện thoại công khai, trang mạng xã hội và các tệp tài liệu do chính doanh nghiệp phát hành.",
+      "Rà soát chữ ký email, biểu mẫu hóa đơn, ảnh giao hàng và bài đăng có lộ lịch làm việc hoặc vai trò người duyệt.",
+      "Kiểm tra tài khoản cũ, trang tuyển dụng và tài liệu tải về có chứa thông tin liên hệ không còn đúng.",
+      "Gỡ hoặc che thông tin không cần công khai; thay số cá nhân bằng đầu mối công việc phù hợp.",
+      "Thiết lập người chịu trách nhiệm duyệt nội dung công khai và lịch rà soát định kỳ."
     ],
-    "say": "Thông tin này có thật sự cần công khai để hoàn thành mục tiêu của tôi không?",
-    "counter": "Tách dữ liệu công khai khỏi dữ liệu được phép sử dụng.",
-    "caution": "Không doxxing, stalking, xâm nhập tài khoản hoặc lập hồ sơ nhạy cảm trái phép.",
+    "say": "Tôi sẽ kiểm tra lại thông tin công khai của doanh nghiệp và chỉ chia sẻ dữ liệu giao dịch cần thiết cho đầu mối đã được xác minh.",
+    "counter": "Không thu thập dữ liệu cá nhân của người khác vượt quá mục đích hợp pháp; không thử đăng nhập, quét hệ thống hoặc truy cập tài khoản không được phép.",
+    "caution": "Dữ liệu công khai không chứng minh một cá nhân có ý đồ xấu. Chỉ dùng kết quả để giảm lộ lọt và củng cố quy trình của chính tổ chức.",
     "related": [
+      "elicitation",
       "social-engineering",
-      "verification",
-      "elicitation"
+      "verification"
     ],
-    "source": "https://www.cisa.gov/resources-tools/resources/cybersecurity-awareness-month-2022-toolkit",
+    "source": "https://bocongan.gov.vn/chinh-sach-phap-luat/bai-viet/cong-an-lang-son-canh-bao-nguy-co-vi-pham-phap-luat-trong-giao-dich-dien-tu-cua-doanh-nghiep-1791864907",
     "domainId": "human-security",
     "domainKind": "core",
-    "domainOrder": 5,
-    "subdomain": "Tự kiểm toán dấu chân số (Digital Footprint Self-Audit)",
-    "levelId": "applied",
+    "domainOrder": 1,
+    "subdomain": "Phòng vệ giao dịch và xác minh đối tác",
+    "levelId": "foundation",
     "skillType": "security-method",
-    "evidenceClass": "security-guidance",
-    "evidenceLabel": "Hướng dẫn và thực hành an ninh (Security Guidance)",
+    "evidenceClass": "official-guidance",
+    "evidenceLabel": "Hướng dẫn từ cơ quan chuyên môn",
     "prerequisites": [
       "social-engineering"
     ],
     "learningOutcomes": [
-      "Kiểm kê thông tin công khai có thể làm lộ lịch trình, vai trò hoặc tài sản số của chính mình.",
-      "Giới hạn dữ liệu thừa và kiểm tra nguồn, thời điểm, độ tin cậy trước khi sử dụng."
+      "Lập được danh sách thông tin công khai liên quan đến giao dịch và nhân sự thanh toán.",
+      "Xác định được tài liệu, ảnh hoặc chữ ký email cần chỉnh sửa.",
+      "Đề xuất được quy tắc công bố thông tin giảm nguy cơ giả mạo."
     ],
     "terms": [
       {
         "en": "OSINT",
-        "vi": "Open-Source Intelligence — tình báo từ nguồn mở"
+        "vi": "Tình báo từ nguồn công khai; trong bài này chỉ áp dụng cho tự kiểm toán."
       },
       {
-        "en": "Digital Footprint",
-        "vi": "Dấu chân số"
+        "en": "Digital footprint",
+        "vi": "Dấu vết số mà tổ chức hoặc cá nhân để lại trên môi trường mạng."
       },
       {
-        "en": "Metadata",
-        "vi": "Siêu dữ liệu"
+        "en": "Data minimization",
+        "vi": "Chỉ thu thập và công khai lượng dữ liệu thực sự cần thiết."
       }
     ],
-    "definition": "OSINT là tình báo được thu thập từ các nguồn công khai. Trong REBORN, trọng tâm là tự kiểm toán dấu chân số để biết thông tin nào về bản thân hoặc tổ chức đang công khai quá mức.",
     "useCases": [
-      "Khi rà soát quyền riêng tư, hồ sơ mạng xã hội và thông tin doanh nghiệp.",
-      "Khi chuẩn bị giảm rủi ro bị giả mạo, theo dõi hoặc khai thác thông tin công khai."
+      "Khi doanh nghiệp thường xuyên công khai hình ảnh hóa đơn, biển số, lịch giao nhận, số điện thoại nhân viên, chức danh kế toán hoặc thông tin đối tác."
     ],
     "exercise": {
-      "title": "Bài tập: Tự rà soát tên hoặc thương hiệu của chính mình trên các nguồn công khai mà không truy cập tài khoản người khác.",
-      "scenario": "Tự rà soát tên hoặc thương hiệu của chính mình trên các nguồn công khai mà không truy cập tài khoản người khác.",
-      "instructions": "Ghi vị trí, lịch trình, chức danh, ảnh, tài liệu và metadata có thể làm lộ thông tin; đề xuất cách giảm phơi lộ.",
-      "deliverable": "báo cáo tự kiểm toán dấu chân số.",
-      "successCriteria": "chỉ dùng thông tin công khai hợp pháp và không lập hồ sơ xâm phạm người khác.",
-      "estimatedMinutes": 25
+      "title": "Bài tập: rà soát dấu vết số của một doanh nghiệp mẫu",
+      "scenario": "Một nhà cung cấp quen thuộc gửi email hoặc tin nhắn yêu cầu đổi tài khoản nhận tiền ngay trước kỳ thanh toán. Nội dung nhắc đúng mã hóa đơn, lịch giao hàng và tên người phụ trách; người gửi nói việc thay đổi có hiệu lực ngay.",
+      "instructions": "Dùng dữ liệu mẫu hoặc thông tin của chính tổ chức đã được phép kiểm tra. Liệt kê nơi công khai đầu mối, vai trò, giờ hoạt động, thông tin vận đơn và biểu mẫu hóa đơn. Đề xuất cách giảm lộ lọt.",
+      "deliverable": "Bản kiểm toán dấu vết số gồm phát hiện, mức ảnh hưởng, hành động khắc phục và người phụ trách.",
+      "successCriteria": "Không truy cập tài khoản riêng tư hoặc hệ thống của bên khác; mọi phát hiện đều gắn với biện pháp bảo vệ cụ thể.",
+      "estimatedMinutes": 30
     }
   },
   {
     "id": "incident-response",
     "domain": "An ninh con người",
     "level": "Ứng dụng",
-    "title": "Ứng phó sự cố (Incident Response): ngăn thiệt hại và khôi phục",
-    "summary": "Ưu tiên ngăn thiệt hại, bảo toàn bằng chứng, báo cáo và khôi phục; không che giấu sự cố vì xấu hổ.",
-    "when": "Đã bấm link, nhập dữ liệu, chia sẻ OTP, chuyển tiền hoặc cấp quyền bất thường.",
+    "title": "Ứng phó khi đã chuyển tiền hoặc lộ quyền truy cập",
+    "summary": "Ưu tiên chặn dòng tiền, bảo toàn chứng cứ, khóa quyền truy cập bị lộ và phối hợp với ngân hàng cùng cơ quan chức năng.",
+    "definition": "Ứng phó sự cố là chuỗi hành động có tổ chức để hạn chế thiệt hại, xác định phạm vi, khôi phục hoạt động và rút kinh nghiệm. Khi phát hiện đã chuyển tiền theo chỉ dẫn giả mạo, thời gian rất quan trọng: liên hệ ngân hàng ngay qua kênh chính thức để yêu cầu hỗ trợ tra soát, ngăn chặn hoặc thu hồi nếu còn khả năng.",
+    "when": "Khi phát hiện khoản thanh toán đến tài khoản không đúng, email đối tác bị chiếm quyền, lộ mật khẩu, phát sinh quy tắc chuyển tiếp email lạ hoặc nhân viên đã duyệt một yêu cầu giả mạo.",
     "steps": [
-      "Dừng tương tác; không tiếp tục làm theo chỉ dẫn đáng ngờ.",
-      "Dùng thiết bị/kênh sạch để đổi mật khẩu và thu hồi phiên nếu cần.",
-      "Liên hệ ngân hàng, nhà cung cấp hoặc IT/security qua kênh chính thức.",
-      "Lưu email, số điện thoại, thời gian và giao dịch để báo cáo.",
-      "Rà soát MFA, quyền truy cập và thiết bị."
+      "Dừng các lệnh thanh toán liên quan và gọi ngay ngân hàng chuyển tiền bằng số chính thức; yêu cầu tra soát khẩn, liên hệ ngân hàng nhận và ghi nhận mã tiếp nhận.",
+      "Báo người có thẩm quyền, bộ phận công nghệ và cơ quan công an; không tự thương lượng với đối tượng hoặc chuyển thêm tiền để 'mở khóa'.",
+      "Bảo toàn email gốc cùng tiêu đề thư, tệp đính kèm, tin nhắn, nhật ký cuộc gọi, chứng từ giao dịch, số tài khoản nhận và mốc thời gian.",
+      "Nếu tài khoản email bị xâm nhập, dùng thiết bị sạch để đổi mật khẩu, thu hồi phiên đăng nhập, kiểm tra phương thức xác thực, quy tắc chuyển tiếp, ứng dụng được cấp quyền và người dùng được ủy quyền.",
+      "Rà soát thiết bị đầu cuối và các tài khoản dùng chung; thông báo cho đối tác qua kênh độc lập để họ bảo vệ hộp thư và các yêu cầu thanh toán khác.",
+      "Khôi phục quy trình, đối chiếu mọi khoản thanh toán đang chờ và ghi nhận bài học để sửa kiểm soát."
     ],
-    "say": "Tôi nghi thông tin xác thực hoặc giao dịch vừa bị lộ; tôi cần kiểm tra tài khoản qua kênh chính thức ngay.",
-    "counter": "Quy trình báo cáo không đổ lỗi; ưu tiên MFA chống phishing và approval ngoài băng.",
-    "caution": "Các bước khôi phục phụ thuộc dịch vụ và mức độ sự cố.",
+    "say": "Chúng tôi phát hiện chỉ dẫn thanh toán có dấu hiệu giả mạo. Đề nghị ngân hàng tiếp nhận tra soát khẩn, ghi nhận giao dịch và hướng dẫn các bước ngăn chặn tiếp theo. Mã giao dịch và chứng từ sẽ được cung cấp theo yêu cầu chính thức.",
+    "counter": "Ưu tiên liên hệ ngân hàng ngay; không xóa email, không cài thêm công cụ lạ, không đăng công khai thông tin tài khoản nhận và không trì hoãn báo cáo vì sợ bị trách phạt.",
+    "caution": "Không thể cam kết ngân hàng sẽ thu hồi được tiền; khả năng xử lý phụ thuộc trạng thái giao dịch và quy trình của các tổ chức liên quan. Tuân theo hướng dẫn từ ngân hàng và cơ quan chức năng.",
     "related": [
-      "social-engineering",
-      "verification"
+      "verification",
+      "social-engineering"
     ],
-    "source": "https://csrc.nist.gov/pubs/sp/800/50/r1/final",
+    "source": "https://csrc.nist.gov/pubs/sp/800/61/r3/final",
     "domainId": "human-security",
     "domainKind": "core",
-    "domainOrder": 5,
-    "subdomain": "Ứng phó và khôi phục (Incident Response & Recovery)",
-    "levelId": "applied",
-    "skillType": "security-protocol",
-    "evidenceClass": "security-guidance",
-    "evidenceLabel": "Hướng dẫn và thực hành an ninh (Security Guidance)",
+    "domainOrder": 1,
+    "subdomain": "Phòng vệ giao dịch và xác minh đối tác",
+    "levelId": "foundation",
+    "skillType": "defensive-protocol",
+    "evidenceClass": "official-guidance",
+    "evidenceLabel": "Hướng dẫn từ cơ quan chuyên môn",
     "prerequisites": [
-      "social-engineering",
-      "verification"
+      "social-engineering"
     ],
     "learningOutcomes": [
-      "Thực hiện các bước ban đầu để dừng tương tác, hạn chế thiệt hại và bảo toàn bằng chứng.",
-      "Liên hệ đơn vị liên quan qua kênh chính thức và khôi phục quyền kiểm soát tài khoản."
+      "Thực hiện đúng thứ tự ngăn thiệt hại, bảo toàn chứng cứ, báo cáo và khôi phục.",
+      "Biết những dữ liệu cần giữ lại để phục vụ tra soát và điều tra.",
+      "Kiểm tra được dấu hiệu chiếm quyền hộp thư sau sự cố."
     ],
     "terms": [
       {
-        "en": "Incident Response",
-        "vi": "Ứng phó sự cố"
+        "en": "Incident response",
+        "vi": "Ứng phó sự cố an ninh mạng theo quy trình."
       },
       {
-        "en": "Containment",
-        "vi": "Khoanh vùng / ngăn lan rộng"
-      },
-      {
-        "en": "Evidence Preservation",
-        "vi": "Bảo toàn bằng chứng"
+        "en": "Evidence preservation",
+        "vi": "Bảo toàn chứng cứ gốc và mốc thời gian."
       },
       {
         "en": "Recovery",
-        "vi": "Khôi phục"
+        "vi": "Khôi phục hoạt động và kiểm tra lại các kiểm soát."
       }
     ],
-    "definition": "Ứng phó sự cố là quy trình phát hiện, khoanh vùng, ngăn thiệt hại, bảo toàn bằng chứng, thông báo và khôi phục sau một hành động đáng ngờ hoặc sự cố an ninh.",
     "useCases": [
-      "Khi đã bấm link lạ, nhập mật khẩu, chia sẻ OTP, chuyển tiền hoặc cấp quyền bất thường.",
-      "Khi phát hiện tài khoản, thiết bị hoặc quy trình thanh toán có dấu hiệu bị xâm phạm."
+      "Khi phát hiện khoản thanh toán đến tài khoản không đúng, email đối tác bị chiếm quyền, lộ mật khẩu, phát sinh quy tắc chuyển tiếp email lạ hoặc nhân viên đã duyệt một yêu cầu giả mạo."
     ],
     "exercise": {
-      "title": "Bài tập: Lập kịch bản giả định đã nhập mật khẩu vào trang phishing.",
-      "scenario": "Lập kịch bản giả định đã nhập mật khẩu vào trang phishing.",
-      "instructions": "Viết thứ tự hành động trong 15 phút đầu: dừng tương tác, dùng kênh sạch, thu hồi phiên/đổi thông tin xác thực phù hợp, liên hệ nhà cung cấp và lưu bằng chứng.",
-      "deliverable": "playbook ứng phó một trang.",
-      "successCriteria": "trình tự ưu tiên khoanh vùng, liên hệ kênh chính thức và không xóa bằng chứng.",
-      "estimatedMinutes": 20
-    }
-  },
-  {
-    "id": "customer-discovery",
-    "domain": "Ứng dụng thương mại",
-    "level": "Nền tảng",
-    "title": "Khám phá khách hàng (Customer Discovery) & Jobs-to-be-Done",
-    "summary": "Tìm hiểu tiến trình khiến khách hàng phải tìm giải pháp, thay vì hỏi chung chung họ thích sản phẩm nào.",
-    "when": "Tạo dịch vụ, nghiên cứu thị trường, xây nội dung hoặc thử nghiệm sản phẩm.",
-    "steps": [
-      "Hỏi về lần gần nhất khách gặp vấn đề.",
-      "Tìm hiểu giải pháp thay thế họ đang dùng.",
-      "Ghi điều gây khó chịu, chi phí, rủi ro và tiêu chí chọn.",
-      "Tìm bằng chứng hành vi: mua, đặt lịch, chi tiền, quay lại."
-    ],
-    "say": "Lần gần nhất anh/chị phải giải quyết việc này là khi nào? Anh/chị đã thử cách nào?",
-    "counter": "Đừng coi lời nói giả định tôi sẽ mua là bằng chứng tương đương hành vi.",
-    "caution": "Mẫu phỏng vấn nhỏ giúp khám phá giả thuyết, không đại diện cả thị trường.",
-    "related": [
-      "spin-selling",
-      "objection-handling",
-      "meso"
-    ],
-    "source": "https://www.christenseninstitute.org/theory/jobs-to-be-done/",
-    "domainId": "commercial-application",
-    "domainKind": "specialization",
-    "domainOrder": 7,
-    "subdomain": "Nghiên cứu khám phá nhu cầu (Customer Discovery)",
-    "levelId": "foundation",
-    "skillType": "research-method",
-    "evidenceClass": "practitioner-framework",
-    "evidenceLabel": "Khung thực hành (Practitioner Framework)",
-    "prerequisites": [
-      "active-listening"
-    ],
-    "learningOutcomes": [
-      "Thực hiện phỏng vấn dựa trên trải nghiệm gần đây thay vì ý kiến giả định.",
-      "Ghi nhận giải pháp thay thế, chi phí, rào cản và bằng chứng hành vi."
-    ],
-    "terms": [
-      {
-        "en": "Customer Discovery",
-        "vi": "Khám phá khách hàng"
-      },
-      {
-        "en": "Jobs-to-be-Done",
-        "vi": "Công việc khách hàng cần hoàn thành"
-      },
-      {
-        "en": "Switching Behavior",
-        "vi": "Hành vi chuyển đổi giải pháp"
-      }
-    ],
-    "definition": "Customer Discovery là quá trình nghiên cứu vấn đề, hành vi và giải pháp thay thế mà khách hàng đang dùng, nhằm kiểm tra nhu cầu thực thay vì dựa vào lời khen hoặc giả định.",
-    "useCases": [
-      "Trước khi xây sản phẩm, mở dịch vụ, thay đổi giá hoặc chọn phân khúc khách hàng.",
-      "Khi chưa hiểu vì sao khách mua, trì hoãn hoặc chuyển sang giải pháp khác."
-    ],
-    "exercise": {
-      "title": "Bài tập: Phỏng vấn ba khách hàng tiềm năng về lần gần nhất họ gặp vấn đề liên quan đến dịch vụ.",
-      "scenario": "Phỏng vấn ba khách hàng tiềm năng về lần gần nhất họ gặp vấn đề liên quan đến dịch vụ.",
-      "instructions": "Hỏi họ đã làm gì, tốn gì, vì sao chọn giải pháp hiện tại và điều gì khiến họ đổi lựa chọn.",
-      "deliverable": "bảng ghi nhận vấn đề, hành vi và giả thuyết.",
-      "successCriteria": "ghi hành vi trong quá khứ thay vì hỏi dự đoán hoặc dẫn dắt khách khen ý tưởng.",
+      "title": "Bài tập: diễn tập 30 phút sau một khoản chuyển nhầm",
+      "scenario": "Nhân viên kế toán phát hiện khoản thanh toán vừa gửi đến tài khoản mới trong khi nhà cung cấp phủ nhận yêu cầu đổi tài khoản.",
+      "instructions": "Lập dòng thời gian 0–15–30 phút. Ghi ai gọi ngân hàng, ai thông báo quản lý, ai bảo toàn email và chứng từ, ai khóa tài khoản bị nghi ngờ, ai liên hệ đối tác. Không xóa dấu vết gốc.",
+      "deliverable": "Kế hoạch ứng phó một trang, danh sách số liên hệ chính thức và bộ chứng cứ cần cung cấp.",
+      "successCriteria": "Ngân hàng được liên hệ ngay; chứng cứ gốc được bảo toàn; tài khoản bị nghi ngờ được bảo vệ; trách nhiệm từng người được xác định.",
       "estimatedMinutes": 30
-    }
-  },
-  {
-    "id": "spin-selling",
-    "domain": "Ứng dụng thương mại",
-    "level": "Ứng dụng",
-    "title": "Bán hàng SPIN (SPIN Selling): bối cảnh, vấn đề, hệ quả và giá trị giải pháp",
-    "summary": "Cấu trúc hỏi để khám phá bối cảnh, vấn đề, hệ quả và giá trị khi giải quyết vấn đề trong bán hàng tư vấn.",
-    "when": "Bán sản phẩm cân nhắc, dịch vụ kỹ thuật, detailing hoặc lốp xe.",
-    "steps": [
-      "Situation: làm rõ bối cảnh hiện tại.",
-      "Problem: xác định điểm chưa hài lòng.",
-      "Implication: hiểu hệ quả nếu vấn đề tiếp diễn.",
-      "Need-payoff: giúp khách diễn đạt giá trị của giải pháp."
-    ],
-    "say": "Anh đang dùng cấu hình nào? Điểm nào chưa ổn? Điều đó ảnh hưởng gì? Nếu giải quyết được, điều gì quan trọng nhất?",
-    "counter": "Người mua có thể không cần sản phẩm; xác nhận fit trước khi thuyết phục.",
-    "caution": "SPIN là khung hỏi, không phải kịch bản đọc thuộc; không phóng đại rủi ro.",
-    "related": [
-      "customer-discovery",
-      "objection-handling",
-      "calibrated-questions"
-    ],
-    "source": "https://www.huthwaiteinternational.com/spin-selling",
-    "domainId": "commercial-application",
-    "domainKind": "specialization",
-    "domainOrder": 7,
-    "subdomain": "Bán hàng tư vấn (Consultative Selling)",
-    "levelId": "applied",
-    "skillType": "sales-framework",
-    "evidenceClass": "practitioner-framework",
-    "evidenceLabel": "Khung thực hành (Practitioner Framework)",
-    "prerequisites": [
-      "customer-discovery",
-      "calibrated-questions"
-    ],
-    "learningOutcomes": [
-      "Dùng bốn nhóm câu hỏi SPIN để khám phá nhu cầu trong bán hàng tư vấn.",
-      "Không biến SPIN thành kịch bản thuộc lòng hoặc phóng đại hậu quả."
-    ],
-    "terms": [
-      {
-        "en": "SPIN Selling",
-        "vi": "Phương pháp bán hàng SPIN"
-      },
-      {
-        "en": "Situation",
-        "vi": "Tình huống / bối cảnh"
-      },
-      {
-        "en": "Problem",
-        "vi": "Vấn đề"
-      },
-      {
-        "en": "Implication",
-        "vi": "Hệ quả"
-      },
-      {
-        "en": "Need-payoff",
-        "vi": "Giá trị khi giải quyết nhu cầu"
-      }
-    ],
-    "definition": "SPIN Selling là khung bán hàng tư vấn dùng bốn nhóm câu hỏi: Situation (bối cảnh), Problem (vấn đề), Implication (hệ quả) và Need-payoff (giá trị khi giải quyết).",
-    "useCases": [
-      "Khi bán sản phẩm hoặc dịch vụ cần tư vấn, so sánh cấu hình hay giải quyết vấn đề kỹ thuật.",
-      "Khi khách chưa nhận ra chi phí hoặc hệ quả của vấn đề hiện tại."
-    ],
-    "exercise": {
-      "title": "Bài tập: Dùng tình huống tư vấn thay lốp xe hoặc chăm sóc xe.",
-      "scenario": "Dùng tình huống tư vấn thay lốp xe hoặc chăm sóc xe.",
-      "instructions": "Viết mỗi nhóm hai câu hỏi SPIN; chỉ đưa giải pháp sau khi đã hiểu vấn đề và kiểm tra tính chính xác kỹ thuật.",
-      "deliverable": "bộ tám câu hỏi và bản ghi nhu cầu.",
-      "successCriteria": "không phóng đại rủi ro và câu hỏi dẫn đến nhu cầu có thật.",
-      "estimatedMinutes": 20
-    }
-  },
-  {
-    "id": "objection-handling",
-    "domain": "Ứng dụng thương mại",
-    "level": "Ứng dụng",
-    "title": "Chẩn đoán và xử lý phản đối (Objection Handling)",
-    "summary": "Không phản bác ngay. Phân loại lý do thực sự, kiểm tra điều kiện so sánh và giải quyết đúng vấn đề khách nêu.",
-    "when": "Khách nói đắt, để suy nghĩ, bên kia rẻ hơn hoặc chưa tin.",
-    "steps": [
-      "Xác nhận phản đối mà không tranh cãi.",
-      "Hỏi họ đang so với lựa chọn nào.",
-      "Tách giá, tổng chi phí, chất lượng, hậu mãi và rủi ro.",
-      "Đưa bằng chứng phù hợp; nếu không phù hợp thì nói rõ.",
-      "Thống nhất bước tiếp theo hoặc tôn trọng quyết định."
-    ],
-    "say": "Anh đang thấy cao hơn ngân sách hay cao hơn báo giá khác? Mình so cùng quy cách và điều kiện nhé.",
-    "counter": "Nếu người bán né câu hỏi hoặc tạo khan hiếm giả, dừng lại và xác minh.",
-    "caution": "Không bịa khan hiếm, đối thủ, đánh giá hoặc cam kết kỹ thuật.",
-    "related": [
-      "spin-selling",
-      "customer-discovery",
-      "nego-prep"
-    ],
-    "source": "https://www.huthwaiteinternational.com/spin-selling",
-    "domainId": "commercial-application",
-    "domainKind": "specialization",
-    "domainOrder": 7,
-    "subdomain": "Chẩn đoán phản đối (Objection Diagnosis)",
-    "levelId": "applied",
-    "skillType": "sales-method",
-    "evidenceClass": "practitioner-framework",
-    "evidenceLabel": "Khung thực hành (Practitioner Framework)",
-    "prerequisites": [
-      "customer-discovery",
-      "active-listening",
-      "nego-prep"
-    ],
-    "learningOutcomes": [
-      "Phân loại phản đối thành vấn đề giá, giá trị, niềm tin, rủi ro hoặc thời điểm.",
-      "Trả lời bằng bằng chứng phù hợp và tôn trọng quyền từ chối."
-    ],
-    "terms": [
-      {
-        "en": "Objection Handling",
-        "vi": "Xử lý phản đối"
-      },
-      {
-        "en": "Price Objection",
-        "vi": "Phản đối về giá"
-      },
-      {
-        "en": "Risk Objection",
-        "vi": "Phản đối về rủi ro"
-      },
-      {
-        "en": "Proof Point",
-        "vi": "Bằng chứng hỗ trợ tuyên bố"
-      }
-    ],
-    "definition": "Objection Handling là quy trình xác định nguyên nhân thực sự đứng sau lời phản đối — giá, giá trị, niềm tin, rủi ro hoặc thời điểm — rồi trả lời bằng thông tin phù hợp.",
-    "useCases": [
-      "Khi khách nói đắt, cần suy nghĩ, so sánh với đối thủ hoặc chưa tin vào chất lượng.",
-      "Khi một đề xuất bị từ chối nhưng lý do chưa rõ."
-    ],
-    "exercise": {
-      "title": "Bài tập: Viết năm lời từ chối thường gặp khi bán lốp hoặc dịch vụ chăm sóc xe.",
-      "scenario": "Viết năm lời từ chối thường gặp khi bán lốp hoặc dịch vụ chăm sóc xe.",
-      "instructions": "Phân loại từng lời từ chối, tạo một câu hỏi làm rõ và một bằng chứng phản hồi; ghi rõ trường hợp nên dừng.",
-      "deliverable": "bảng chẩn đoán phản đối.",
-      "successCriteria": "không tranh cãi, bịa cam kết hoặc gây áp lực; tôn trọng quyền từ chối.",
-      "estimatedMinutes": 20
-    }
-  },
-  {
-    "id": "positioning",
-    "domain": "Ứng dụng thương mại",
-    "level": "Nền tảng",
-    "title": "Phân khúc, lựa chọn thị trường mục tiêu, định vị & phối thức marketing (STP & 4P)",
-    "summary": "Kết nối phân khúc, khách hàng mục tiêu và định vị với sản phẩm, giá, kênh và truyền thông.",
-    "when": "Xây dịch vụ, định vị thương hiệu hoặc mở tiệm.",
-    "steps": [
-      "Chọn phân khúc và vấn đề đáng giải quyết.",
-      "Xác định khách mục tiêu có nhu cầu và khả năng chi trả.",
-      "Viết lời hứa giá trị có thể chứng minh.",
-      "Thiết kế Product, Price, Place, Promotion nhất quán.",
-      "Đo hành vi và trải nghiệm thực tế."
-    ],
-    "say": "Chúng tôi phục vụ nhóm khách nào, giải quyết vấn đề gì, bằng chứng khác biệt là gì?",
-    "counter": "Cảnh giác với định vị tốt nhất hoặc cao cấp nếu không có tiêu chí chứng minh.",
-    "caution": "Marketing không chỉ là quảng cáo; lời hứa không bù được vận hành kém.",
-    "related": [
-      "customer-discovery",
-      "influence",
-      "framing"
-    ],
-    "source": "https://www.ama.org/the-definition-of-marketing/",
-    "domainId": "commercial-application",
-    "domainKind": "specialization",
-    "domainOrder": 7,
-    "subdomain": "Chiến lược thị trường và định vị (STP & Marketing Mix)",
-    "levelId": "foundation",
-    "skillType": "marketing-framework",
-    "evidenceClass": "practitioner-framework",
-    "evidenceLabel": "Khung thực hành (Practitioner Framework)",
-    "prerequisites": [
-      "customer-discovery"
-    ],
-    "learningOutcomes": [
-      "Mô tả phân khúc, khách hàng mục tiêu và định vị có thể chứng minh.",
-      "Liên kết sản phẩm, giá, phân phối và truyền thông với nhu cầu đã xác thực."
-    ],
-    "terms": [
-      {
-        "en": "Segmentation",
-        "vi": "Phân khúc thị trường"
-      },
-      {
-        "en": "Targeting",
-        "vi": "Lựa chọn thị trường mục tiêu"
-      },
-      {
-        "en": "Positioning",
-        "vi": "Định vị"
-      },
-      {
-        "en": "Product",
-        "vi": "Sản phẩm"
-      },
-      {
-        "en": "Price",
-        "vi": "Giá"
-      },
-      {
-        "en": "Place",
-        "vi": "Phân phối"
-      },
-      {
-        "en": "Promotion",
-        "vi": "Xúc tiến"
-      }
-    ],
-    "definition": "STP là mô hình phân khúc thị trường, lựa chọn khách hàng mục tiêu và định vị. Marketing Mix 4P kết nối sản phẩm, giá, phân phối và xúc tiến với định vị đó.",
-    "useCases": [
-      "Khi xây thương hiệu, mở tiệm, thiết kế dịch vụ hoặc chọn nhóm khách hàng muốn phục vụ.",
-      "Khi quảng cáo đang nói chung chung và chưa thể hiện khác biệt có thể chứng minh."
-    ],
-    "exercise": {
-      "title": "Bài tập: Chọn một dịch vụ chăm sóc xe cụ thể.",
-      "scenario": "Chọn một dịch vụ chăm sóc xe cụ thể.",
-      "instructions": "Mô tả hai phân khúc, chọn một nhóm mục tiêu, nêu vấn đề họ cần giải quyết và viết định vị; sau đó ghép 4P.",
-      "deliverable": "bản STP và Marketing Mix một trang.",
-      "successCriteria": "định vị có bằng chứng vận hành và bốn yếu tố không mâu thuẫn.",
-      "estimatedMinutes": 30
-    }
-  },
-  {
-    "id": "human-nature",
-    "domain": "Tư duy chiến lược",
-    "level": "Nâng cao",
-    "title": "Bản tính con người (Human Nature): địa vị, đố kỵ, danh tiếng và động cơ",
-    "summary": "Dùng Robert Greene như lăng kính chiến lược và lịch sử; đối chiếu với tâm lý học, tổ chức học và dữ liệu tình huống.",
-    "when": "Hiểu chính trị tổ chức, cạnh tranh, hợp tác, quyền lực và xung đột.",
-    "steps": [
-      "Phân biệt quyền lực chính thức với ảnh hưởng phi chính thức.",
-      "Quan sát lợi ích, phụ thuộc, danh tiếng, địa vị và cơ hội.",
-      "Tìm nhiều lời giải thích cho hành vi.",
-      "Kiểm chứng qua mẫu hành vi lặp lại.",
-      "Chọn cách ứng xử bảo vệ mục tiêu và phẩm giá."
-    ],
-    "say": "Ai chịu ảnh hưởng, ai có quyền quyết định, ai có thông tin và tiêu chí thành công của mỗi bên?",
-    "counter": "Đừng mặc định mọi hành động là âm mưu; yêu cầu bằng chứng.",
-    "caution": "Sách chiến lược phổ thông là nguồn gợi ý, không thay thế nghiên cứu thực nghiệm.",
-    "related": [
-      "power-mapping",
-      "game-theory",
-      "boundaries"
-    ],
-    "source": "https://www.penguinrandomhouse.com/books/550067/the-laws-of-human-nature-by-robert-greene/",
-    "domainId": "strategic-analysis",
-    "domainKind": "core",
-    "domainOrder": 6,
-    "subdomain": "Lăng kính chiến lược về động cơ xã hội (Strategic Lens on Social Motives)",
-    "levelId": "advanced",
-    "skillType": "interpretive-framework",
-    "evidenceClass": "interpretive-lens",
-    "evidenceLabel": "Lăng kính diễn giải (Interpretive Lens)",
-    "prerequisites": [
-      "cognitive-bias",
-      "ocean"
-    ],
-    "learningOutcomes": [
-      "Phân tích một hành vi bằng nhiều giả thuyết về lợi ích, địa vị và bối cảnh.",
-      "Phân biệt lăng kính diễn giải từ sách phổ thông với kết luận đã được kiểm chứng."
-    ],
-    "terms": [
-      {
-        "en": "Human Nature",
-        "vi": "Bản tính con người"
-      },
-      {
-        "en": "Status",
-        "vi": "Địa vị"
-      },
-      {
-        "en": "Reputation",
-        "vi": "Danh tiếng"
-      },
-      {
-        "en": "Incentives",
-        "vi": "Động cơ / lợi ích thúc đẩy"
-      }
-    ],
-    "definition": "Human Nature trong REBORN là lăng kính phân tích các động cơ xã hội như địa vị, danh tiếng, lợi ích và cạnh tranh. Các diễn giải từ sách phổ thông phải được xem là giả thuyết, không phải quy luật áp dụng cho mọi người.",
-    "useCases": [
-      "Khi phân tích quan hệ quyền lực, cạnh tranh hoặc động lực trong tổ chức.",
-      "Khi một hành vi khó hiểu và cần tạo nhiều cách giải thích thay vì quy kết tính cách."
-    ],
-    "exercise": {
-      "title": "Bài tập: Chọn một tình huống tổ chức có bất đồng về quyết định.",
-      "scenario": "Chọn một tình huống tổ chức có bất đồng về quyết định.",
-      "instructions": "Viết ít nhất ba giả thuyết về hành vi dựa trên lợi ích, thông tin, áp lực vai trò và động cơ xã hội; xác định dữ kiện có thể kiểm tra.",
-      "deliverable": "bản phân tích giả thuyết cạnh tranh.",
-      "successCriteria": "không coi một lăng kính của Robert Greene là bằng chứng khoa học và có tiêu chí bác bỏ.",
-      "estimatedMinutes": 25
-    }
-  },
-  {
-    "id": "power-mapping",
-    "domain": "Tư duy chiến lược",
-    "level": "Ứng dụng",
-    "title": "Lập bản đồ các bên liên quan và quyền lực (Stakeholder & Power Mapping)",
-    "summary": "Lập bản đồ ai quyết định, ai ảnh hưởng, ai chịu tác động và các phụ thuộc quan trọng.",
-    "when": "Đàm phán B2B, thay đổi quy trình hoặc xung đột nhiều người.",
-    "steps": [
-      "Liệt kê người liên quan và vai trò.",
-      "Phân biệt quyền chính thức, quyền phủ quyết, chuyên môn và thông tin.",
-      "Xác định lợi ích, rủi ro và điều mỗi người bảo vệ.",
-      "Trao đổi minh bạch với đúng người có thẩm quyền."
-    ],
-    "say": "Để tránh thiếu sót, ai cần tham gia và ai là người phê duyệt cuối cùng?",
-    "counter": "Không đánh đồng chức danh với quyền lực thực tế; xác minh quy trình.",
-    "caution": "Không dùng bản đồ để cô lập hoặc đe dọa cá nhân.",
-    "related": [
-      "nego-prep",
-      "human-nature",
-      "game-theory"
-    ],
-    "source": "https://www.pon.harvard.edu/tag/negotiation-strategies/",
-    "domainId": "strategic-analysis",
-    "domainKind": "core",
-    "domainOrder": 6,
-    "subdomain": "Phân tích bên liên quan và quyền lực (Stakeholder Analysis)",
-    "levelId": "applied",
-    "skillType": "strategic-framework",
-    "evidenceClass": "practitioner-framework",
-    "evidenceLabel": "Khung thực hành (Practitioner Framework)",
-    "prerequisites": [
-      "cognitive-bias",
-      "human-nature"
-    ],
-    "learningOutcomes": [
-      "Phân biệt người quyết định, người ảnh hưởng, người chịu tác động và người nắm thông tin.",
-      "Lập bản đồ lợi ích, phụ thuộc và thẩm quyền mà không dùng để đe dọa hoặc cô lập cá nhân."
-    ],
-    "terms": [
-      {
-        "en": "Stakeholder",
-        "vi": "Bên liên quan"
-      },
-      {
-        "en": "Power Mapping",
-        "vi": "Lập bản đồ quyền lực"
-      },
-      {
-        "en": "Veto Power",
-        "vi": "Quyền phủ quyết"
-      },
-      {
-        "en": "Informal Influence",
-        "vi": "Ảnh hưởng phi chính thức"
-      }
-    ],
-    "definition": "Stakeholder & Power Mapping là cách xác định ai có quyền quyết định, ai có ảnh hưởng, ai chịu tác động và các quan hệ phụ thuộc trong một vấn đề.",
-    "useCases": [
-      "Khi triển khai thay đổi, đàm phán B2B hoặc xử lý công việc có nhiều bên liên quan.",
-      "Khi chưa rõ ai phê duyệt, ai cung cấp thông tin hoặc ai chịu hậu quả."
-    ],
-    "exercise": {
-      "title": "Bài tập: Lập bản đồ cho một dự án nhỏ hoặc quy trình làm việc.",
-      "scenario": "Lập bản đồ cho một dự án nhỏ hoặc quy trình làm việc.",
-      "instructions": "Liệt kê bên liên quan, quyền hạn chính thức, ảnh hưởng phi chính thức, lợi ích và trách nhiệm; xác minh qua quy trình hợp pháp.",
-      "deliverable": "sơ đồ stakeholder và kế hoạch trao đổi.",
-      "successCriteria": "phân biệt quyền lực với suy đoán tính cách và không dùng bản đồ để cô lập cá nhân.",
-      "estimatedMinutes": 20
-    }
-  },
-  {
-    "id": "game-theory",
-    "domain": "Tư duy chiến lược",
-    "level": "Nâng cao",
-    "title": "Lý thuyết trò chơi (Game Theory): khuyến khích, phụ thuộc và lựa chọn",
-    "summary": "Phân tích cách kết quả mỗi bên phụ thuộc lựa chọn bên còn lại; hữu ích khi có cạnh tranh hoặc hợp tác.",
-    "when": "Hợp tác kinh doanh, cạnh tranh giá và lựa chọn chiến lược.",
-    "steps": [
-      "Xác định người chơi, lựa chọn và thông tin.",
-      "Phác họa lợi ích, chi phí, rủi ro và thời gian.",
-      "Xem tương tác một lần hay lặp lại.",
-      "Tìm cơ chế hợp tác bền vững: minh bạch, cam kết và giám sát."
-    ],
-    "say": "Nếu mỗi bên chọn phương án lợi ngắn hạn cho mình, kết quả tổng thể sẽ ra sao?",
-    "counter": "Không giả định đối phương có cùng thông tin hoặc cách đánh giá lợi ích.",
-    "caution": "Mô hình đơn giản hóa thực tế; kết quả phụ thuộc giả định.",
-    "related": [
-      "human-nature",
-      "power-mapping",
-      "batna-zopa"
-    ],
-    "source": "https://plato.stanford.edu/entries/game-theory/",
-    "domainId": "strategic-analysis",
-    "domainKind": "core",
-    "domainOrder": 6,
-    "subdomain": "Mô hình tương tác chiến lược (Strategic Interaction Models)",
-    "levelId": "advanced",
-    "skillType": "analytical-model",
-    "evidenceClass": "research-literature",
-    "evidenceLabel": "Nghiên cứu học thuật (Research Literature)",
-    "prerequisites": [
-      "power-mapping"
-    ],
-    "learningOutcomes": [
-      "Xác định các bên, lựa chọn, thông tin và lợi ích trong một tương tác.",
-      "Nêu rõ giả định của mô hình trước khi dùng nó để dự báo hoặc đề xuất chiến lược."
-    ],
-    "terms": [
-      {
-        "en": "Game Theory",
-        "vi": "Lý thuyết trò chơi"
-      },
-      {
-        "en": "Player",
-        "vi": "Người chơi"
-      },
-      {
-        "en": "Payoff",
-        "vi": "Mức lợi ích / kết quả"
-      },
-      {
-        "en": "Repeated Game",
-        "vi": "Trò chơi lặp lại"
-      },
-      {
-        "en": "Incentive",
-        "vi": "Động cơ khuyến khích"
-      }
-    ],
-    "definition": "Lý thuyết trò chơi là bộ mô hình phân tích tình huống trong đó kết quả của mỗi bên phụ thuộc vào lựa chọn của các bên khác. Giá trị của mô hình phụ thuộc các giả định về người chơi, thông tin và lợi ích.",
-    "useCases": [
-      "Khi phân tích cạnh tranh, hợp tác, chiến lược giá hoặc quan hệ phụ thuộc lặp lại.",
-      "Khi hành động của một bên có thể thay đổi động cơ của bên còn lại."
-    ],
-    "exercise": {
-      "title": "Bài tập: Mô hình hóa một tình huống hợp tác hoặc cạnh tranh đơn giản với hai bên và hai lựa chọn mỗi bên.",
-      "scenario": "Mô hình hóa một tình huống hợp tác hoặc cạnh tranh đơn giản với hai bên và hai lựa chọn mỗi bên.",
-      "instructions": "Ghi lợi ích, giả định, thông tin mỗi bên biết và cách kết quả đổi khi trò chơi lặp lại.",
-      "deliverable": "ma trận payoff và một chiến lược khả thi.",
-      "successCriteria": "nêu giả định rõ và không coi mô hình đơn giản là dự báo chắc chắn.",
-      "estimatedMinutes": 25
-    }
-  },
-  {
-    "id": "emotion-regulation",
-    "domain": "Khoa học hành vi",
-    "level": "Nền tảng",
-    "title": "Điều tiết cảm xúc (Emotion Regulation): giữ quyền lựa chọn khi cảm xúc tăng",
-    "summary": "Nhận diện trạng thái, tạm dừng phản ứng và chọn hành động theo mục tiêu dài hạn.",
-    "when": "Bị xúc phạm, ép quyết định, tức giận hoặc đàm phán căng thẳng.",
-    "steps": [
-      "Đặt tên trạng thái của mình mà không phán xét.",
-      "Tạm dừng để giảm phản ứng tức thời.",
-      "Tách dữ kiện, suy diễn, nỗi sợ và mục tiêu.",
-      "Chọn hành động nhỏ, có thể đảo ngược trước quyết định lớn."
-    ],
-    "say": "Tôi cần thêm thời gian để xem xét. Tôi sẽ phản hồi khi có đủ dữ kiện.",
-    "counter": "Nhận ra khi ai đó kích hoạt tội lỗi, sợ hãi hoặc khẩn cấp để thúc ép.",
-    "caution": "Điều tiết cảm xúc không có nghĩa kìm nén mọi cảm xúc hoặc chịu đựng hành vi gây hại.",
-    "related": [
-      "boundaries",
-      "hardball-defense",
-      "decision-journal"
-    ],
-    "source": "https://www.apa.org/topics/emotion",
-    "domainId": "behavioral-science",
-    "domainKind": "core",
-    "domainOrder": 1,
-    "subdomain": "Điều tiết cảm xúc (Emotion Regulation)",
-    "levelId": "foundation",
-    "skillType": "psychological-concept",
-    "evidenceClass": "research-literature",
-    "evidenceLabel": "Nghiên cứu học thuật (Research Literature)",
-    "prerequisites": [],
-    "learningOutcomes": [
-      "Nhận diện trạng thái và tác nhân kích hoạt trước khi phản ứng.",
-      "Chọn chiến lược điều tiết phù hợp mà không đồng nhất điều tiết với đè nén cảm xúc."
-    ],
-    "terms": [
-      {
-        "en": "Emotion Regulation",
-        "vi": "Điều tiết cảm xúc"
-      },
-      {
-        "en": "Cognitive Reappraisal",
-        "vi": "Tái đánh giá nhận thức"
-      },
-      {
-        "en": "Response Modulation",
-        "vi": "Điều chỉnh phản ứng"
-      }
-    ],
-    "definition": "Emotion Regulation là quá trình nhận biết, điều chỉnh hoặc lựa chọn cách phản ứng với cảm xúc để hành động phù hợp mục tiêu. Điều tiết không đồng nghĩa phủ nhận hay đè nén cảm xúc.",
-    "useCases": [
-      "Khi bị kích động, xúc phạm hoặc thúc ép ra quyết định.",
-      "Trước cuộc trò chuyện khó hoặc quyết định có hệ quả lớn."
-    ],
-    "exercise": {
-      "title": "Bài tập: Ghi lại một tình huống giả định khiến bạn tức giận hoặc lo lắng.",
-      "scenario": "Ghi lại một tình huống giả định khiến bạn tức giận hoặc lo lắng.",
-      "instructions": "Nhận diện tác nhân, cảm xúc, suy nghĩ tự động, phản ứng muốn làm và một cách tái đánh giá trước khi hành động.",
-      "deliverable": "phiếu điều tiết cảm xúc.",
-      "successCriteria": "phân biệt cảm xúc với hành động và chọn bước tạm dừng phù hợp.",
-      "estimatedMinutes": 15
-    }
-  },
-  {
-    "id": "decision-journal",
-    "domain": "Tư duy chiến lược",
-    "level": "Ứng dụng",
-    "title": "Nhật ký quyết định (Decision Journal): ghi giả định và hiệu chỉnh phán đoán",
-    "summary": "Ghi quyết định, dữ kiện, mức tự tin và tiêu chí đánh giá trước khi biết kết quả; dùng phản hồi để cải thiện phán đoán.",
-    "when": "Đầu tư thời gian/tiền, chọn đối tác hoặc chiến lược kinh doanh.",
-    "steps": [
-      "Ghi câu hỏi và các lựa chọn.",
-      "Viết dữ kiện, giả định và điều chưa biết.",
-      "Ghi điều gì sẽ khiến bạn đổi ý.",
-      "Hẹn thời điểm xem lại.",
-      "So sánh chất lượng quá trình với kết quả."
-    ],
-    "say": "Bằng chứng nào nếu xuất hiện sẽ khiến tôi thay đổi quyết định này?",
-    "counter": "Hỏi mình đang tìm dữ kiện để hiểu hay để bảo vệ lựa chọn cũ.",
-    "caution": "Kết quả tốt không tự chứng minh quá trình tốt; kết quả xấu cũng vậy.",
-    "related": [
-      "cognitive-bias",
-      "emotion-regulation",
-      "human-nature"
-    ],
-    "source": "https://www.penguinrandomhouse.com/books/550778/thinking-in-bets-by-annie-duke/",
-    "domainId": "strategic-analysis",
-    "domainKind": "core",
-    "domainOrder": 6,
-    "subdomain": "Hiệu chỉnh phán đoán và học từ phản hồi (Judgment Calibration)",
-    "levelId": "applied",
-    "skillType": "decision-tool",
-    "evidenceClass": "practitioner-framework",
-    "evidenceLabel": "Khung thực hành (Practitioner Framework)",
-    "prerequisites": [
-      "cognitive-bias"
-    ],
-    "learningOutcomes": [
-      "Ghi lựa chọn, dữ kiện, giả định, mức tự tin và điều kiện khiến mình đổi ý.",
-      "Đánh giá lại chất lượng quá trình sau khi có kết quả, không chỉ nhìn kết quả."
-    ],
-    "terms": [
-      {
-        "en": "Decision Journal",
-        "vi": "Nhật ký quyết định"
-      },
-      {
-        "en": "Calibration",
-        "vi": "Hiệu chỉnh mức độ tin cậy"
-      },
-      {
-        "en": "Premortem",
-        "vi": "Phân tích trước thất bại"
-      }
-    ],
-    "definition": "Decision Journal là nhật ký ghi lại lựa chọn, dữ kiện, giả định, mức độ tin cậy và tiêu chí đổi ý trước khi biết kết quả, giúp đánh giá chất lượng phán đoán về sau.",
-    "useCases": [
-      "Khi quyết định có rủi ro tài chính, thời gian, quan hệ hoặc chiến lược.",
-      "Khi muốn biết mình thường dự đoán sai ở đâu và vì sao."
-    ],
-    "exercise": {
-      "title": "Bài tập: Ghi một quyết định thật nhưng có rủi ro thấp.",
-      "scenario": "Ghi một quyết định thật nhưng có rủi ro thấp.",
-      "instructions": "Viết các phương án, dữ kiện, giả định, xác suất chủ quan và điều sẽ khiến bạn đổi ý; đặt ngày xem lại.",
-      "deliverable": "một bản ghi quyết định có mốc đánh giá.",
-      "successCriteria": "ghi trước kết quả và đánh giá quy trình thay vì chỉ phán xét bằng kết quả.",
-      "estimatedMinutes": 15
-    }
-  },
-  {
-    "id": "cognitive-bias",
-    "domain": "Khoa học hành vi",
-    "level": "Nền tảng",
-    "title": "Thiên kiến nhận thức (Cognitive Biases): kiểm tra sai lệch trong phán đoán",
-    "summary": "Nhận diện confirmation bias, availability, anchoring, loss aversion, sunk cost và overconfidence.",
-    "when": "Đánh giá người khác, chọn sản phẩm hoặc xây chiến lược.",
-    "steps": [
-      "Viết kết luận hiện tại.",
-      "Đưa ra ít nhất hai giải thích thay thế.",
-      "Tìm bằng chứng chống lại niềm tin của mình.",
-      "Hỏi dữ kiện nào bác bỏ giả thuyết.",
-      "Quyết định mức tin cậy thay vì đúng/sai tuyệt đối."
-    ],
-    "say": "Nếu tôi đang sai, tôi kỳ vọng sẽ quan sát thấy điều gì?",
-    "counter": "Dùng checklist, nguồn độc lập và người phản biện.",
-    "caution": "Không dùng tên thiên kiến để bác bỏ ý kiến; hãy chỉ ra cơ chế và dữ liệu.",
-    "related": [
-      "barnum-effect",
-      "decision-journal",
-      "positioning"
-    ],
-    "source": "https://doi.org/10.2307/1914185",
-    "domainId": "behavioral-science",
-    "domainKind": "core",
-    "domainOrder": 1,
-    "subdomain": "Tâm lý học nhận thức (Cognitive Psychology)",
-    "levelId": "foundation",
-    "skillType": "psychological-concept",
-    "evidenceClass": "research-literature",
-    "evidenceLabel": "Nghiên cứu học thuật (Research Literature)",
-    "prerequisites": [],
-    "learningOutcomes": [
-      "Nhận diện thiên kiến có thể ảnh hưởng đến cách thu thập hoặc diễn giải dữ liệu.",
-      "Tạo giả thuyết thay thế và xác định bằng chứng có thể bác bỏ kết luận hiện tại."
-    ],
-    "terms": [
-      {
-        "en": "Cognitive Bias",
-        "vi": "Thiên kiến nhận thức"
-      },
-      {
-        "en": "Confirmation Bias",
-        "vi": "Thiên kiến xác nhận"
-      },
-      {
-        "en": "Availability Heuristic",
-        "vi": "Lối tắt khả dụng"
-      },
-      {
-        "en": "Anchoring Bias",
-        "vi": "Thiên kiến neo"
-      },
-      {
-        "en": "Loss Aversion",
-        "vi": "Ác cảm mất mát"
-      },
-      {
-        "en": "Sunk Cost Fallacy",
-        "vi": "Ngụy biện chi phí chìm"
-      },
-      {
-        "en": "Overconfidence",
-        "vi": "Quá tự tin"
-      }
-    ],
-    "definition": "Thiên kiến nhận thức là những sai lệch có hệ thống trong cách chú ý, ghi nhớ, diễn giải hoặc ra quyết định. Nhận diện thiên kiến giúp kiểm tra suy luận, không phải nhãn để bác bỏ người khác.",
-    "useCases": [
-      "Khi đánh giá người, tin tức, cơ hội hoặc quyết định của chính mình.",
-      "Khi cảm thấy chắc chắn nhưng dữ liệu còn ít hoặc chỉ có một phía."
-    ],
-    "exercise": {
-      "title": "Bài tập: Chọn một niềm tin bạn đang có về một vấn đề.",
-      "scenario": "Chọn một niềm tin bạn đang có về một vấn đề.",
-      "instructions": "Viết bằng chứng ủng hộ, bằng chứng phản bác, ít nhất hai giải thích thay thế và thông tin có thể khiến bạn đổi ý.",
-      "deliverable": "phiếu kiểm tra thiên kiến.",
-      "successCriteria": "tìm được dữ liệu bất lợi cho giả thuyết và không dùng tên thiên kiến thay cho lập luận.",
-      "estimatedMinutes": 20
     }
   }
 ]

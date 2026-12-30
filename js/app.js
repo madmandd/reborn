@@ -3,116 +3,46 @@ const $ = (q, root = document) => root.querySelector(q);
 const $$ = (q, root = document) => Array.from(root.querySelectorAll(q));
 const esc = value => String(value == null ? '' : value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const skillTypeLabels = {
-  framework: 'Khung thực hành (Framework)',
-  technique: 'Kỹ thuật (Technique)',
-  'communication-method': 'Phương pháp giao tiếp (Communication Method)',
-  'negotiation-framework': 'Khung đàm phán (Negotiation Framework)',
-  'defensive-protocol': 'Quy trình phòng vệ (Defensive Protocol)',
-  'observation-method': 'Phương pháp quan sát (Observation Method)',
-  'observation-framework': 'Khung mô tả quan sát (Observation Framework)',
-  'performance-method': 'Kỹ thuật trình diễn (Performance Method)',
-  'psychological-concept': 'Khái niệm tâm lý học (Psychological Concept)',
-  'personality-model': 'Mô hình tính cách (Personality Model)',
-  'influence-framework': 'Khung phân tích ảnh hưởng (Influence Framework)',
-  'communication-framework': 'Khung truyền đạt (Communication Framework)',
-  'interpersonal-protocol': 'Quy trình tương tác cá nhân (Interpersonal Protocol)',
-  'security-concept': 'Khái niệm an ninh (Security Concept)',
-  'security-protocol': 'Quy trình an ninh (Security Protocol)',
-  'defensive-communication-method': 'Phương pháp giao tiếp phòng vệ (Defensive Communication Method)',
-  'security-method': 'Phương pháp tự kiểm toán an ninh (Security Self-Audit Method)',
-  'research-method': 'Phương pháp nghiên cứu khách hàng (Research Method)',
-  'sales-framework': 'Khung bán hàng (Sales Framework)',
-  'sales-method': 'Phương pháp chẩn đoán bán hàng (Sales Method)',
-  'marketing-framework': 'Khung marketing (Marketing Framework)',
-  'interpretive-framework': 'Lăng kính diễn giải (Interpretive Framework)',
-  'strategic-framework': 'Khung phân tích chiến lược (Strategic Framework)',
-  'analytical-model': 'Mô hình phân tích (Analytical Model)',
-  'decision-tool': 'Công cụ cải thiện quyết định (Decision Tool)'
+  framework:'Khung thực hành', technique:'Kỹ thuật',
+  'communication-method':'Phương pháp giao tiếp', 'negotiation-framework':'Khung đàm phán',
+  'defensive-protocol':'Quy trình phòng vệ', 'observation-method':'Phương pháp quan sát',
+  'observation-framework':'Khung mô tả quan sát', 'performance-method':'Kỹ thuật trình diễn',
+  'psychological-concept':'Khái niệm tâm lý học', 'personality-model':'Mô hình tính cách',
+  'influence-framework':'Khung phân tích ảnh hưởng', 'communication-framework':'Khung truyền đạt',
+  'interpersonal-protocol':'Quy trình tương tác cá nhân', 'security-concept':'Khái niệm an ninh',
+  'security-protocol':'Quy trình an ninh', 'defensive-communication-method':'Phương pháp giao tiếp phòng vệ',
+  'security-method':'Phương pháp tự kiểm toán an ninh', 'research-method':'Phương pháp nghiên cứu',
+  'sales-framework':'Khung bán hàng', 'sales-method':'Phương pháp chẩn đoán bán hàng',
+  'marketing-framework':'Khung marketing', 'interpretive-framework':'Lăng kính diễn giải',
+  'strategic-framework':'Khung phân tích chiến lược', 'analytical-model':'Mô hình phân tích',
+  'decision-tool':'Công cụ cải thiện quyết định'
 };
 const LEARNING_STAGES = [
   {
-    id: "foundations", no: "01",
-    title: "Nền tảng nhận thức & tự điều chỉnh",
-    purpose: "Hiểu cách bản thân tiếp nhận thông tin, hình thành phán đoán và phản ứng trước cảm xúc. Đây là nền tảng để giảm sai lệch khi đánh giá con người và tình huống.",
-    outcome: "Nhận diện thiên kiến, phân biệt cảm xúc với hành động, hiểu khác biệt cá nhân và ghi lại quyết định có thể kiểm tra.",
-    assessment: "Hoàn thành nhật ký quyết định gồm dữ kiện, giả định, mức độ tin cậy, bằng chứng trái chiều và điều kiện khiến bạn đổi ý.",
-    lessons: ["cognitive-bias","emotion-regulation","ocean","barnum-effect","decision-journal"]
-  },
-  {
-    id: "people-observation", no: "02",
-    title: "Hiểu con người & quan sát hành vi",
-    purpose: "Kết nối hiểu biết về động cơ con người với việc quan sát có kỷ luật. Mô tả điều nhìn thấy và nghe thấy trước khi đưa ra giả thuyết.",
-    outcome: "Phân tích động cơ ở mức giả thuyết; ghi nhận mức nền, giọng nói và chuyển động khuôn mặt mà không biến tín hiệu thành kết luận.",
-    assessment: "Lập hồ sơ quan sát gồm bối cảnh, dữ kiện, mức nền, ít nhất hai cách giải thích khác nhau và câu hỏi kiểm chứng.",
-    lessons: ["human-nature","baseline-reading","voice-signals","microexpressions"]
-  },
-  {
-    id: "communication", no: "03",
-    title: "Giao tiếp & tương tác",
-    purpose: "Chuyển từ quan sát sang trao đổi có mục tiêu: lắng nghe, xây dựng tin cậy, đặt câu hỏi, phản hồi và giữ ranh giới.",
-    outcome: "Thực hiện cuộc trò chuyện có cấu trúc, xác nhận đúng nhu cầu và nêu yêu cầu hoặc giới hạn rõ ràng.",
-    assessment: "Thực hiện hội thoại thực hành, tóm tắt đúng ý người nói, đặt câu hỏi làm rõ và kết thúc bằng bước tiếp theo được hai bên hiểu.",
-    lessons: ["active-listening","rapport","calibrated-questions","tactical-empathy","boundaries"]
-  },
-  {
-    id: "strategic-influence", no: "04",
-    title: "Phân tích chiến lược & ảnh hưởng",
-    purpose: "Hiểu cấu trúc quan hệ, quyền lực và phụ thuộc trước khi lựa chọn cách tác động. Phân biệt ảnh hưởng có trách nhiệm với thao túng.",
-    outcome: "Lập bản đồ bên liên quan, phân tích tương tác chiến lược và thiết kế thông điệp có định khung phù hợp với lợi ích thực tế.",
-    assessment: "Hoàn thiện bản đồ bên liên quan, phân tích tình huống nhiều bên và viết hai cách định khung thông điệp minh bạch.",
-    lessons: ["power-mapping","game-theory","influence","framing"],
-    units: [
-      {title:"A. Cấu trúc quan hệ & phụ thuộc",lessons:["power-mapping","game-theory"]},
-      {title:"B. Ảnh hưởng & định khung thông điệp",lessons:["influence","framing"]}
-    ]
-  },
-  {
-    id: "negotiation", no: "05",
-    title: "Đàm phán & bảo vệ lợi ích",
-    purpose: "Chuẩn bị trước khi thương lượng, xác định phương án thay thế và tiêu chí đánh giá; sau đó mới sử dụng chiến thuật trao đổi và phòng vệ trước áp lực.",
-    outcome: "Xây dựng kế hoạch đàm phán có mục tiêu, điểm dừng, BATNA, vùng thỏa thuận giả định, tiêu chí khách quan và phương án nhượng bộ.",
-    assessment: "Nộp kế hoạch đàm phán gồm mục tiêu, giới hạn, BATNA, ZOPA giả định, tiêu chí độc lập, gói đề nghị và phương án ứng phó áp lực.",
-    lessons: ["nego-prep","batna-zopa","objective-criteria","anchoring","conditional-concessions","meso","hardball-defense"],
-    units: [
-      {title:"A. Chuẩn bị & tiêu chí thương lượng",lessons:["nego-prep","batna-zopa","objective-criteria"]},
-      {title:"B. Thiết kế đề nghị & trao đổi điều kiện",lessons:["anchoring","conditional-concessions","meso"]},
-      {title:"C. Nhận diện & phòng vệ trước áp lực",lessons:["hardball-defense"]}
-    ]
-  },
-  {
-    id: "human-security", no: "06",
-    title: "An ninh con người & phòng vệ",
-    purpose: "Nhận diện rủi ro nhắm vào con người, thông tin và quyền truy cập; biết dừng, xác minh độc lập, bảo vệ dấu chân số và ứng phó khi có sự cố.",
-    outcome: "Lập mô hình đe dọa cơ bản, phát hiện hành vi khơi gợi thông tin, xác minh yêu cầu và giảm thiệt hại khi có sự cố.",
-    assessment: "Hoàn thành mô hình đe dọa phòng vệ và quy trình xử lý tình huống giả lập từ nhận diện đến khôi phục.",
-    lessons: ["social-engineering","elicitation","verification","osint","incident-response"],
-    units: [
-      {title:"A. Nhận diện rủi ro từ tương tác",lessons:["social-engineering","elicitation"]},
-      {title:"B. Xác minh & bảo vệ dấu chân số",lessons:["verification","osint"]},
-      {title:"C. Ứng phó & khôi phục",lessons:["incident-response"]}
+    id:"human-security", no:"01",
+    title:"Phòng vệ trước giả mạo đối tác trong thanh toán",
+    purpose:"Tập trung vào một rủi ro có thật trong giao dịch doanh nghiệp: kẻ gian giả danh nhà cung cấp hoặc chiếm quyền tài khoản đối tác để yêu cầu đổi tài khoản thụ hưởng. Nghiên cứu toàn bộ chuỗi từ thu thập thông tin, gây áp lực, xác minh đến ứng phó.",
+    outcome:"Có thể tạm giữ một yêu cầu bất thường, xác minh qua kênh độc lập, phân tách quyền thanh toán và xử lý có tổ chức khi xảy ra sự cố.",
+    assessment:"Hoàn thành hồ sơ xử lý một yêu cầu đổi tài khoản: mô hình đe dọa, biên bản xác minh, quy trình phê duyệt kép, bộ chứng cứ và kế hoạch ứng phó.",
+    lessons:["social-engineering","verification","elicitation","osint","incident-response"],
+    units:[
+      {title:"01. Hiểu thủ đoạn và các điểm bị khai thác",lessons:["social-engineering","elicitation","osint"]},
+      {title:"02. Xác minh và kiểm soát lệnh thanh toán",lessons:["verification"]},
+      {title:"03. Ngăn thiệt hại và khôi phục",lessons:["incident-response"]}
     ]
   }
 ];
 const SPECIALIZATION_TRACKS = [
   {
-    id:"commercial", no:"A", title:"Ứng dụng thương mại",
-    purpose:"Áp dụng khám phá nhu cầu, bán hàng tư vấn, xử lý phản đối và định vị vào sản phẩm hoặc dịch vụ thật.",
-    entry:"Nên hoàn thành giai đoạn 03 (Giao tiếp & tương tác) và giai đoạn 05 (Đàm phán & bảo vệ lợi ích).",
-    outcome:"Tạo hồ sơ nhu cầu, cuộc tư vấn có cấu trúc và định vị giá trị dựa trên bằng chứng.",
-    assessment:"Một báo cáo khám phá khách hàng và bản định vị sản phẩm hoặc dịch vụ.",
-    lessons:["customer-discovery","spin-selling","objection-handling","positioning"]
-  },
-  {
-    id:"mentalism", no:"B", title:"Nghệ thuật trình diễn (Mentalism)",
-    purpose:"Nghiên cứu kỹ thuật biểu diễn tạo ấn tượng đọc suy nghĩ và cơ chế nhận thức đằng sau chúng; không xem đây là khoa học đọc vị.",
-    entry:"Nên hoàn thành giai đoạn 01 và 03; cần hiểu hiệu ứng Barnum, thiên kiến nhận thức và lắng nghe chủ động.",
-    outcome:"Phân tích được kỹ thuật đọc nguội, ghi nhận cả dự đoán đúng và sai, đồng thời xây dựng tiết mục có sự đồng thuận.",
-    assessment:"Bản phân tích một màn trình diễn hoặc kịch bản ngắn có quy tắc đồng thuận rõ ràng.",
-    lessons:["cold-reading","mentalism"]
+    id:"commercial", no:"01",
+    title:"Phòng vệ trước giả mạo nhà cung cấp và đổi tài khoản thanh toán",
+    purpose:"Một chuyên đề duy nhất, đi từ cơ chế tấn công đến quy trình kiểm soát có thể áp dụng cho cửa hàng, doanh nghiệp nhỏ, bộ phận kế toán, mua hàng và vận tải.",
+    entry:"Không yêu cầu nền tảng an ninh mạng. Cần một quy trình thanh toán hoặc một chuỗi giao dịch mẫu để thực hành.",
+    outcome:"Thiết kế được quy trình xác minh thay đổi người thụ hưởng, phê duyệt tách biệt và ứng phó khi phát hiện chuyển khoản bất thường.",
+    assessment:"Nộp bộ hồ sơ gồm sơ đồ luồng thanh toán, kịch bản xác minh, bảng phân quyền và kế hoạch ứng phó sự cố.",
+    lessons:["social-engineering","verification","elicitation","osint","incident-response"]
   }
 ];
-try { state.bookmarks = new Set(JSON.parse(localStorage.getItem('reborn-bookmarks') || '[]')); } catch (_) {}
-
 const STAGE_VISUALS = {
   foundations: { url:"https://images.pexels.com/photos/10141014/pexels-photo-10141014.jpeg?cs=srgb&dl=pexels-cottonbro-10141014.jpg&fm=jpg", alt:"Chân dung nghiêng trong ánh sáng tương phản" },
   "people-observation": { url:"https://images.pexels.com/photos/32731969/pexels-photo-32731969/free-photo-of-close-up-portrait-of-a-focused-eye.jpeg?auto=compress&dpr=1&h=750&w=1260", alt:"Cận cảnh mắt người trong ánh sáng tự nhiên" },
@@ -136,7 +66,7 @@ function renderLearningSystem() {
       '<div class="curriculum-lesson-main"><div class="curriculum-lesson-title"><b>' + esc(skill.title) + '</b><span class="skill-level">' + esc(skill.level) + '</span></div>' +
       '<p>' + esc(skill.definition || skill.summary) + '</p>' +
       (prereq.length ? '<small>NÊN NẮM TRƯỚC: ' + esc(prereq.join(' · ')) + '</small>' : '<small>KHÔNG CẦN KIẾN THỨC TIÊN QUYẾT</small>') +
-      '</div><button type="button" class="lesson-open" data-open-lesson="' + esc(id) + '">Mở bài <span>↗</span></button></li>';
+      '</div><button type="button" class="lesson-open" data-open-lesson="' + esc(id) + '">Mở nội dung <span>↗</span></button></li>';
   };
   if ($('#domainGrid')) {
     $('#domainGrid').innerHTML = LEARNING_STAGES.map((stage,stageIndex) => {
@@ -159,12 +89,12 @@ function renderLearningSystem() {
 
   if ($('#trackGrid')) {
     $('#trackGrid').innerHTML = SPECIALIZATION_TRACKS.map(track =>
-      '<article class="specialization-track"><div class="track-image"><img src="' + esc((TRACK_VISUALS[track.id] || {}).url || "") + '" alt="' + esc((TRACK_VISUALS[track.id] || {}).alt || "") + '" loading="lazy" decoding="async"><span>REBORN / SPECIAL STUDY</span></div><div class="track-top"><span>CHUYÊN ĐỀ TỰ CHỌN / NHÁNH ' + esc(track.no) + '</span><span>' + track.lessons.length + ' BÀI</span></div>' +
+      '<article class="specialization-track"><div class="track-image"><img src="' + esc((TRACK_VISUALS[track.id] || {}).url || "") + '" alt="' + esc((TRACK_VISUALS[track.id] || {}).alt || "") + '" loading="lazy" decoding="async"><span>HỒ SƠ NGHIÊN CỨU</span></div><div class="track-top"><span>CHUYÊN ĐỀ TRỌNG TÂM / PHẦN ' + esc(track.no) + '</span><span>' + track.lessons.length + ' BÀI</span></div>' +
       '<h3>' + esc(track.title) + '</h3><p class="track-purpose">' + esc(track.purpose) + '</p>' +
       '<div class="track-entry"><small>KIẾN THỨC ĐẦU VÀO</small><p>' + esc(track.entry) + '</p></div>' +
       '<ol class="track-lessons">' + track.lessons.map((id,i) => {
         const skill=state.skills.find(item=>item.id===id);
-        return skill ? '<li><span>' + String(i+1).padStart(2,'0') + '</span><div><b>' + esc(skill.title) + '</b><small>' + esc(skill.definition || skill.summary) + '</small></div><button type="button" data-open-lesson="' + esc(id) + '">Mở bài ↗</button></li>' : '';
+        return skill ? '<li><span>' + String(i+1).padStart(2,'0') + '</span><div><b>' + esc(skill.title) + '</b><small>' + esc(skill.definition || skill.summary) + '</small></div><button type="button" data-open-lesson="' + esc(id) + '">Mở nội dung ↗</button></li>' : '';
       }).join('') + '</ol>' +
       '<div class="track-assessment"><small>ĐẦU RA CUỐI CHUYÊN ĐỀ</small><p>' + esc(track.assessment) + '</p></div></article>'
     ).join('');
@@ -215,14 +145,14 @@ function skillCard(skill) {
     '<div class="exercise-step"><b>2. Yêu cầu thực hiện</b><p>'+esc(ex.instructions||'')+'</p></div>'+
     '<div class="exercise-output"><small>ĐẦU RA CẦN CÓ</small><p>'+esc(ex.deliverable||'')+'</p></div>'+
     '<div class="exercise-check"><small>TIÊU CHÍ HOÀN THÀNH</small><p>'+esc(ex.successCriteria||'')+'</p></div></div>';
-  const track=skill.domainKind==='core'?'Chuyên ngành cốt lõi':'Chuyên đề tự chọn';
+  const track=skill.domainKind==='core'?'Nội dung cốt lõi':'Chuyên đề trọng tâm';
   return '<article class="skill-card" id="skill-'+esc(skill.id)+'">'+
     '<div class="skill-head"><div class="skill-overline"><span class="skill-domain">'+esc(skill.domain)+'</span><span class="skill-level">'+esc(skill.level)+'</span></div>'+
     '<h3>'+esc(skill.title)+'</h3><div class="definition-label">ĐỊNH NGHĨA</div><p class="summary">'+esc(skill.definition||skill.summary)+'</p>'+
     '<div class="skill-quick-meta"><span>'+esc(skill.subdomain||'')+'</span><span>THỜI LƯỢNG '+esc(ex.estimatedMinutes||15)+' PHÚT</span></div></div>'+
     '<div class="skill-foot"><small>BÀI HỌC REBORN</small><div>'+
     '<button class="bookmark '+(saved?'saved':'')+'" data-bookmark="'+esc(skill.id)+'" aria-label="Lưu bài học">'+(saved?'★':'☆')+'</button>'+
-    '<button class="expand" data-expand="'+esc(skill.id)+'">Xem nội dung & bài tập ↓</button></div></div>'+
+    '<button class="expand" data-expand="'+esc(skill.id)+'">Mở phân tích & bài tập ↓</button></div></div>'+
     '<div class="skill-detail" id="detail-'+esc(skill.id)+'" hidden>'+
     '<div class="lesson-section"><small class="lesson-kicker">01 / TÌNH HUỐNG SỬ DỤNG</small><h4>Trường hợp nên sử dụng</h4><ul>'+cases+'</ul></div>'+
     practice+
@@ -257,7 +187,7 @@ function renderSkills() {
     const detail = $('#detail-' + button.dataset.expand);
     const open = detail.hidden;
     detail.hidden = !open;
-    button.textContent = open ? 'Thu gọn ↑' : 'Xem nội dung & bài tập ↓';
+    button.textContent = open ? 'Thu gọn ↑' : 'Mở phân tích & bài tập ↓';
   }));
   $$('[data-bookmark]').forEach(button => button.addEventListener('click', () => {
     const id = button.dataset.bookmark;
@@ -344,7 +274,7 @@ function initNotes() {
 function initMotion() {
   const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (reduced) return;
-  const targets = document.querySelectorAll('.editorial-hero,.route-heading,.route-card,.section-heading,.curriculum-stage,.specialization-track,.skill-card,.scenario-picker,.scenario-result,.notebook,.source-grid article,.framework-step,.playbook-grid article');
+  const targets = document.querySelectorAll('.editorial-hero,.route-heading,.route-card,.section-heading,.curriculum-stage,.specialization-track,.skill-card,.scenario-picker,.scenario-result,.notebook,.source-grid article,.framework-step,.playbook-grid article,.dossier-section,.dossier-card,.dossier-step,.dossier-source,.payment-case-card');
   document.documentElement.classList.add('motion-ready');
   targets.forEach((item,index) => { item.classList.add('motion-item'); item.style.setProperty('--motion-delay', Math.min(index % 6,5) * 55 + 'ms'); });
   if (!('IntersectionObserver' in window)) { targets.forEach(item => item.classList.add('is-visible')); return; }
