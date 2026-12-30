@@ -536,7 +536,7 @@ body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:
 .editorial-hero .button-ghost:hover{border-color:var(--red);color:var(--red)}
 .editorial-hero .hero-footnote{display:flex;align-items:center;gap:12px;margin-top:34px;color:#62594f;font:800 8px var(--sans);letter-spacing:.16em}
 .editorial-hero .hero-footnote i{width:22px;height:1px;background:var(--line-dark)}
-.editorial-hero .intel-panel{position:relative;isolation:isolate;overflow:hidden;min-height:365px;padding:21px 23px;border:0;border-radius:0;background:var(--paper-2) url('assets/reborn-editorial-hero.webp') center/cover no-repeat;box-shadow:none}
+.editorial-hero .intel-panel{position:relative;isolation:isolate;overflow:hidden;min-height:365px;padding:21px 23px;border:0;border-radius:0;background:var(--paper-2);box-shadow:none}
 .editorial-hero .intel-panel:before{content:"";position:absolute;z-index:-1;inset:0;background:rgba(244,239,230,.42)}
 .editorial-hero .panel-topline{display:flex;justify-content:space-between;gap:14px;padding-bottom:9px;border-bottom:1px solid rgba(60,45,32,.25);color:#3c332a;font:800 8px var(--sans);letter-spacing:.12em}
 .editorial-hero .panel-status{color:var(--red)}
@@ -739,7 +739,7 @@ body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:
 .editorial-collage .collage-index b{color:#211b16;font:400 21px/1.04 var(--display)}
 .editorial-collage .collage-index small{color:#75695d;font:800 7px var(--sans);letter-spacing:.09em}
 .editorial-collage .collage-vertical-note{position:absolute;z-index:4;right:1%;bottom:3%;writing-mode:vertical-rl;color:#5b5045;font:800 7px var(--sans);letter-spacing:.17em}
-.editorial-hero .intel-panel{display:none}
+.editorial-hero .intel-panel{display:none;background-image:none}
 .editorial-hero .hero-metrics{margin-top:24px}
 .curriculum-stage>summary{grid-template-columns:58px 37px minmax(0,1fr) 24px;gap:11px}
 .stage-visual{display:block;width:58px;height:54px;overflow:hidden;border:1px solid var(--line);background:#e4dbcf}
