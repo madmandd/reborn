@@ -114,16 +114,16 @@ const SPECIALIZATION_TRACKS = [
 try { state.bookmarks = new Set(JSON.parse(localStorage.getItem('reborn-bookmarks') || '[]')); } catch (_) {}
 
 const STAGE_VISUALS = {
-  foundations: { url:"https://images.pexels.com/photos/10141014/pexels-photo-10141014.jpeg?auto=compress&cs=tinysrgb&w=700", alt:"Chân dung nghiêng trong ánh sáng tương phản" },
-  "people-observation": { url:"https://images.pexels.com/photos/32731969/pexels-photo-32731969.jpeg?auto=compress&cs=tinysrgb&w=700", alt:"Cận cảnh mắt người trong ánh sáng tự nhiên" },
-  communication: { url:"https://images.pexels.com/photos/4262001/pexels-photo-4262001.jpeg?auto=compress&cs=tinysrgb&w=700", alt:"Hai người đang trao đổi trực tiếp" },
-  "strategic-influence": { url:"https://images.pexels.com/photos/36973940/pexels-photo-36973940.jpeg?auto=compress&cs=tinysrgb&w=700", alt:"Quân cờ trên bàn cờ, hình ảnh ẩn dụ cho chiến lược" },
-  negotiation: { url:"https://images.pexels.com/photos/7693144/pexels-photo-7693144.jpeg?auto=compress&cs=tinysrgb&w=700", alt:"Bắt tay trên bàn tài liệu thương lượng" },
-  "human-security": { url:"https://images.pexels.com/photos/4973899/pexels-photo-4973899.jpeg?auto=compress&cs=tinysrgb&w=700", alt:"Máy tính hiển thị biểu tượng khóa bảo mật" }
+  foundations: { url:"https://images.pexels.com/photos/10141014/pexels-photo-10141014.jpeg?cs=srgb&dl=pexels-cottonbro-10141014.jpg&fm=jpg", alt:"Chân dung nghiêng trong ánh sáng tương phản" },
+  "people-observation": { url:"https://images.pexels.com/photos/32731969/pexels-photo-32731969/free-photo-of-close-up-portrait-of-a-focused-eye.jpeg?auto=compress&dpr=1&h=750&w=1260", alt:"Cận cảnh mắt người trong ánh sáng tự nhiên" },
+  communication: { url:"https://images.pexels.com/photos/4262001/pexels-photo-4262001.jpeg?auto=compress&dpr=1&h=750&w=1260", alt:"Hai người đang trao đổi trực tiếp" },
+  "strategic-influence": { url:"https://images.pexels.com/photos/36973940/pexels-photo-36973940/free-photo-of-strategic-chess-pieces-on-a-board.jpeg?auto=compress&dpr=1&h=750&w=1260", alt:"Quân cờ trên bàn cờ, hình ảnh ẩn dụ cho chiến lược" },
+  negotiation: { url:"https://images.pexels.com/photos/7693144/pexels-photo-7693144.jpeg?auto=compress&dpr=1&h=750&w=1260", alt:"Bắt tay trên bàn tài liệu thương lượng" },
+  "human-security": { url:"https://images.pexels.com/photos/4973899/pexels-photo-4973899.jpeg?auto=compress&dpr=1&h=750&w=1260", alt:"Máy tính hiển thị biểu tượng khóa bảo mật" }
 };
 const TRACK_VISUALS = {
-  commercial: { url:"https://images.pexels.com/photos/23496866/pexels-photo-23496866.jpeg?auto=compress&cs=tinysrgb&w=1200", alt:"Hai doanh nhân trao đổi tại bàn làm việc" },
-  mentalism: { url:"https://images.pexels.com/photos/6254939/pexels-photo-6254939.jpeg?auto=compress&cs=tinysrgb&w=1200", alt:"Nghệ sĩ biểu diễn tiết mục ảo thuật bài tây cận cảnh" }
+  commercial: { url:"https://images.pexels.com/photos/23496866/pexels-photo-23496866/free-photo-of-two-men-talking.jpeg?auto=compress&cs=tinysrgb&dpr=1&h=750&w=1260", alt:"Hai doanh nhân trao đổi tại bàn làm việc" },
+  mentalism: { url:"https://images.pexels.com/photos/6254939/pexels-photo-6254939.jpeg?auto=compress&cs=tinysrgb&dpr=1&h=750&w=1260", alt:"Nghệ sĩ biểu diễn tiết mục ảo thuật bài tây cận cảnh" }
 };
 
 function renderLearningSystem() {
