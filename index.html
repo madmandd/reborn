@@ -11,56 +11,60 @@
 <title>REBORN — Cẩm nang trí tuệ ứng dụng</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=reborn-2.4.0">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css">
+<link rel="stylesheet" href="css/styles.css?v=reborn-3.0.0">
 </head>
 <body>
-<header class="topbar">
+<header class="topbar editorial-topbar">
   <div class="wrap navrow">
-    <a class="brand" href="#top" aria-label="REBORN trang chủ">
-      <span class="brandmark">R<span>/</span></span>
-      <span class="brand-name">REBORN<small>TRÍ TUỆ ỨNG DỤNG</small></span>
+    <a class="brand editorial-brand" href="#top" aria-label="REBORN trang chủ">
+      <span class="brand-word">REBORN</span><span class="brand-slash">/</span>
+      <span class="brand-tag">HỌC · QUAN SÁT · PHÂN TÍCH · ỨNG DỤNG</span>
     </a>
     <nav class="main-nav" aria-label="Điều hướng chính">
-      <a href="#map">Sơ đồ tri thức</a>
-      <a href="#domains">Lộ trình chính</a>
-      <a href="#skills">Thư viện bài học</a>
+      <a href="#domains">Lộ trình học</a>
       <a href="#specializations">Chuyên đề tự chọn</a>
-      <a href="#playbooks">Thực hành tình huống</a>
+      <a href="#skills">Thư viện bài học</a>
+      <a href="#playbooks">Thực hành</a>
+      <a href="#fieldbook">Nhật ký</a>
     </nav>
-    <a class="nav-cta" href="#domains">Bắt đầu học <span>↗</span></a>
+    <div class="nav-tools">
+      <a class="nav-icon" href="#skills" aria-label="Tìm bài học"><i class="ph ph-magnifying-glass"></i></a>
+      <button class="nav-saved" id="savedOnly" type="button">Bài đã lưu ☆</button>
+    </div>
   </div>
 </header>
 
-<section class="hero" id="top">
+<section class="hero editorial-hero" id="top">
   <div class="hero-gridlines" aria-hidden="true"></div>
   <div class="wrap hero-layout">
     <div class="hero-copy">
-      <div class="eyebrow"><span class="live-dot"></span> TRÍ TUỆ CON NGƯỜI ỨNG DỤNG / CẨM NANG THỰC HÀNH 02.0</div>
-      <h1>Hiểu con người.<br><em>Phân tích tình thế.</em><br>Giữ quyền chủ động.</h1>
-      <p class="hero-lead">Một hệ thống tri thức ứng dụng về hành vi con người, giao tiếp chiến lược, đàm phán và an ninh cá nhân. Học cách quan sát, phân tích bằng chứng và lựa chọn hành động có chủ đích.</p>
+      <div class="eyebrow"><span class="live-dot"></span> CẨM NANG HỌC TẬP VỀ CON NGƯỜI VÀ TÌNH THẾ</div>
+      <h1>Hiểu con người.<br>Phân tích tình thế.<br><em>Giữ quyền chủ động.</em></h1>
+      <p class="hero-lead">Học và thực hành về tâm lý học hành vi, quan sát con người, giao tiếp chiến lược, đàm phán và phòng vệ an ninh cá nhân.</p>
       <div class="hero-actions">
-        <a class="button button-primary" href="#domains">Xem lộ trình học <span>↘</span></a>
-        <a class="button button-ghost" href="#skills">Tra cứu bài học <span>↗</span></a>
+        <a class="button button-primary" href="#domains">Bắt đầu học lộ trình <i class="ph ph-arrow-right"></i></a>
+        <a class="button button-ghost" href="#skills"><i class="ph ph-book-open"></i> Xem thư viện bài học</a>
       </div>
       <div class="hero-footnote"><span>QUAN SÁT</span><i></i><span>DIỄN GIẢI</span><i></i><span>KIỂM CHỨNG</span><i></i><span>HÀNH ĐỘNG</span></div>
     </div>
-    <aside class="intel-panel">
-      <div class="panel-topline"><span>TÌNH HUỐNG THỰC TẾ / 001</span><span class="panel-status">SƠ ĐỒ VẬN DỤNG</span></div>
+    <aside class="intel-panel editorial-art">
+      <div class="panel-topline"><span>TÌNH HUỐNG THỰC TẾ / 001</span><span class="panel-status">REBORN FIELD GUIDE</span></div>
       <div class="panel-heading">
         <div><small>HỖ TRỢ QUYẾT ĐỊNH</small><h2>Bắt đầu từ<br>tình huống.</h2></div>
         <div class="panel-mark">R<span>/</span></div>
       </div>
-      <p class="panel-copy">Chọn vấn đề thực tế. REBORN kết nối tình huống với các công cụ phù hợp thay vì khuyến khích dùng kỹ thuật một cách máy móc.</p>
+      <p class="panel-copy">Chọn vấn đề thực tế. Kết nối tình huống với công cụ phù hợp thay vì dùng kỹ thuật một cách máy móc.</p>
       <div id="scenarioQuick" class="quick-list"><p class="loading">Đang tải tình huống…</p></div>
-      <div class="panel-bottom"><span>BỐI CẢNH → KỸ NĂNG → HÀNH ĐỘNG</span><span>RB / 02</span></div>
+      <div class="panel-bottom"><span>BỐI CẢNH → KỸ NĂNG → HÀNH ĐỘNG</span><span>RB / 03</span></div>
     </aside>
   </div>
-  <div class="wrap hero-metrics">
+  <div class="wrap hero-metrics editorial-metrics">
     <div><strong>06</strong><span>GIAI ĐOẠN CỐT LÕI</span></div>
     <div><strong>30</strong><span>BÀI HỌC CỐT LÕI</span></div>
-    <div><strong>08</strong><span>TÌNH HUỐNG THỰC HÀNH</span></div>
     <div><strong>02</strong><span>CHUYÊN ĐỀ TỰ CHỌN</span></div>
+    <div><strong>08</strong><span>TÌNH HUỐNG THỰC HÀNH</span></div>
   </div>
 </section>
 
@@ -99,6 +103,28 @@
   </aside>
 
   <main id="manual">
+    <section class="section" id="domains">
+      <div class="section-heading">
+        <div><p class="eyebrow section-index">02 / LỘ TRÌNH HỌC</p><h2>Đi theo lộ trình.<br><em>Không phải chọn ngẫu nhiên.</em></h2></div>
+        <p class="section-intro">Lộ trình chính gồm sáu giai đoạn, đi từ nền tảng nhận thức đến quan sát, giao tiếp, phân tích chiến lược, đàm phán và phòng vệ. Học theo thứ tự; mỗi giai đoạn có bài học và checkpoint riêng.</p>
+      </div>
+      <div class="curriculum-overview">
+        <div><small>LỘ TRÌNH CỐT LÕI</small><strong>06 giai đoạn</strong><span>30 bài học cốt lõi</span></div>
+        <p><b>Cách học:</b> bắt đầu từ giai đoạn 01. Trong mỗi giai đoạn, học theo từng cụm chủ đề và hoàn thành bài kiểm tra cuối giai đoạn trước khi chuyển tiếp. Thư viện chỉ dùng để tra cứu nhanh, không thay thế lộ trình.</p>
+      </div>
+      <div class="curriculum-layout">
+  <div class="curriculum-path" id="domainGrid"></div>
+  <aside class="next-lesson">
+    <p class="section-kicker">BÀI HỌC ĐỀ XUẤT</p>
+    <img src="assets/reborn-editorial-hero.webp" alt="Ảnh ghép tượng cổ điển và dòng người trong thành phố">
+    <span class="lesson-ribbon">BÀI 01 · GIAI ĐOẠN 01</span>
+    <h3>Thiên kiến nhận thức</h3>
+    <p>Vì sao chúng ta thường nhìn sai, nhớ sai và đưa ra quyết định thiếu khách quan?</p>
+    <button class="button button-primary feature-action" type="button" data-open-lesson="cognitive-bias">Bắt đầu học <i class="ph ph-arrow-right"></i></button>
+    <small class="feature-time">THỜI LƯỢNG DỰ KIẾN · 15 PHÚT</small>
+  </aside>
+</div>
+    </section>
     <section class="section" id="map">
       <div class="section-heading">
         <div><p class="eyebrow section-index">01 / SƠ ĐỒ TRI THỨC</p><h2>Từ tín hiệu<br>đến <em>hành động có chiến lược.</em></h2></div>
@@ -119,17 +145,6 @@
       </div>
     </section>
 
-    <section class="section" id="domains">
-      <div class="section-heading">
-        <div><p class="eyebrow section-index">02 / LỘ TRÌNH HỌC</p><h2>Đi theo lộ trình.<br><em>Không phải chọn ngẫu nhiên.</em></h2></div>
-        <p class="section-intro">Lộ trình chính gồm sáu giai đoạn, đi từ nền tảng nhận thức đến quan sát, giao tiếp, phân tích chiến lược, đàm phán và phòng vệ. Học theo thứ tự; mỗi giai đoạn có bài học và checkpoint riêng.</p>
-      </div>
-      <div class="curriculum-overview">
-        <div><small>LỘ TRÌNH CỐT LÕI</small><strong>06 giai đoạn</strong><span>30 bài học cốt lõi</span></div>
-        <p><b>Cách học:</b> bắt đầu từ giai đoạn 01. Trong mỗi giai đoạn, học theo từng cụm chủ đề và hoàn thành bài kiểm tra cuối giai đoạn trước khi chuyển tiếp. Thư viện chỉ dùng để tra cứu nhanh, không thay thế lộ trình.</p>
-      </div>
-      <div class="curriculum-path" id="domainGrid"></div>
-    </section>
     <section class="section specialization-section" id="specializations">
       <div class="section-heading">
         <div><p class="eyebrow section-index">03 / CHUYÊN ĐỀ TỰ CHỌN</p><h2>Chuyên sâu<br><em>sau nền tảng.</em></h2></div>
@@ -246,6 +261,6 @@
 </footer>
 
 <div id="loading" class="wrap loading">Đang tải nội dung REBORN…</div>
-<script src="js/app.js?v=reborn-2.4.0" defer></script>
+<script src="js/app.js?v=reborn-3.0.0" defer></script>
 </body>
 </html>
