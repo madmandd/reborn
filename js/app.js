@@ -138,35 +138,44 @@ function renderLearningSystem() {
       (prereq.length ? '<small>NÊN NẮM TRƯỚC: ' + esc(prereq.join(' · ')) + '</small>' : '<small>KHÔNG CẦN KIẾN THỨC TIÊN QUYẾT</small>') +
       '</div><button type="button" class="lesson-open" data-open-lesson="' + esc(id) + '">Mở bài <span>↗</span></button></li>';
   };
-  $('#domainGrid').innerHTML = LEARNING_STAGES.map((stage,stageIndex) => {
-    const units = stage.units || [{title:"Nội dung giai đoạn",lessons:stage.lessons}];
-    const unitMarkup = units.map(unit =>
-      '<section class="curriculum-unit"><h4 class="curriculum-unit-title">' + esc(unit.title) + '</h4>' +
-      '<ol class="curriculum-lesson-list">' +
-      unit.lessons.map(id => lessonRow(id,stage.lessons.indexOf(id))).join('') +
-      '</ol></section>'
-    ).join('');
-    return '<details class="curriculum-stage" ' + (stageIndex===0?'open':'') + '>' +
-      '<summary><span class="stage-visual"><img src="' + esc((STAGE_VISUALS[stage.id] || {}).url || "") + '" alt="' + esc((STAGE_VISUALS[stage.id] || {}).alt || "") + '" loading="lazy" decoding="async"></span><span class="stage-index">' + esc(stage.no) + '</span><span class="stage-heading"><small>GIAI ĐOẠN ' + esc(stage.no) + ' · ' + stage.lessons.length + ' BÀI HỌC</small><b>' + esc(stage.title) + '</b><em>' + esc(stage.outcome) + '</em></span><span class="stage-chevron">+</span></summary>' +
-      '<div class="stage-body"><div class="stage-purpose"><small>MỤC TIÊU GIAI ĐOẠN</small><p>' + esc(stage.purpose) + '</p></div>' +
-      unitMarkup +
-      '<div class="stage-assessment"><small>ĐIỂM KIỂM TRA CUỐI GIAI ĐOẠN</small><p>' + esc(stage.assessment) + '</p></div></div></details>';
-  }).join('');
+  if ($('#domainGrid')) {
+    $('#domainGrid').innerHTML = LEARNING_STAGES.map((stage,stageIndex) => {
+      const units = stage.units || [{title:"Nội dung giai đoạn",lessons:stage.lessons}];
+      const unitMarkup = units.map(unit =>
+        '<section class="curriculum-unit"><h4 class="curriculum-unit-title">' + esc(unit.title) + '</h4>' +
+        '<ol class="curriculum-lesson-list">' +
+        unit.lessons.map(id => lessonRow(id,stage.lessons.indexOf(id))).join('') +
+        '</ol></section>'
+      ).join('');
+      return '<details class="curriculum-stage" ' + (stageIndex===0?'open':'') + '>' +
+        '<summary><span class="stage-visual"><img src="' + esc((STAGE_VISUALS[stage.id] || {}).url || "") + '" alt="' + esc((STAGE_VISUALS[stage.id] || {}).alt || "") + '" loading="lazy" decoding="async"></span><span class="stage-index">' + esc(stage.no) + '</span><span class="stage-heading"><small>GIAI ĐOẠN ' + esc(stage.no) + ' · ' + stage.lessons.length + ' BÀI HỌC</small><b>' + esc(stage.title) + '</b><em>' + esc(stage.outcome) + '</em></span><span class="stage-chevron">+</span></summary>' +
+        '<div class="stage-body"><div class="stage-purpose"><small>MỤC TIÊU GIAI ĐOẠN</small><p>' + esc(stage.purpose) + '</p></div>' +
+        unitMarkup +
+        '<div class="stage-assessment"><small>ĐIỂM KIỂM TRA CUỐI GIAI ĐOẠN</small><p>' + esc(stage.assessment) + '</p></div></div></details>';
+    }).join('');
+  
+  
+  }
 
-  $('#trackGrid').innerHTML = SPECIALIZATION_TRACKS.map(track =>
-    '<article class="specialization-track"><div class="track-image"><img src="' + esc((TRACK_VISUALS[track.id] || {}).url || "") + '" alt="' + esc((TRACK_VISUALS[track.id] || {}).alt || "") + '" loading="lazy" decoding="async"><span>REBORN / SPECIAL STUDY</span></div><div class="track-top"><span>CHUYÊN ĐỀ TỰ CHỌN / NHÁNH ' + esc(track.no) + '</span><span>' + track.lessons.length + ' BÀI</span></div>' +
-    '<h3>' + esc(track.title) + '</h3><p class="track-purpose">' + esc(track.purpose) + '</p>' +
-    '<div class="track-entry"><small>KIẾN THỨC ĐẦU VÀO</small><p>' + esc(track.entry) + '</p></div>' +
-    '<ol class="track-lessons">' + track.lessons.map((id,i) => {
-      const skill=state.skills.find(item=>item.id===id);
-      return skill ? '<li><span>' + String(i+1).padStart(2,'0') + '</span><div><b>' + esc(skill.title) + '</b><small>' + esc(skill.definition || skill.summary) + '</small></div><button type="button" data-open-lesson="' + esc(id) + '">Mở bài ↗</button></li>' : '';
-    }).join('') + '</ol>' +
-    '<div class="track-assessment"><small>ĐẦU RA CUỐI CHUYÊN ĐỀ</small><p>' + esc(track.assessment) + '</p></div></article>'
-  ).join('');
+  if ($('#trackGrid')) {
+    $('#trackGrid').innerHTML = SPECIALIZATION_TRACKS.map(track =>
+      '<article class="specialization-track"><div class="track-image"><img src="' + esc((TRACK_VISUALS[track.id] || {}).url || "") + '" alt="' + esc((TRACK_VISUALS[track.id] || {}).alt || "") + '" loading="lazy" decoding="async"><span>REBORN / SPECIAL STUDY</span></div><div class="track-top"><span>CHUYÊN ĐỀ TỰ CHỌN / NHÁNH ' + esc(track.no) + '</span><span>' + track.lessons.length + ' BÀI</span></div>' +
+      '<h3>' + esc(track.title) + '</h3><p class="track-purpose">' + esc(track.purpose) + '</p>' +
+      '<div class="track-entry"><small>KIẾN THỨC ĐẦU VÀO</small><p>' + esc(track.entry) + '</p></div>' +
+      '<ol class="track-lessons">' + track.lessons.map((id,i) => {
+        const skill=state.skills.find(item=>item.id===id);
+        return skill ? '<li><span>' + String(i+1).padStart(2,'0') + '</span><div><b>' + esc(skill.title) + '</b><small>' + esc(skill.definition || skill.summary) + '</small></div><button type="button" data-open-lesson="' + esc(id) + '">Mở bài ↗</button></li>' : '';
+      }).join('') + '</ol>' +
+      '<div class="track-assessment"><small>ĐẦU RA CUỐI CHUYÊN ĐỀ</small><p>' + esc(track.assessment) + '</p></div></article>'
+    ).join('');
+  
+  
+  }
 
   $$('[data-open-lesson]').forEach(button => button.addEventListener('click', () => openLesson(button.dataset.openLesson)));
 }
 function renderFilters() {
+  if (!$('#filters')) return;
   const ordered = [
     'Tất cả',
     'Khoa học hành vi',
@@ -225,7 +234,8 @@ function skillCard(skill) {
     '<div class="lesson-section"><small class="lesson-kicker">08 / NGUỒN TRI THỨC</small><h4>Nền tảng và loại bằng chứng</h4><p>'+esc(skillTypeLabels[skill.skillType]||skill.skillType||'Chưa phân loại')+' · '+esc(skill.evidenceLabel||'Chưa được đánh giá')+'</p><p><b>Kiến thức liên quan:</b> '+(related||'Chưa có liên kết chéo.')+'</p><div class="skill-sources"><a href="'+esc(skill.source)+'" target="_blank" rel="noopener">Mở nguồn tham khảo ↗</a></div></div></div></article>';
 }
 function renderSkills() {
-  const query = state.query.toLocaleLowerCase('vi');
+  if (!$('#skillGrid')) return;
+  const query = ($('#search')?.value || state.query).toLocaleLowerCase('vi');
   const visible = state.skills.filter(skill => {
     const domainOK = state.domain === 'Tất cả' || skill.domain === state.domain;
     const focusOK = !state.focusSkill || skill.id === state.focusSkill;
@@ -237,12 +247,12 @@ function renderSkills() {
     return domainOK && focusOK && savedOK && (!query || haystack.includes(query));
   });
   $('#skillGrid').innerHTML = visible.map(skillCard).join('');
-  $('#skillCount').textContent = visible.length + ' / ' + state.skills.length + (state.focusSkill ? ' BÀI ĐANG ĐƯỢC CHỌN' : ' BÀI TRONG THƯ VIỆN');
+  if ($('#skillCount')) $('#skillCount').textContent = visible.length + ' / ' + state.skills.length + (state.focusSkill ? ' BÀI ĐANG ĐƯỢC CHỌN' : ' BÀI TRONG THƯ VIỆN');
   const focusStatus = $('#lessonFocusStatus');
   if (focusStatus) { focusStatus.hidden = !state.focusSkill; focusStatus.innerHTML = state.focusSkill ? '<span>ĐANG MỞ BÀI: <b>' + esc(state.skills.find(s => s.id === state.focusSkill)?.title || '') + '</b></span><button type="button" id="clearLessonFocus">Trở về toàn bộ thư viện ×</button>' : ''; }
   const clearFocus = $('#clearLessonFocus');
   if (clearFocus) clearFocus.addEventListener('click', () => { state.focusSkill = null; renderSkills(); });
-  $('#empty').style.display = visible.length ? 'none' : 'block';
+  if ($('#empty')) $('#empty').style.display = visible.length ? 'none' : 'block';
   $$('[data-expand]').forEach(button => button.addEventListener('click', () => {
     const detail = $('#detail-' + button.dataset.expand);
     const open = detail.hidden;
@@ -257,19 +267,20 @@ function renderSkills() {
   }));
 }
 function openLesson(id) {
+  if (!$('#skillGrid')) { window.location.href = '/reborn/library/?skill=' + encodeURIComponent(id); return; }
   state.focusSkill = id;
   state.domain = 'Tất cả';
   state.savedOnly = false;
   state.query = '';
-  $('#search').value = '';
-  $('#savedOnly').textContent = 'Bài đã lưu ☆';
+  if ($('#search')) $('#search').value = '';
+  if ($('#savedOnly')) $('#savedOnly').textContent = 'Bài đã lưu ☆';
   renderFilters();
   renderSkills();
   const detail = $('#detail-' + id);
   const button = $('[data-expand="' + id + '"]');
   if (detail) detail.hidden = false;
   if (button) button.textContent = 'Thu gọn ↑';
-  $('#skills').scrollIntoView({behavior:'smooth',block:'start'});
+  if ($('#skills')) $('#skills').scrollIntoView({behavior:'smooth',block:'start'});
   setTimeout(() => {
     const target = $('#skill-' + id);
     if (target) target.scrollIntoView({behavior:'smooth',block:'center'});
@@ -284,12 +295,13 @@ function openScenario(id) {
   $('#scenarioIntent').textContent = scenario.intent;
   $('#scenarioSkills').innerHTML = scenario.skills.map(skillID => {
     const skill = state.skills.find(s => s.id === skillID);
-    return skill ? '<li><a href="#skill-' + esc(skillID) + '">' + esc(skill.title) + '</a></li>' : '';
+    return skill ? '<li><a href="/reborn/library/?skill=' + encodeURIComponent(skillID) + '">' + esc(skill.title) + '</a></li>' : '';
   }).join('');
   $('#scenarioChecklist').innerHTML = scenario.check.map(item => '<li>' + esc(item) + '</li>').join('');
   $('#scenarioLine').textContent = '“' + scenario.line + '”';
 }
 function renderScenarios() {
+  if (!$('#scenarioQuick')) return;
   $('#scenarioQuick').innerHTML = state.scenarios.map((s,i) =>
     '<button class="quick-option ' + (i === 0 ? 'active' : '') + '" data-scenario="' + esc(s.id) + '"><span>' + esc(s.title) + '</span><span>↗</span></button>'
   ).join('');
@@ -297,6 +309,7 @@ function renderScenarios() {
   if (state.scenarios.length) openScenario(state.scenarios[0].id);
 }
 function initNotes() {
+  if (!$('#noteForm')) return;
   const key = 'reborn-fieldbook-v2';
   const form = $('#noteForm');
   const status = $('#noteStatus');
@@ -328,24 +341,49 @@ function initNotes() {
   });
   update();
 }
+function initMotion() {
+  const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduced) return;
+  const targets = document.querySelectorAll('.editorial-hero,.route-heading,.route-card,.section-heading,.curriculum-stage,.specialization-track,.skill-card,.scenario-picker,.scenario-result,.notebook,.source-grid article,.framework-step,.playbook-grid article');
+  document.documentElement.classList.add('motion-ready');
+  targets.forEach((item,index) => { item.classList.add('motion-item'); item.style.setProperty('--motion-delay', Math.min(index % 6,5) * 55 + 'ms'); });
+  if (!('IntersectionObserver' in window)) { targets.forEach(item => item.classList.add('is-visible')); return; }
+  const observer = new IntersectionObserver(entries => { entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('is-visible'); observer.unobserve(entry.target); } }); }, {threshold:0.12,rootMargin:'0px 0px -35px 0px'});
+  targets.forEach(item => observer.observe(item));
+}
+
+function initRouteNavigation() {
+  const toggle = $('#navToggle'); const nav = $('#primaryNav');
+  if (toggle && nav) {
+    toggle.addEventListener('click', () => { const open = nav.classList.toggle('is-open'); toggle.setAttribute('aria-expanded',String(open)); toggle.setAttribute('aria-label',open?'Đóng điều hướng':'Mở điều hướng'); });
+    nav.querySelectorAll('a').forEach(link => link.addEventListener('click',() => { nav.classList.remove('is-open'); toggle.setAttribute('aria-expanded','false'); }));
+  }
+  document.querySelectorAll('[data-route]').forEach(link => { if (link.dataset.route === document.body.dataset.route) link.setAttribute('aria-current','page'); });
+}
+
 async function init() {
   try {
-    const responses = await Promise.all([fetch('data/skills.json'), fetch('data/scenarios.json')]);
+    const responses = await Promise.all([fetch('/reborn/data/skills.json'),fetch('/reborn/data/scenarios.json')]);
     if (!responses[0].ok || !responses[1].ok) throw new Error('Không tải được JSON');
     const data = await Promise.all(responses.map(response => response.json()));
-    state.skills = data[0]; state.scenarios = data[1];
-    renderLearningSystem(); renderFilters(); renderSkills(); renderScenarios();
-    $('#loading').hidden = true; $('#manual') && ($('#manual').hidden = false);
-    $('#search').addEventListener('input', event => { state.query = event.target.value; renderSkills(); });
-    $('#savedOnly').addEventListener('click', () => {
-      state.savedOnly = !state.savedOnly;
-      $('#savedOnly').textContent = state.savedOnly ? 'Đang xem bài đã lưu ★' : 'Bài đã lưu ☆';
+    state.skills=data[0]; state.scenarios=data[1];
+    try { state.bookmarks=new Set(JSON.parse(localStorage.getItem('reborn-bookmarks')||'[]')); } catch (_) { state.bookmarks=new Set(); }
+    if ($('#domainGrid') || $('#trackGrid')) renderLearningSystem();
+    if ($('#filters')) renderFilters();
+    if ($('#skillGrid')) {
       renderSkills();
-    });
-    initNotes();
-  } catch (error) {
-    $('#loading').textContent = 'Không tải được thư viện kỹ năng. Hãy tải lại trang hoặc kiểm tra thư mục data/.';
-    console.error(error);
-  }
+      const search=$('#search'); if(search) search.addEventListener('input',event=>{state.query=event.target.value;renderSkills();});
+      const saved=$('#savedOnly');
+      if(saved) saved.addEventListener('click',()=>{state.savedOnly=!state.savedOnly;saved.textContent=state.savedOnly?'Đang xem bài đã lưu ★':'Bài đã lưu ☆';renderSkills();});
+      const params=new URLSearchParams(window.location.search); const lessonID=params.get('skill');
+      if(lessonID && state.skills.some(skill=>skill.id===lessonID)) { openLesson(lessonID); const target=$('#skill-'+lessonID); if(target) setTimeout(()=>target.scrollIntoView({behavior:'smooth',block:'start'}),120); }
+      else if(params.get('saved')==='1' && saved) { state.savedOnly=true;saved.textContent='Đang xem bài đã lưu ★';renderSkills(); }
+    }
+    if ($('#scenarioQuick')) renderScenarios();
+    if ($('#noteForm')) initNotes();
+    if ($('#loading')) $('#loading').hidden=true;
+    if ($('#manual')) $('#manual').hidden=false;
+    initRouteNavigation(); initMotion();
+  } catch(error) { if($('#loading')) $('#loading').textContent='Không tải được dữ liệu REBORN. Hãy tải lại trang hoặc kiểm tra kết nối.'; console.error(error); }
 }
-document.addEventListener('DOMContentLoaded', init);
+document.addEventListener('DOMContentLoaded',init);
