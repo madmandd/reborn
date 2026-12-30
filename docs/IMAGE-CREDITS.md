@@ -30,3 +30,14 @@ All Pexels images below are marked Free / Free to use on their respective photo 
 - Unsplash photos are subject to the Unsplash License. The Unsplash license permits broad commercial and non-commercial use, subject to its restrictions.
 - The Met sculpture photo is marked CC0 1.0 on Wikimedia Commons.
 - No image is used to infer a real subject's psychological state. Photo captions describe only the visible scene or the metaphorical design role.
+
+
+## Hồ sơ phòng vệ giao dịch / ảnh minh họa mới
+
+- **Trang chủ — Laptop and Financial Documents on Desk**, Hanna Pad. [Pexels photo page](https://www.pexels.com/photo/marketing-person-laptop-technology-6801649/). Ảnh miễn phí theo giấy phép Pexels; dùng làm ảnh ngang toàn chiều rộng cho chủ đề kiểm tra chứng từ và thanh toán.
+- **Hồ sơ nghiên cứu — A Mobile Phone Near the Documents and Laptop on the Table**, Leeloo The First. [Pexels photo page](https://www.pexels.com/photo/a-mobile-phone-near-the-documents-and-laptop-on-the-table-8962457/). Ảnh miễn phí theo giấy phép Pexels; minh họa việc yêu cầu thanh toán có thể đi qua nhiều kênh.
+- **Đối chiếu chứng từ — People Doing Paperwork at a Desk**, Pavel Danilyuk. [Pexels photo page](https://www.pexels.com/photo/people-doing-paperwork-at-a-desk-8152735/). Ảnh miễn phí theo giấy phép Pexels; minh họa bước rà soát và xác nhận hồ sơ.
+- **Xác minh ngoài luồng — A Man Sitting at a Desk Talking on a Cell Phone**, Vitaly Gariev. [Unsplash photo page](https://unsplash.com/photos/a-man-sitting-at-a-desk-talking-on-a-cell-phone-yBiJPTkBZ1Q). Free to use under the Unsplash License; minh họa cuộc gọi lại tới đầu mối đã xác minh.
+- **Bảo vệ tài khoản — Laptop With Cyber Security Text on the Screen**, cottonbro studio. [Pexels photo page](https://www.pexels.com/photo/laptop-with-cyber-security-text-on-the-screen-5483240/). Ảnh miễn phí theo giấy phép Pexels; minh họa bảo vệ tài khoản và ứng phó sự cố.
+
+Các ảnh được đặt thành hình ngang trong mạch đọc một cột. Chú thích mô tả đúng nội dung nhìn thấy; không dùng ảnh để suy đoán trạng thái tâm lý hoặc nhận dạng danh tính.
