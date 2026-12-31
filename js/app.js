@@ -1,4 +1,4 @@
-const state = { skills: [], scenarios: [], domain: 'Tất cả', query: '', savedOnly: false, focusSkill: null, bookmarks: new Set() };
+const state = { skills: [], scenarios: [], domain: 'Tất cả', query: '', savedOnly: false, focusSkill: null, bookmarks: new Set(), completedLessons: new Set() };
 const $ = (q, root = document) => root.querySelector(q);
 const $$ = (q, root = document) => Array.from(root.querySelectorAll(q));
 const esc = value => String(value == null ? '' : value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -88,39 +88,47 @@ function renderLearningSystem() {
   }
 
   if ($('#trackGrid')) {
-    const list = items => (items || []).map((item, index) =>
-      '<li><span class="track-step-no">' + String(index + 1).padStart(2,'0') + '</span><p>' + esc(item) + '</p></li>'
+    const shortLabels = {
+      'social-engineering':'Nhận diện',
+      'elicitation':'Dò hỏi',
+      'osint':'Dấu vết số',
+      'verification':'Xác minh',
+      'incident-response':'Ứng phó'
+    };
+    const stepList = items => (items || []).map((item,index) =>
+      '<li><span class="track-step-no">' + String(index+1).padStart(2,'0') + '</span><p>' + esc(item) + '</p></li>'
     ).join('');
 
     $('#trackGrid').innerHTML = SPECIALIZATION_TRACKS.map(track => {
-      const lessonMarkup = track.lessons.map((id, i) => {
+      const lessonMarkup = track.lessons.map((id,index) => {
         const skill = state.skills.find(item => item.id === id);
         if (!skill) return '';
         const exercise = skill.exercise || {};
-        const terms = (skill.terms || []).map(term =>
-          '<div class="track-term"><b>' + esc(term.vi) + '</b><span>' + esc(term.en) + '</span></div>'
-        ).join('');
+        const completed = state.completedLessons.has(id);
         const prerequisites = (skill.prerequisites || []).map(preId =>
           state.skills.find(item => item.id === preId)?.title
         ).filter(Boolean);
+        const terms = (skill.terms || []).map(term =>
+          '<div class="track-term"><b>' + esc(term.vi) + '</b><span>' + esc(term.en) + '</span></div>'
+        ).join('');
 
-        return '<details class="track-lesson" name="track-lessons" ' + (i === 0 ? 'open' : '') + '>' +
-          '<summary><span class="track-lesson-number">' + String(i + 1).padStart(2,'0') + '</span>' +
-          '<span class="track-lesson-heading"><small>BÀI ' + String(i + 1).padStart(2,'0') + ' / ' + esc(skill.level || 'NỀN TẢNG') + '</small>' +
+        return '<details class="track-lesson' + (completed ? ' is-complete' : '') + '" id="lesson-' + esc(id) + '" name="track-lessons" data-lesson-id="' + esc(id) + '" ' + (index === 0 ? 'open' : '') + '>' +
+          '<summary><span class="track-lesson-number">' + String(index+1).padStart(2,'0') + '</span>' +
+          '<span class="track-lesson-heading"><small>BÀI ' + String(index+1).padStart(2,'0') + ' / ' + esc(skill.level || 'NỀN TẢNG') + '</small>' +
           '<b>' + esc(skill.title) + '</b><em>' + esc(skill.summary || '') + '</em></span>' +
-          '<span class="track-lesson-time">' + esc(exercise.estimatedMinutes || 20) + ' PHÚT <i>+</i></span></summary>' +
+          '<span class="track-lesson-time">' + esc(exercise.estimatedMinutes || 20) + ' phút <i aria-hidden="true">+</i></span></summary>' +
           '<div class="track-lesson-body">' +
             '<section class="track-teaching-block track-definition"><small>01 / KIẾN THỨC CỐT LÕI</small><p>' + esc(skill.definition || skill.summary || '') + '</p></section>' +
             '<section class="track-teaching-block"><small>02 / KHI NÀO CẦN ÁP DỤNG</small><p>' + esc(skill.when || '') + '</p></section>' +
-            '<section class="track-teaching-block"><small>03 / QUY TRÌNH THỰC HIỆN</small><ol class="track-step-list">' + list(skill.steps) + '</ol></section>' +
-            '<section class="track-teaching-block"><small>04 / SAU BÀI NÀY, BẠN CẦN LÀM ĐƯỢC</small><ul class="track-outcomes">' +
+            '<section class="track-teaching-block"><small>03 / QUY TRÌNH THỰC HIỆN</small><ol class="track-step-list">' + stepList(skill.steps) + '</ol></section>' +
+            '<section class="track-teaching-block"><small>04 / KẾT QUẢ HỌC TẬP</small><ul class="track-outcomes">' +
               (skill.learningOutcomes || []).map(item => '<li>' + esc(item) + '</li>').join('') +
             '</ul></section>' +
-            '<section class="track-exercise"><div class="track-exercise-head"><small>05 / BÀI TẬP THỰC HÀNH</small><b>' + esc(exercise.estimatedMinutes || 20) + ' phút</b></div>' +
+            '<section class="track-exercise"><div class="track-exercise-head"><small>05 / BÀI TẬP THỰC HÀNH</small><b>' + esc(exercise.estimatedMinutes || 20) + ' PHÚT</b></div>' +
               '<h4>' + esc(exercise.title || 'Bài tập ứng dụng') + '</h4>' +
               '<div class="track-exercise-part"><b>Tình huống</b><p>' + esc(exercise.scenario || '') + '</p></div>' +
               '<div class="track-exercise-part"><b>Yêu cầu thực hiện</b><p>' + esc(exercise.instructions || '') + '</p></div>' +
-              '<div class="track-exercise-result"><small>SẢN PHẨM CẦN NỘP</small><p>' + esc(exercise.deliverable || '') + '</p></div>' +
+              '<div class="track-exercise-result"><small>SẢN PHẨM CẦN TẠO</small><p>' + esc(exercise.deliverable || '') + '</p></div>' +
               '<div class="track-exercise-result"><small>TIÊU CHÍ HOÀN THÀNH</small><p>' + esc(exercise.successCriteria || '') + '</p></div>' +
             '</section>' +
             '<section class="track-teaching-block"><small>06 / GIỚI HẠN VÀ BIỆN PHÁP PHÒNG VỆ</small>' +
@@ -128,29 +136,86 @@ function renderLearningSystem() {
             '</section>' +
             (skill.say ? '<section class="track-model-sentence"><small>CÂU NÓI CÓ THỂ DÙNG TRONG THỰC TẾ</small><p>“' + esc(skill.say) + '”</p></section>' : '') +
             (terms ? '<section class="track-teaching-block"><small>07 / THUẬT NGỮ CẦN NHỚ</small><div class="track-terms">' + terms + '</div></section>' : '') +
-            '<div class="track-lesson-foot">' +
-              '<span>' + (prerequisites.length ? 'Nên học trước: ' + esc(prerequisites.join(' · ')) : 'Không yêu cầu kiến thức tiên quyết') + '</span>' +
-              (skill.source ? '<a href="' + esc(skill.source) + '" target="_blank" rel="noopener noreferrer">Mở nguồn tham khảo ↗</a>' : '') +
-            '</div>' +
+            '<div class="track-lesson-foot"><span>' +
+              (prerequisites.length ? 'Kiến thức nên học trước: ' + esc(prerequisites.join(' · ')) : 'Bài học nền tảng · Không yêu cầu kiến thức tiên quyết') +
+            '</span>' +
+            (skill.source ? '<a href="' + esc(skill.source) + '" target="_blank" rel="noopener noreferrer">Mở nguồn tham khảo ↗</a>' : '') +
+            '<button type="button" class="track-complete-button" data-complete-lesson="' + esc(id) + '" aria-pressed="' + String(completed) + '">' +
+              (completed ? '✓ Đã hoàn thành · Bỏ đánh dấu' : 'Đánh dấu đã hoàn thành') +
+            '</button></div>' +
           '</div></details>';
       }).join('');
 
+      const navMarkup = track.lessons.map((id,index) =>
+        '<a href="#lesson-' + esc(id) + '" data-jump-lesson="' + esc(id) + '" title="' + esc(state.skills.find(item => item.id === id)?.title || '') + '">' +
+          '<span>' + String(index+1).padStart(2,'0') + '</span>' + esc(shortLabels[id] || 'Bài học') +
+        '</a>'
+      ).join('');
+
       return '<article class="specialization-track specialization-track-full">' +
-        '<div class="track-image"><img src="' + esc((TRACK_VISUALS[track.id] || {}).url || "") + '" alt="' + esc((TRACK_VISUALS[track.id] || {}).alt || "") + '" loading="lazy" decoding="async"><span>HỒ SƠ THỰC HÀNH · ' + track.lessons.length + ' BÀI HỌC</span></div>' +
+        '<figure class="track-image"><img src="' + esc((TRACK_VISUALS[track.id] || {}).url || "") + '" alt="' + esc((TRACK_VISUALS[track.id] || {}).alt || "") + '" loading="eager" decoding="async">' +
+          '<figcaption><span>HỒ SƠ THỰC HÀNH</span>Đối chiếu chứng từ, thông tin liên hệ và yêu cầu thanh toán trong một tình huống doanh nghiệp.</figcaption></figure>' +
         '<div class="track-body">' +
-          '<div class="track-top"><span>CHUYÊN ĐỀ TRỌNG TÂM / PHẦN ' + esc(track.no) + '</span><span>' + track.lessons.length + ' BÀI THEO TRÌNH TỰ</span></div>' +
+          '<div class="track-top"><span>CHUYÊN ĐỀ TRỌNG TÂM / PHẦN ' + esc(track.no) + '</span><span>' + track.lessons.length + ' BÀI HỌC · THEO TRÌNH TỰ</span></div>' +
           '<h3>' + esc(track.title) + '</h3>' +
           '<p class="track-purpose">' + esc(track.purpose) + '</p>' +
-          '<div class="track-entry"><small>KIẾN THỨC ĐẦU VÀO</small><p>' + esc(track.entry) + '</p></div>' +
-          '<div class="track-outcome-banner"><small>NĂNG LỰC ĐẦU RA</small><p>' + esc(track.outcome) + '</p></div>' +
-          '<div class="track-curriculum-heading"><div><small>GIÁO TRÌNH</small><h4>Năm bài học theo một chuỗi phòng vệ</h4></div><p>Mở từng bài để đọc kiến thức, quy trình và bài tập. Bài đầu tiên đã được mở sẵn.</p></div>' +
+          '<div class="track-entry"><small>ĐIỂM XUẤT PHÁT</small><p>' + esc(track.entry) + '</p></div>' +
+          '<div class="track-outcome-banner"><small>NĂNG LỰC CẦN ĐẠT</small><p>' + esc(track.outcome) + '</p></div>' +
+          '<section class="track-progress" aria-label="Tiến độ học tập">' +
+            '<div class="track-progress-head"><div><small>TIẾN ĐỘ CỦA BẠN</small><b id="trackProgressText">0 / ' + track.lessons.length + ' bài hoàn thành</b></div>' +
+            '<span id="trackProgressPercent">0%</span></div>' +
+            '<div class="track-progress-rail" role="progressbar" aria-label="Tiến độ hoàn thành khóa học" aria-valuemin="0" aria-valuemax="' + track.lessons.length + '" aria-valuenow="0" id="trackProgressBar"><span id="trackProgressFill"></span></div>' +
+            '<p>Tiến độ được lưu trên trình duyệt hiện tại. Hãy đánh dấu sau khi hoàn thành cả phần đọc và bài tập.</p>' +
+          '</section>' +
+          '<nav class="track-navigation" aria-label="Điều hướng năm bài học"><span>ĐI ĐẾN BÀI</span>' + navMarkup + '</nav>' +
+          '<div class="track-curriculum-heading"><small>GIÁO TRÌNH / 01 — 05</small><h4>Năm bước của một quy trình phòng vệ</h4>' +
+            '<p>Học theo thứ tự. Mỗi bài giải quyết một phần của cùng một tình huống, từ nhận diện dấu hiệu đến hành động khi sự cố đã xảy ra.</p></div>' +
           '<div class="track-lessons">' + lessonMarkup + '</div>' +
-          '<div class="track-assessment"><small>BÀI KIỂM TRA CUỐI CHUYÊN ĐỀ</small><p>' + esc(track.assessment) + '</p></div>' +
+          '<div class="track-assessment"><small>ĐÁNH GIÁ CUỐI CHUYÊN ĐỀ</small><p>' + esc(track.assessment) + '</p></div>' +
         '</div></article>';
     }).join('');
+
+    $$('[data-jump-lesson]').forEach(link => link.addEventListener('click', event => {
+      event.preventDefault();
+      const id = link.dataset.jumpLesson;
+      const target = $('#lesson-' + id);
+      if (!target) return;
+      target.open = true;
+      target.scrollIntoView({behavior:'smooth',block:'start'});
+    }));
+    $$('[data-complete-lesson]').forEach(button => button.addEventListener('click', () => {
+      const id = button.dataset.completeLesson;
+      if (state.completedLessons.has(id)) state.completedLessons.delete(id);
+      else state.completedLessons.add(id);
+      try { localStorage.setItem('reborn-specialization-progress-v1', JSON.stringify(Array.from(state.completedLessons))); } catch (_) {}
+      updateSpecializationProgress(track);
+    }));
+    updateSpecializationProgress(track);
   }
   $$('[data-open-lesson]').forEach(button => button.addEventListener('click', () => openLesson(button.dataset.openLesson)));
 }
+function updateSpecializationProgress(track) {
+  if (!track) return;
+  const completed = track.lessons.filter(id => state.completedLessons.has(id)).length;
+  const total = track.lessons.length;
+  const percent = total ? Math.round(completed / total * 100) : 0;
+  const text = $('#trackProgressText');
+  const percentText = $('#trackProgressPercent');
+  const fill = $('#trackProgressFill');
+  const bar = $('#trackProgressBar');
+  if (text) text.textContent = completed + ' / ' + total + ' bài hoàn thành';
+  if (percentText) percentText.textContent = percent + '%';
+  if (fill) fill.style.width = percent + '%';
+  if (bar) bar.setAttribute('aria-valuenow', String(completed));
+  $$('[data-complete-lesson]').forEach(button => {
+    const done = state.completedLessons.has(button.dataset.completeLesson);
+    button.setAttribute('aria-pressed', String(done));
+    button.textContent = done ? '✓ Đã hoàn thành · Bỏ đánh dấu' : 'Đánh dấu đã hoàn thành';
+    const lesson = button.closest('.track-lesson');
+    if (lesson) lesson.classList.toggle('is-complete', done);
+  });
+}
+
 function renderFilters() {
   if (!$('#filters')) return;
   const ordered = [
@@ -321,7 +386,7 @@ function initNotes() {
 function initMotion() {
   const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (reduced) return;
-  const targets = document.querySelectorAll('.editorial-hero,.route-heading,.route-card,.section-heading,.curriculum-stage,.specialization-track,.skill-card,.scenario-picker,.scenario-result,.notebook,.source-grid article,.framework-step,.playbook-grid article,.dossier-section,.dossier-card,.dossier-step,.dossier-source,.payment-case-card');
+  const targets = document.querySelectorAll('.editorial-hero,.route-heading,.route-card,.section-heading,.curriculum-stage,.specialization-track,.track-image,.track-progress,.track-curriculum-heading,.track-lesson,.track-exercise,.track-assessment,.skill-card,.scenario-picker,.scenario-result,.notebook,.source-grid article,.framework-step,.playbook-grid article,.dossier-section,.dossier-card,.dossier-step,.dossier-source,.payment-case-card');
   document.documentElement.classList.add('motion-ready');
   targets.forEach((item,index) => { item.classList.add('motion-item'); item.style.setProperty('--motion-delay', Math.min(index % 6,5) * 55 + 'ms'); });
   if (!('IntersectionObserver' in window)) { targets.forEach(item => item.classList.add('is-visible')); return; }
@@ -345,6 +410,7 @@ async function init() {
     const data = await Promise.all(responses.map(response => response.json()));
     state.skills=data[0]; state.scenarios=data[1];
     try { state.bookmarks=new Set(JSON.parse(localStorage.getItem('reborn-bookmarks')||'[]')); } catch (_) { state.bookmarks=new Set(); }
+    try { state.completedLessons=new Set(JSON.parse(localStorage.getItem('reborn-specialization-progress-v1')||'[]')); } catch (_) { state.completedLessons=new Set(); }
     if ($('#domainGrid') || $('#trackGrid')) renderLearningSystem();
     if ($('#filters')) renderFilters();
     if ($('#skillGrid')) {
