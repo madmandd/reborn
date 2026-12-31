@@ -41,3 +41,8 @@ All Pexels images below are marked Free / Free to use on their respective photo 
 - **Bảo vệ tài khoản — Laptop With Cyber Security Text on the Screen**, cottonbro studio. [Pexels photo page](https://www.pexels.com/photo/laptop-with-cyber-security-text-on-the-screen-5483240/). Ảnh miễn phí theo giấy phép Pexels; minh họa bảo vệ tài khoản và ứng phó sự cố.
 
 Các ảnh được đặt thành hình ngang trong mạch đọc một cột. Chú thích mô tả đúng nội dung nhìn thấy; không dùng ảnh để suy đoán trạng thái tâm lý hoặc nhận dạng danh tính.
+
+
+## Chuyên đề trọng tâm — ảnh minh họa học tập
+
+- **Đối chiếu chứng từ và trao đổi thanh toán — Preparing Documents Inside the Office**, Mikhail Nilov. [Pexels photo page](https://www.pexels.com/photo/preparing-documents-inside-the-office-6964119/). Ảnh miễn phí theo giấy phép Pexels; dùng làm ảnh mở đầu cho chuyên đề xác minh yêu cầu thay đổi tài khoản thụ hưởng. Ảnh mô tả hai người xem xét chứng từ tài chính, sử dụng máy tính và điện thoại tại bàn làm việc.
