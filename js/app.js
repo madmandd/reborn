@@ -40,7 +40,7 @@ const SPECIALIZATION_TRACKS = [
     entry:"Không yêu cầu nền tảng an ninh mạng. Cần một quy trình thanh toán hoặc một chuỗi giao dịch mẫu để thực hành.",
     outcome:"Thiết kế được quy trình xác minh thay đổi người thụ hưởng, phê duyệt tách biệt và ứng phó khi phát hiện chuyển khoản bất thường.",
     assessment:"Nộp bộ hồ sơ gồm sơ đồ luồng thanh toán, kịch bản xác minh, bảng phân quyền và kế hoạch ứng phó sự cố.",
-    lessons:["social-engineering","verification","elicitation","osint","incident-response"]
+    lessons:["social-engineering","elicitation","osint","verification","incident-response"]
   }
 ];
 const STAGE_VISUALS = {
@@ -52,7 +52,7 @@ const STAGE_VISUALS = {
   "human-security": { url:"https://images.pexels.com/photos/4973899/pexels-photo-4973899.jpeg?auto=compress&dpr=1&h=750&w=1260", alt:"Máy tính hiển thị biểu tượng khóa bảo mật" }
 };
 const TRACK_VISUALS = {
-  commercial: { url:"https://images.pexels.com/photos/23496866/pexels-photo-23496866/free-photo-of-two-men-talking.jpeg?auto=compress&cs=tinysrgb&dpr=1&h=750&w=1260", alt:"Hai doanh nhân trao đổi tại bàn làm việc" },
+  commercial: { url:"https://images.pexels.com/photos/6964119/pexels-photo-6964119.jpeg?auto=compress&cs=tinysrgb&w=2000", alt:"Hai người đối chiếu chứng từ tài chính, sử dụng máy tính và điện thoại tại bàn làm việc" },
   mentalism: { url:"https://images.pexels.com/photos/6254939/pexels-photo-6254939.jpeg?auto=compress&cs=tinysrgb&dpr=1&h=750&w=1260", alt:"Nghệ sĩ biểu diễn tiết mục ảo thuật bài tây cận cảnh" }
 };
 
@@ -88,20 +88,67 @@ function renderLearningSystem() {
   }
 
   if ($('#trackGrid')) {
-    $('#trackGrid').innerHTML = SPECIALIZATION_TRACKS.map(track =>
-      '<article class="specialization-track"><div class="track-image"><img src="' + esc((TRACK_VISUALS[track.id] || {}).url || "") + '" alt="' + esc((TRACK_VISUALS[track.id] || {}).alt || "") + '" loading="lazy" decoding="async"><span>HỒ SƠ NGHIÊN CỨU</span></div><div class="track-top"><span>CHUYÊN ĐỀ TRỌNG TÂM / PHẦN ' + esc(track.no) + '</span><span>' + track.lessons.length + ' BÀI</span></div>' +
-      '<h3>' + esc(track.title) + '</h3><p class="track-purpose">' + esc(track.purpose) + '</p>' +
-      '<div class="track-entry"><small>KIẾN THỨC ĐẦU VÀO</small><p>' + esc(track.entry) + '</p></div>' +
-      '<ol class="track-lessons">' + track.lessons.map((id,i) => {
-        const skill=state.skills.find(item=>item.id===id);
-        return skill ? '<li><span>' + String(i+1).padStart(2,'0') + '</span><div><b>' + esc(skill.title) + '</b><small>' + esc(skill.definition || skill.summary) + '</small></div><button type="button" data-open-lesson="' + esc(id) + '">Mở nội dung ↗</button></li>' : '';
-      }).join('') + '</ol>' +
-      '<div class="track-assessment"><small>ĐẦU RA CUỐI CHUYÊN ĐỀ</small><p>' + esc(track.assessment) + '</p></div></article>'
+    const list = items => (items || []).map((item, index) =>
+      '<li><span class="track-step-no">' + String(index + 1).padStart(2,'0') + '</span><p>' + esc(item) + '</p></li>'
     ).join('');
-  
-  
-  }
 
+    $('#trackGrid').innerHTML = SPECIALIZATION_TRACKS.map(track => {
+      const lessonMarkup = track.lessons.map((id, i) => {
+        const skill = state.skills.find(item => item.id === id);
+        if (!skill) return '';
+        const exercise = skill.exercise || {};
+        const terms = (skill.terms || []).map(term =>
+          '<div class="track-term"><b>' + esc(term.vi) + '</b><span>' + esc(term.en) + '</span></div>'
+        ).join('');
+        const prerequisites = (skill.prerequisites || []).map(preId =>
+          state.skills.find(item => item.id === preId)?.title
+        ).filter(Boolean);
+
+        return '<details class="track-lesson" name="track-lessons" ' + (i === 0 ? 'open' : '') + '>' +
+          '<summary><span class="track-lesson-number">' + String(i + 1).padStart(2,'0') + '</span>' +
+          '<span class="track-lesson-heading"><small>BÀI ' + String(i + 1).padStart(2,'0') + ' / ' + esc(skill.level || 'NỀN TẢNG') + '</small>' +
+          '<b>' + esc(skill.title) + '</b><em>' + esc(skill.summary || '') + '</em></span>' +
+          '<span class="track-lesson-time">' + esc(exercise.estimatedMinutes || 20) + ' PHÚT <i>+</i></span></summary>' +
+          '<div class="track-lesson-body">' +
+            '<section class="track-teaching-block track-definition"><small>01 / KIẾN THỨC CỐT LÕI</small><p>' + esc(skill.definition || skill.summary || '') + '</p></section>' +
+            '<section class="track-teaching-block"><small>02 / KHI NÀO CẦN ÁP DỤNG</small><p>' + esc(skill.when || '') + '</p></section>' +
+            '<section class="track-teaching-block"><small>03 / QUY TRÌNH THỰC HIỆN</small><ol class="track-step-list">' + list(skill.steps) + '</ol></section>' +
+            '<section class="track-teaching-block"><small>04 / SAU BÀI NÀY, BẠN CẦN LÀM ĐƯỢC</small><ul class="track-outcomes">' +
+              (skill.learningOutcomes || []).map(item => '<li>' + esc(item) + '</li>').join('') +
+            '</ul></section>' +
+            '<section class="track-exercise"><div class="track-exercise-head"><small>05 / BÀI TẬP THỰC HÀNH</small><b>' + esc(exercise.estimatedMinutes || 20) + ' phút</b></div>' +
+              '<h4>' + esc(exercise.title || 'Bài tập ứng dụng') + '</h4>' +
+              '<div class="track-exercise-part"><b>Tình huống</b><p>' + esc(exercise.scenario || '') + '</p></div>' +
+              '<div class="track-exercise-part"><b>Yêu cầu thực hiện</b><p>' + esc(exercise.instructions || '') + '</p></div>' +
+              '<div class="track-exercise-result"><small>SẢN PHẨM CẦN NỘP</small><p>' + esc(exercise.deliverable || '') + '</p></div>' +
+              '<div class="track-exercise-result"><small>TIÊU CHÍ HOÀN THÀNH</small><p>' + esc(exercise.successCriteria || '') + '</p></div>' +
+            '</section>' +
+            '<section class="track-teaching-block"><small>06 / GIỚI HẠN VÀ BIỆN PHÁP PHÒNG VỆ</small>' +
+              '<p>' + esc(skill.caution || '') + '</p><p class="track-counter"><b>Hành động an toàn:</b> ' + esc(skill.counter || '') + '</p>' +
+            '</section>' +
+            (skill.say ? '<section class="track-model-sentence"><small>CÂU NÓI CÓ THỂ DÙNG TRONG THỰC TẾ</small><p>“' + esc(skill.say) + '”</p></section>' : '') +
+            (terms ? '<section class="track-teaching-block"><small>07 / THUẬT NGỮ CẦN NHỚ</small><div class="track-terms">' + terms + '</div></section>' : '') +
+            '<div class="track-lesson-foot">' +
+              '<span>' + (prerequisites.length ? 'Nên học trước: ' + esc(prerequisites.join(' · ')) : 'Không yêu cầu kiến thức tiên quyết') + '</span>' +
+              (skill.source ? '<a href="' + esc(skill.source) + '" target="_blank" rel="noopener noreferrer">Mở nguồn tham khảo ↗</a>' : '') +
+            '</div>' +
+          '</div></details>';
+      }).join('');
+
+      return '<article class="specialization-track specialization-track-full">' +
+        '<div class="track-image"><img src="' + esc((TRACK_VISUALS[track.id] || {}).url || "") + '" alt="' + esc((TRACK_VISUALS[track.id] || {}).alt || "") + '" loading="lazy" decoding="async"><span>HỒ SƠ THỰC HÀNH · ' + track.lessons.length + ' BÀI HỌC</span></div>' +
+        '<div class="track-body">' +
+          '<div class="track-top"><span>CHUYÊN ĐỀ TRỌNG TÂM / PHẦN ' + esc(track.no) + '</span><span>' + track.lessons.length + ' BÀI THEO TRÌNH TỰ</span></div>' +
+          '<h3>' + esc(track.title) + '</h3>' +
+          '<p class="track-purpose">' + esc(track.purpose) + '</p>' +
+          '<div class="track-entry"><small>KIẾN THỨC ĐẦU VÀO</small><p>' + esc(track.entry) + '</p></div>' +
+          '<div class="track-outcome-banner"><small>NĂNG LỰC ĐẦU RA</small><p>' + esc(track.outcome) + '</p></div>' +
+          '<div class="track-curriculum-heading"><div><small>GIÁO TRÌNH</small><h4>Năm bài học theo một chuỗi phòng vệ</h4></div><p>Mở từng bài để đọc kiến thức, quy trình và bài tập. Bài đầu tiên đã được mở sẵn.</p></div>' +
+          '<div class="track-lessons">' + lessonMarkup + '</div>' +
+          '<div class="track-assessment"><small>BÀI KIỂM TRA CUỐI CHUYÊN ĐỀ</small><p>' + esc(track.assessment) + '</p></div>' +
+        '</div></article>';
+    }).join('');
+  }
   $$('[data-open-lesson]').forEach(button => button.addEventListener('click', () => openLesson(button.dataset.openLesson)));
 }
 function renderFilters() {
